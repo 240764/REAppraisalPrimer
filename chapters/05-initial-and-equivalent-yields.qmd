@@ -1,0 +1,390 @@
+
+# Estimating Market Value Using Net Initial and Equivalent Yields
+
+::: {.content-visible when-format="html"}
+![](../images/ch5/cover.png){.chapter-cover fig-alt="Cover page for Estimating Market Value Using Net Initial and Equivalent Yields"}
+:::
+
+
+## 1. Introduction
+
+This chapter introduces two income-based methods of estimating the Market Value of commercial property in the UK. The first, the *simple net initial yield (NIY) method*, capitalises the rent currently being paid. The second, the *equivalent yield method*, also takes account of the potential reversion to Market Rent at the next rent review or lease event. Although the terminology and some of the details -- such as the treatment of transaction costs -- are specific to the UK, many of the concepts are used in markets around the world.
+
+The chapter draws upon concepts, calculations etc. from earlier in the primer. The chapter on financial mathematics showed that the value of an income received in perpetuity can be found by dividing the income by a capitalisation rate (or multiplying it by 1/i, the Years' Purchase). The chapter on target rates and yields explained what a yield implies about required returns and growth, and why it is called *initial*. The chapter on the comparison and income approaches explained where yields come from -- deals yield yields -- and the limitations of comparable evidence. Here those ideas are put to work.
+
+A word of sympathy before you start. Valuation methods are hard to follow on the page. A sequence of rents, yields, multipliers and discount factors can look baffling when you read it, yet make perfect sense once you have worked it through yourself. Valuation is learned by doing rather than by reading or listening. So the best way to use this chapter is with a spreadsheet or calculator open: rework each example, check that you get the same numbers, then try the practice questions at the end. Do not worry if it takes more than one attempt for the methods to click.
+
+By the end of this chapter, you should have a better understanding of:
+
+-   the inputs needed for the simple net initial yield method, and which are facts and which are estimates;
+-   why purchaser's costs matter, and how to gross prices up and down for them;
+-   how to analyse a comparable sale to find its net initial yield;
+-   how to apply that yield to estimate the Market Value of a subject property;
+-   the limitations of the simple NIY method, particularly where properties differ in their reversionary potential;
+-   how the equivalent yield method values reversionary properties, using either the term and reversion or the layer method;
+-   why valuers should "analyse as you value, value as you analyse".
+
+## 2. The simple net initial yield method
+
+### 2.1 The information needed
+
+To value a commercial property using the simple NIY method, you need to obtain and process just three pieces of information:
+
+-   **the current rent paid** (the rent passing) -- this is a fact: the rent agreed in the lease;
+-   **the net initial yield** -- a capitalisation rate, which is an estimate obtained from analysing deals involving comparable properties;
+-   **purchaser's costs** -- the costs of buying the property, which are needed both to analyse the comparable and to value the subject.
+
+The reliability of the valuation therefore rests almost entirely on the yield, and so on the quality of the comparable evidence.
+
+### 2.2 Four steps
+
+The method involves four steps:
+
+**Table 1:** The simple net initial yield method
+
+  ------------------------------------------------------------------------------------------------------------------------------
+  **Step**   **What to do**
+  ---------- -------------------------------------------------------------------------------------------------------------------
+  **1**      Identify the rent paid.
+
+  **2**      Estimate the net initial yield, based on analysis of sales of comparable properties.
+
+  **3**      Divide the rent paid by the estimated yield (or multiply it by the reciprocal of the yield, the Years' Purchase).
+
+  **4**      Adjust for purchaser's costs.
+  ------------------------------------------------------------------------------------------------------------------------------
+
+## 3. Purchaser's costs
+
+### 3.1 Why they matter
+
+The net initial yield expresses the relationship between the rent and the *total amount invested*. The total amount invested is not just the price paid: it is the price plus the costs of buying the property -- the buyer's transaction costs, known in the UK as *purchaser's costs*. In the UK these costs typically include:
+
+**Table 2:** Typical purchaser's costs for a commercial property in England
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Cost**                              **Approximate amount**
+  ------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------
+  **Stamp Duty Land Tax (SDLT)**        Charged in bands: 0% up to £150,000, 2% from £150,001 to £250,000, and 5% above £250,000 -- so close to 5% of the price for larger properties
+
+  **Agents' fees**                      About 1% of the price
+
+  **Legal fees**                        About 0.5% of the price
+
+  **Surveys and other due diligence**   Varies
+
+  **VAT on agents' and legal fees**     20% of those fees
+
+  **Total**                             **About 6.8% of the price for larger properties**
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The 6.8% figure is a widely used market convention for larger lots in England. For smaller properties, where less of the price falls in the 5% SDLT band, the percentage is lower, and investment particulars often quote figures of around 6.3% to 6.8% depending on the price. Scotland and Wales have their own land transaction taxes, with different rates, so their purchaser's costs differ too. Always check which figure has been used when analysing a published yield.
+
+### 3.2 Grossing up and grossing down
+
+Because purchaser's costs are expressed as a percentage of the *price*, two simple calculations are needed. To find the total amount invested from the price, gross the price up:
+
+**Total invested = Price × 1.068**
+
+To find the price from the total amount invested, gross it down:
+
+**Price = Total invested ÷ 1.068**
+
+A common mistake is to deduct 6.8% from the total invested instead of dividing by 1.068. This understates the price, because 6.8% of the total is a larger sum than 6.8% of the price.
+
+### 3.3 Not every market does it this way
+
+There are different conventions for calculating yields. In many markets transaction costs are simply ignored: yields (or cap rates) are calculated on the price alone, and valuations are carried out using these yields gross of transaction costs rather than net of them. This makes life simpler. Transaction costs can be left out of both stages -- the analysis of the comparables and the valuation of the subject -- and, provided this is done consistently, the answer is much the same. But that is not the UK way. UK yields are normally quoted net of purchaser's costs, so the costs must be added when analysing a deal and deducted when valuing. Mixing the two conventions -- for example, applying a yield calculated on the price alone in a valuation that then deducts purchaser's costs -- will produce the wrong answer.
+
+## 4. A worked example
+
+### 4.1 The subject property
+
+Suppose you have been instructed to estimate the Market Value of a shop on Oxford Street. It was let three years ago to Costa Coffee on a 15-year lease with five-yearly upward-only rent reviews, at a rent of £130,000 per annum. The Market Rent is now £175,000 per annum.
+
+The current rent paid is £130,000 -- the first piece of information is a fact. What is needed now is the net initial yield, and to estimate it you need to look at deals involving similar properties. Deals yield yields.
+
+### 4.2 Analysing the comparable
+
+A similar unit nearby has recently sold for £3,511,236. It was let to Starbucks two years and three months ago on a 15-year lease with five-yearly upward-only rent reviews, at a rent of £150,000 per annum. Its Market Rent is now estimated to be £200,000 per annum. Table 3 analyses the sale.
+
+**Table 3:** Analysis of the comparable sale
+
+  --------------------------------------------------------------------------------------
+  **Item**                     **Calculation**                      **Result**
+  ---------------------------- ------------------------------------ --------------------
+  **Price paid**                                                    £3,511,236
+
+  **Total invested**           £3,511,236 × 1.068                   £3,750,000
+
+  **Rent paid**                                                     £150,000
+
+  **Net initial yield**        £150,000 ÷ £3,750,000                4.00%
+
+  **Income multiplier (YP)**   £3,750,000 ÷ £150,000, or 1 ÷ 0.04   25
+  --------------------------------------------------------------------------------------
+
+Once purchaser's costs are added on, the comparable cost the buyer 25 times its contracted rent.
+
+### 4.3 Valuing the subject property
+
+Market Value is the rent paid capitalised at the net initial yield, adjusted for purchaser's costs. For the shop let to Costa, the capital value before allowing for purchaser's costs is £130,000 ÷ 0.04 = £3,250,000. This is the total amount a buyer would invest. To find the price -- the Market Value -- gross it down: £3,250,000 ÷ 1.068 = £3,043,071, or just over £3 million.
+
+Valuations are traditionally set out as in Table 4. You may still see this format in older textbooks and in valuation reports.
+
+**Table 4:** Traditional layout of a simple NIY valuation
+
+  ------------------------------------------------------------------------------------
+  **Item**                                                        **Amount**
+  --------------------------------------------------------------- --------------------
+  **Rent passing**                                                £130,000
+
+  **Years' Purchase in perpetuity at 4.00%**                      25.0000
+
+  **Valuation (gross of transaction costs)**                      £3,250,000
+
+  **Less purchaser's costs: £3,250,000 − (£3,250,000 ÷ 1.068)**   £206,929
+
+  **Market Value**                                                **£3,043,071**
+  ------------------------------------------------------------------------------------
+
+### 4.4 Is the comparable really comparable?
+
+The example works well because the two properties are similar in many respects -- and they need to be. A good comparable should resemble the subject in location, size, building quality and specification, tenant covenant, unexpired lease term, repairing and service charge terms, and the date of the transaction, as well as in its income profile. Here the two shops are close to each other, of a similar type, let on similar leases to well-known tenants, and reversionary to a similar degree: the subject's Market Rent is about 35% above its rent passing, and the comparable's about 33% above. Both rent reviews are a few years away -- about two years for the subject and two and three-quarter years for the comparable. As the previous chapter stressed, reversionary potential is easily overlooked: a yield is only a meaningful comparable if the property it comes from has a similar relationship between current rent and Market Rent, and a similar timing of lease events -- but that is one test among many, not the only one. Section 5 shows what can go wrong when the income profiles differ.
+
+## 5. Limitations of the simple NIY method
+
+### 5.1 It is a comparison method
+
+The simple NIY method is essentially a comparison approach. The valuation is only as good as the information from deals involving comparable properties. All of the limitations discussed in the previous chapter apply:
+
+-   comparable deals usually involve different buildings, with different tenants and lease structures, and always in different locations;
+-   it is often hard to quantify the effect on price of differences in tenant quality, reversionary potential, lease quality, building quality and location;
+-   comparable deals took place in the past, so they signal pricing levels in the past;
+-   deals may contain idiosyncratic information, or noise and, therefore, prices may reflect the particular motivations, knowledge and circumstances of the buyer or seller;
+-   deals involving similar properties tend to be infrequent; and
+-   variation in reversionary potential can be an important issue.
+
+### 5.2 The problem of reversionary potential
+
+The last point deserves an example. Suppose we are valuing two offices, A and B, on different business parks. They were built at the same time to the same specification and are both let to strong tenants. However, infrastructure improvements near Office B have led to much faster rental growth there. The latest deal, Office C, is on a business park that has not benefited from the infrastructure upgrade. Table 5 summarises the three properties.
+
+**Table 5:** Three offices with different reversionary potential
+
+  -------------------------------------------------------------------------------------------------------
+                            **Office A (subject)**   **Office B (subject)**   **Office C (comparable)**
+  ------------------------- ------------------------ ------------------------ ---------------------------
+  **Rent passing**          £100,000                 £100,000                 £100,000
+
+  **Market Rent**           £125,000                 £175,000                 £125,000
+
+  **Time to next review**   3 years                  1 year                   3 years
+
+  **Price**                 ?                        ?                        £2,000,000
+
+  **Net initial yield**                                                       4.68%
+  -------------------------------------------------------------------------------------------------------
+
+Office C sold for £2,000,000, which reflects a net initial yield of £100,000 ÷ (£2,000,000 × 1.068) = 4.68%. Applying that yield using the simple NIY method gives the same value, £2,000,000, for both Office A and Office B, because both have the same rent passing. For Office A this seems reasonable. It has the same income profile as Office C. For Office B it seems very unlikely. Its Market Rent is 75% above the rent passing, with a review in a year's time, whereas Office C's Market Rent is only 25% above its rent passing, with three years to wait. A buyer would surely pay more for Office B.
+
+The simple NIY method cannot capture this difference, because it looks only at the rent passing today. The information on Market Rent, and on the period until the next rent review or lease expiry, is ignored. Valuing reversionary properties properly requires a method that reflects both -- which leads to the equivalent yield method.
+
+## 6. The equivalent yield method
+
+### 6.1 The idea
+
+The equivalent yield method takes account of both the reversionary potential and the reversionary period. Instead of capitalising only the rent passing, it applies a single yield -- the *equivalent yield* -- to both the rent passing and the Market Rent, valuing each for the period to which it relates. Like the NIY, the equivalent yield is estimated from analysis of comparable sales. It is the single yield that, applied to the rent passing for the period until rent review or lease expiry and the Market Rent of a comparable, reproduces the price paid.
+
+The equivalent yield can be used to value the income in two ways, which give the same answer:
+
+-   the **term and reversion** method values the contracted rent until the next lease event (rent review or lease expiry typically), plus the Market Rent in perpetuity discounted back from that lease event;
+-   the **layer** method values the contracted rent in perpetuity, plus the uplift (Market Rent less contracted rent) in perpetuity discounted back from the next lease event.
+
+One caution about language is that the Market Rent used in the valuation is today's estimate of the rent the property would let for now. It is *not* a forecast of the rent that will be agreed at the review, which could turn out to be more or less. The conventional equivalent yield method uses current Market Rent and leaves any expected rental growth implicit in the yield -- an initial yield again, in the sense discussed in the chapter on target rates and yields. It is tempting to say that the rent "will" rise to £125,000 at the review; strictly, it is the *potential* reversion at today's Market Rent.
+
+Why would anyone accept a yield of, say, 5% if their target rate of return is higher? Because they expect rental growth to make up the difference. The chapter on target rates and yields showed that, broadly, the target rate of return is the initial yield plus expected growth (r = k + g). So whenever a property is bought at a yield below the investor's target rate, there is growth implied in the yield -- even though no growth appears anywhere in the valuation.
+
+This creates a curious feature of the method, which is perhaps more than we need to dwell on here. A growth-implicit yield is applied to the contracted rent, which cannot grow until the review, so that part of the income is, in principle, overvalued. And today's Market Rent is used for an income that can grow, so the reversion is, in principle, undervalued. The two errors tend to offset each other, but not necessarily exactly.
+
+The key point is that the equivalent yield is best thought of as a *unit of comparison*, rather than a measure of return. Analysing a comparable tells us what single yield, applied to both its contracted rent and its Market Rent, produced the price paid. We then use that yield as evidence to estimate the prices of similar properties. As long as the comparables are analysed and the subject is valued in the same way, the method does its job -- depending on how comparable the comparable is...
+
+### 6.2 The steps
+
+Table 6 sets out the steps for the term and reversion version; the layer version is shown in Section 6.4. If there is more than one lease or tenant, the steps are applied to each reversionary lease.
+
+**Table 6:** The equivalent yield method
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Step**   **What to do**
+  ---------- -------------------------------------------------------------------------------------------------------------------------------------------------
+  **1**      Identify the rent paid.
+
+  **2**      Identify the period for which it is payable -- known as the *term*.
+
+  **3**      Estimate the Market Rent, based on analysis of comparable lettings.
+
+  **4**      Estimate the equivalent yield, based on analysis of comparable sales.
+
+  **5**      Calculate the present value of the right to receive the rent paid for the remainder of the term.
+
+  **6**      Calculate the present value of the right to receive the Market Rent in perpetuity, starting at the end of the term -- known as the *reversion*.
+
+  **7**      Add the values from steps 5 and 6.
+
+  **8**      Adjust for purchaser's costs.
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### 6.3 A worked example: term and reversion
+
+A shop was let two years ago at £100,000 per annum on a 15-year lease with five-yearly rent reviews. The current Market Rent is £125,000 per annum. Recent deals suggest that investors are buying similar properties at equivalent yields of 5%, applied to both the contracted rent and the Market Rent.
+
+There are three years until the rent review. The *term* is the right to receive £100,000 per annum for three years. This is the first time in the primer that we have needed the present value of an income for a fixed period, so it is worth slowing down. (Although UK rents are normally paid quarterly in advance, a convention emerged -- probably for ease of calculation -- of analysing deals to find their yields as if the rents were received annually in arrears. For valuation, the yields obtained from the analysis of deals are then applied in the same way, as if the rents were received annually in arrears -- another example of analyse as you value, value as you analyse. The implications go further than we need to go here, and many practising valuers are probably unaware of them.) The value of the term is just a small NPV calculation -- each year's rent discounted at 5% and added up:
+
+**£100,000 ÷ 1.05 + £100,000 ÷ 1.05^2^ + £100,000 ÷ 1.05^3^ = £95,238 + £90,703 + £86,384 = £272,325**
+
+Because the rent is the same each year, it can be taken outside the brackets: £100,000 × (0.9524 + 0.9070 + 0.8638) = £100,000 × 2.7232. The figure 2.7232 is simply the sum of the present values of £1 for each of the three years. It is known as the *Years' Purchase for three years* (or, more generally, the present value of £1 per annum, or of an annuity, for a period certain). Adding up discount factors becomes tedious for long periods, so there is a shortcut:
+
+**YP for n years = (1 − (1 + i)^−n^) ÷ i = (1 − 1.05^−3^) ÷ 0.05 = 2.7232**
+
+The formula has an intuitive interpretation. 1 ÷ i is the YP in perpetuity -- here 20. Multiplying by (1 − 1.05^−3^) subtracts the value of a perpetuity that starts in three years' time, leaving only the first three years. In Excel, ***=PV(0.05,3,-1)*** returns the same 2.7232, and ***=NPV(0.05,100000,100000,100000)*** returns £272,325 directly.
+
+The *reversion* is the right to receive £125,000 per annum in perpetuity, starting in three years' time. Its value is the Market Rent multiplied by the Years' Purchase in perpetuity (1 ÷ 0.05 = 20), which gives its value in three years' time, then discounted back to today using the present value of £1 for three years (1.05^−3^ = 0.8638). Table 7 sets out the valuation.
+
+**Table 7:** Term and reversion valuation at a 5% equivalent yield
+
+  --------------------------------------------------------------------------------
+                                                                **Value**
+  -------------------------------------------- ---------------- ------------------
+  **Term**                                                      
+
+  **Rent passing**                             £100,000         
+
+  **YP 3 years at 5%**                         2.7232           £272,325
+
+  **Reversion**                                                 
+
+  **Market Rent**                              £125,000         
+
+  **YP in perpetuity at 5%**                   20.0000          
+
+  **PV of £1 in 3 years at 5%**                0.8638           £2,159,594
+
+  **Valuation (gross of transaction costs)**                    **£2,431,919**
+
+  **Market Value (÷ 1.068)**                                    **£2,277,078**
+  --------------------------------------------------------------------------------
+
+In Excel, the valuation gross of transaction costs can be calculated in one step: ***=100000\*(1-1.05\^-3)/0.05+125000/0.05\*1.05\^-3***.
+
+### 6.4 The layer method
+
+Another way of doing the same calculation is to split the rental income horizontally rather than vertically. The *core* (also called the bottom slice or hardcore) is the right to receive the current rent of £100,000 in perpetuity. The *top slice* is the right to receive the additional £25,000 -- the difference between Market Rent and the rent passing -- in perpetuity, starting in three years' time. Table 8 shows that, at the same yield, the answer is identical.
+
+**Table 8:** Layer (core and top slice) valuation at a 5% equivalent yield
+
+  ---------------------------------------------------------------------------------------
+                                                                        **Value**
+  ------------------------------------------------------ -------------- -----------------
+  **Core: £100,000 × YP in perpetuity at 5% (20)**                      £2,000,000
+
+  **Top slice: £25,000 × YP in perpetuity at 5% (20)**   £500,000       
+
+  **× PV of £1 in 3 years at 5% (0.8638)**                              £431,919
+
+  **Valuation (gross of transaction costs)**                            **£2,431,919**
+
+  **Market Value (÷ 1.068)**                                            **£2,277,078**
+  ---------------------------------------------------------------------------------------
+
+The layer method is computationally easier. The core is just the rent passing divided by the yield, and only the top slice needs to be deferred -- there is no need for the Years' Purchase for a period certain. In Excel the whole calculation is ***=100000/0.05+25000/0.05\*1.05\^-3***.
+
+Because the same yield is applied to every part of the income, term and reversion and layer methods always give the same answer. (Variations that apply different yields to the different parts are possible, and then the answers differ.)
+
+### 6.5 Back to Offices A, B and C: analyse as you value
+
+The equivalent yield method resolves the problem in Section 5.2. First, analyse the comparable. Office C sold for £2,000,000, so the total invested was £2,136,000. The equivalent yield is the single yield at which the value of its term (£100,000 for three years) and reversion (£125,000 in perpetuity after three years) adds up to £2,136,000. There is no formula for this: it is found by trial and error, or with Excel's Goal Seek. The answer is 5.67%.
+
+Then value the subjects in exactly the same way, at the same yield. Table 9 compares the results with the simple NIY method.
+
+**Table 9:** Offices A and B valued using the simple NIY and equivalent yield methods
+
+  ---------------------------------------------------------------------------------
+                                        **Office A**          **Office B**
+  ------------------------------------- --------------------- ---------------------
+  **Rent passing / Market Rent**        £100,000 / £125,000   £100,000 / £175,000
+
+  **Time to reversion**                 3 years               1 year
+
+  **Simple NIY method (4.68%)**         £2,000,000            £2,000,000
+
+  **Equivalent yield method (5.67%)**   **£2,000,000**        **£2,821,676**
+  ---------------------------------------------------------------------------------
+
+Office A has exactly the same income profile as Office C, so both methods give £2,000,000. But the equivalent yield method values Office B at about £2.8 million, reflecting its much larger reversionary potential and the shorter wait until its rent review. This is the principle of *analyse as you value, value as you analyse.* As long as the comparable is analysed using the same method that is used to value the subject, the method is internally consistent.
+
+But how good a comparable is Office C for Office B? Not very. It does not share B's reversionary potential (25% rental uplift rather than 75%) or its timing (three years to the review rather than one), and it is on a business park that has not benefited from the infrastructure upgrade. The equivalent yield method deals with the first two differences explicitly, because it uses each property's own rent passing, Market Rent and reversionary period. But it then applies C's yield to B, and that yield reflects investors' views on C's location, risk and prospects for rental growth. If investors expect B's rents to keep growing faster, they may accept a lower equivalent yield for it -- for a given target rate of return, a lower yield implies higher expected growth -- and its value would be higher still. The method is an improvement, but it does not turn a poor comparable into a good one. Ideally, the valuer would look for sales of reversionary offices on B's own business park, or in locations with similar prospects. 'Ideally' is doing a lot of work here given the low turnover in the commercial real estate market and the heterogeneity of the stock.
+
+## 7. Choosing and using the methods
+
+Because of typical lease structures -- long leases with periodic, often upward-only, rent reviews -- a distinctive approach to market valuation using the income method seems to have evolved in the UK and the Republic of Ireland. The simple NIY method can be useful, but it can be problematic for reversionary assets. It is widely used in other markets that do not have the same reversionary lease patterns, sometimes under a different name, such as the *direct capitalisation* method.
+
+The equivalent yield method is generally regarded as the most sensible approach to estimating the Market Value of reversionary properties. But it is still essentially comparison-based: investment transactions are analysed to find the single yield that, applied to the rent passing and the Market Rent, reproduces the sale price, and these yields are then used to estimate the Market Values of similar properties. Whatever method is used, the rule is to analyse as you value. And it seems reasonable to say that the valuation uncertainty generated by the quality of the comparables is usually much greater than the uncertainty generated by the choice of valuation method.
+
+### 7.1 Loose ends
+
+There is a need to draw a line somewhere. Topics that are covered in more depth later in the programme include:
+
+-   calculating equivalent yields by analysing deals in more detail;
+-   variations of the term and reversion and layer methods, including the use of different yields for different parts of the income;
+-   applications to other types of lease structure, such as over-rented and vacant properties, leasehold interests and lease incentives.
+
+## 8. Summary
+
+-   The simple NIY method involves simple calculations, using three pieces of information: the rent paid, the net initial yield and purchaser's costs.
+-   The rent paid is a fact; the yield is an estimate. Deals yield yields, which are then used to value similar properties.
+-   Purchaser's costs -- about 6.8% of the price for larger properties in England -- must be allowed for both when analysing comparables and when valuing the subject.
+-   The simple NIY method ignores Market Rent and the timing of the reversion, so it can mislead when properties differ in reversionary potential.
+-   The equivalent yield method values the term and the reversion (or the core and top slice) at a single yield, derived from comparables in the same way.
+-   Analyse as you value. The quality of the comparables usually matters more than the choice of method.
+
+## 9. Practice questions
+
+**Question 1.** Assuming purchaser's costs of 6.8% of the price paid, what is the total amount invested if an investor pays £10 million for a property?
+
+**Question 2.** An investor has invested a total of £10 million (price plus purchaser's costs) in a property. Assuming purchaser's costs of 6.8%, how much did they pay for the property, and how much were the purchaser's costs?
+
+**Question 3.** An investor invests a total of £5,000,000 (price plus purchaser's costs of 6.8%) in a property. The current rent paid is £250,000. What is the net initial yield?
+
+**Question 4.** An investor buys a property for £20 million. The current rent paid is £961,200. Assuming purchaser's costs of 6.8%, what is the net initial yield?
+
+**Question 5.** A commercial property has a current rent paid of £1,250,000. Recent deals indicate that similar properties are selling at net initial yields of 5%. Estimate its Market Value, assuming purchaser's costs of 6.8%.
+
+**Question 6.** Property A, a shop, was let two years ago at £100,000 per annum on a 10-year lease with a rent review after five years. The current Market Rent is £125,000. It is rated 3\* on CoStar, and its tenant's Dun & Bradstreet PAYDEX score is 85. It recently sold for £2,000,000, reflecting a NIY of 4.68%. Property B, the smaller shop next door, was let 21 months ago at £90,000 per annum on a 15-year lease with five-yearly rent reviews. Its current Market Rent is £112,500. It is rated 3\* on CoStar, and its tenant's PAYDEX score is 75. (a) How comparable are the two properties in terms of location, quality of premises, reversionary potential, tenant covenant and unexpired lease term? (b) Using the simple NIY method, estimate the Market Value of Property B.
+
+**Question 7.** A shop was let three years ago at £250,000 per annum on a 15-year lease with five-yearly rent reviews. The current Market Rent is £300,000. Similar shops are selling at equivalent yields of 5%. Value the shop using both the term and reversion and the layer methods, assuming purchaser's costs of 6.8%.
+
+### Answers
+
+**Question 1.** £10,000,000 × 1.068 = £10,680,000.
+
+**Question 2.** Price = £10,000,000 ÷ 1.068 = £9,363,296. Purchaser's costs = £10,000,000 − £9,363,296 = £636,704. Check: 6.8% of £9,363,296 is £636,704.
+
+**Question 3.** NIY = £250,000 ÷ £5,000,000 = 5%. (The total invested already includes purchaser's costs, so no adjustment is needed.)
+
+**Question 4.** NIY = £961,200 ÷ (£20,000,000 × 1.068) = £961,200 ÷ £21,360,000 = 4.5%.
+
+**Question 5.** Market Value = £1,250,000 ÷ 0.05 ÷ 1.068 = £23,408,240.
+
+**Question 6.** (a) Location: very similar. Quality of premises: the CoStar ratings suggest similar quality. Reversionary potential: both tenants pay 80% of Market Rent; Property A's rent review is in 3 years and Property B's in 3.25 years, so A is slightly better because its potential uplift comes sooner. Tenant covenant: Property B's tenant has the lower PAYDEX score, so is the weaker covenant. Unexpired term: A has 8 years to lease expiry and B has 13.25 years, so B's income is notably more secure, albeit from a weaker tenant. (b) Market Value = £90,000 ÷ 0.0468 ÷ 1.068 = £1,800,000 (to the nearest £1,000). B has 90% of A's rent and is valued at 90% of A's price. Note that the simple NIY method ignores the information on Market Rent and the timing of the reversion.
+
+**Question 7.** Term: £250,000 × YP 2 years at 5% (1.8594) = £464,853. Reversion: £300,000 × YP in perpetuity at 5% (20) × PV of £1 in 2 years at 5% (0.9070) = £5,442,177. Valuation gross of transaction costs = £5,907,029. Layer method: core £250,000 × 20 = £5,000,000; top slice £50,000 × 20 × 0.9070 = £907,029; valuation gross of transaction costs = £5,907,029 -- the same. Market Value = £5,907,029 ÷ 1.068 = £5,530,926.
+
+## Further reading
+
+Baum, A., Crosby, N. and Devaney, S. (2021) *Property Investment Appraisal*, 4th edn. Chichester: Wiley-Blackwell.
+
+Baum, A., Mackmin, D. and Nunnington, N. (2018) *The Income Approach to Property Valuation*, 7th edn. Abingdon: Routledge.
+
+RICS (2023) *Comparable Evidence in Real Estate Valuation*, RICS professional standard, 1st edn (reissued April 2023). London: RICS.
+
+Wyatt, P. (2013) *Property Valuation*, 2nd edn. Chichester: Wiley-Blackwell.

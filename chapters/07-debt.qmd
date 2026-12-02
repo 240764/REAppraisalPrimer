@@ -1,0 +1,459 @@
+
+# Introducing Debt into Real Estate Appraisal
+
+::: {.content-visible when-format="html"}
+![](../images/ch7/cover.png){.chapter-cover fig-alt="Cover page for Introducing Debt into Real Estate Appraisal"}
+:::
+
+
+## 1. Introduction
+
+Most real estate investors borrow. Debt -- also called leverage, gearing or borrowing -- changes both the returns an investor can expect and the risks they face, so it needs to be built into the appraisal. This chapter introduces the basics: how debt affects the cash flows and returns to the investor, the main types of loan, the key loan terms and the main lenders.
+
+There is some overlap with earlier chapters. The chapter on target rates of return and yields noted that leverage affects required returns and promised a fuller treatment later; this is it. The chapter on cash flow modelling appraised a hypothetical West End office without debt. Section 9 returns to that example and adds an interest-only loan, so that the effect of debt can be seen on a familiar cash flow.
+
+As with earlier chapters, this is an introduction. The examples are simplified -- loan fees, hedging costs and tax are ignored -- and there is a great deal more to real estate finance than can be covered here. More detail follows later in the programme.
+
+By the end of this chapter you should have a better understanding of:
+
+-   how borrowing amplifies returns -- upwards and downwards -- and why the cost of debt relative to the unlevered return matters;
+-   how to build a simple levered cash flow, and calculate the levered IRR, profit and equity multiple;
+-   why investors borrow, and the main types of debt and loan repayment structure;
+-   how to calculate the repayments on an amortising loan;
+-   the key loan terms that lenders use to manage risk, and who the main lenders are;
+-   how an interest-only loan changes the returns on the hypothetical West End office.
+
+## 2. The leverage effect: a quick example
+
+Suppose you buy a house for £1,000,000 and sell it a year later for £1,100,000. To keep things simple, ignore fees, rent and other costs. Because there is only one period, the IRR is simply the profit divided by the equity invested. Table 1 shows what happens with and without a loan of £900,000, repaid at the end of the year with interest at different rates.
+
+**Table 1:** The leverage effect over one year: the price rises to £1,100,000
+
+  -----------------------------------------------------------------------------------------------------------------------------------------
+  **Scenario**                     **Equity invested**   **Loan repaid with interest**   **Cash back to investor**   **Profit**   **IRR**
+  -------------------------------- --------------------- ------------------------------- --------------------------- ------------ ---------
+  **No loan**                      £1,000,000            --                              £1,100,000                  £100,000     10%
+
+  **£900,000 loan, no interest**   £100,000              £900,000                        £200,000                    £100,000     100%
+
+  **£900,000 loan at 5%**          £100,000              £945,000                        £155,000                    £55,000      55%
+
+  **£900,000 loan at 10%**         £100,000              £990,000                        £110,000                    £10,000      10%
+
+  **£900,000 loan at 15%**         £100,000              £1,035,000                      £65,000                     −£35,000     −35%
+  -----------------------------------------------------------------------------------------------------------------------------------------
+
+The loan-to-value (LTV) ratio is £900,000 ÷ £1,000,000 = 90%. Several lessons stand out. First, borrowing amplifies returns: a 10% gain on the property becomes a 55% return on equity if the loan costs 5%. Second, the profit always falls by the interest paid. Third, when the cost of debt equals the unlevered return (10%), borrowing makes no difference to the IRR -- but it still makes a big difference to the profit, which falls from £100,000 to £10,000, because only a tenth as much equity is earning that 10%. Fourth, when debt costs more than the property earns, borrowing destroys returns: at 15% the investor loses £35,000 even though the house has risen in value.
+
+Now suppose the price *falls* by £100,000, so the house is sold for £900,000 (Table 2). Assume the loan must be repaid in full, so the investor has to find any shortfall from elsewhere.
+
+**Table 2:** The leverage effect over one year: the price falls to £900,000
+
+  -----------------------------------------------------------------------------------------------------------------------------------------
+  **Scenario**                     **Equity invested**   **Loan repaid with interest**   **Cash back to investor**   **Profit**   **IRR**
+  -------------------------------- --------------------- ------------------------------- --------------------------- ------------ ---------
+  **No loan**                      £1,000,000            --                              £900,000                    −£100,000    −10%
+
+  **£900,000 loan, no interest**   £100,000              £900,000                        £0                          −£100,000    −100%
+
+  **£900,000 loan at 5%**          £100,000              £945,000                        −£45,000                    −£145,000    −145%
+
+  **£900,000 loan at 10%**         £100,000              £990,000                        −£90,000                    −£190,000    −190%
+
+  **£900,000 loan at 15%**         £100,000              £1,035,000                      −£135,000                   −£235,000    −235%
+  -----------------------------------------------------------------------------------------------------------------------------------------
+
+Without a loan, a 10% fall in price costs the investor 10% of their equity. With a 90% loan, the same fall wipes out all of their equity even if the loan is interest-free -- and once interest is added, they lose more than they put in. Leverage amplifies losses just as it amplifies gains. (With a non-recourse loan, the investor could hand the house to the lender and walk away, limiting the loss to their equity; the lender would bear the rest. Section 5.1 returns to this.)
+
+## 3. Why borrow, and why model it?
+
+### 3.1 Some basics
+
+For any investment, leverage tends to increase both risk and return. Historically, much real estate investment has been funded by bank loans, but non-bank lenders have become increasingly important (Section 8). Because most investment properties produce a regular income, interest -- and sometimes part or all of the principal (the amount borrowed) -- is usually paid during the holding period, out of the rent. Some other basic features of real estate lending are that:
+
+-   lenders normally lend only part of the value or cost of a property;
+-   there can be several lenders, with different rights to the property's cash flow;
+-   lenders taking more risk tend to charge higher interest;
+-   some types of lender may also take an equity stake -- a share of the profits.
+
+### 3.2 Why borrow?
+
+Investors borrow for several reasons:
+
+-   they do not have enough capital of their own;
+-   they want to spread their equity across more assets, to diversify;
+-   they want to benefit from the tax shield -- interest is usually deductible against taxable income;
+-   they want to transfer some of the risk to the lender;
+-   they want to enhance the return on their equity.
+
+### 3.3 Why model it?
+
+Investors who borrow need to work out what their return after debt might be, how different forms of finance affect their return and risk, and which funding structure to choose. They also need to show lenders that the investment is viable after debt -- that the rent will comfortably cover the interest, for example. All of this requires the debt cash flows to be built into the cash flow model.
+
+## 4. A simple levered cash flow
+
+### 4.1 The unlevered starting point
+
+The figures in this section are deliberately basic, to avoid distracting detail. The principles are the same when more detail is added -- fees, costs, voids, more periods -- and for larger numbers. An investor pays £100 for a property, receives rent of £5 a year for five years, and sells it for £110 at the end of year 5 (Table 3).
+
+**Table 3:** A simple unlevered cash flow
+
+  ------------------------------------------------------------------------------------------------------
+  **Year**                  **0**          **1**       **2**       **3**       **4**       **5**
+  ------------------------- -------------- ----------- ----------- ----------- ----------- -------------
+  **Purchase price**        −£100.00                                                       
+
+  **Rental income**                        £5.00       £5.00       £5.00       £5.00       £5.00
+
+  **Sale proceeds**                                                                        £110.00
+
+  **Unlevered cash flow**   **−£100.00**   **£5.00**   **£5.00**   **£5.00**   **£5.00**   **£115.00**
+  ------------------------------------------------------------------------------------------------------
+
+The investor puts in £100 and gets £135 back: a profit of £35, an equity multiple of 1.35 and an IRR of 6.75% a year. What happens if part of the purchase is funded by an interest-only loan? The answer depends on two things: the size of the loan and the interest rate.
+
+### 4.2 Adding an interest-only loan
+
+Now suppose the investor borrows 70% of the price -- £70 -- at 4% a year. The loan is interest-only: interest of £2.80 is paid at the end of each year, and the £70 is repaid in full when the property is sold. The investor's own equity is £30 (Table 4).
+
+**Table 4:** A simple levered cash flow: 70% LTV at 4%
+
+  ----------------------------------------------------------------------------------------------------
+  **Year**                  **0**         **1**       **2**       **3**       **4**       **5**
+  ------------------------- ------------- ----------- ----------- ----------- ----------- ------------
+  **Unlevered cash flow**   −£100.00      £5.00       £5.00       £5.00       £5.00       £115.00
+
+  **Loan drawdown**         £70.00                                                        
+
+  **Interest**                            −£2.80      −£2.80      −£2.80      −£2.80      −£2.80
+
+  **Loan repayment**                                                                      −£70.00
+
+  **Levered cash flow**     **−£30.00**   **£2.20**   **£2.20**   **£2.20**   **£2.20**   **£42.20**
+  ----------------------------------------------------------------------------------------------------
+
+Three things have changed:
+
+-   **The IRR has nearly doubled**, from 6.75% to 12.53%. In effect, 70% of the purchase that was "costing" the investor 6.75% a year now costs only 4%. The investor keeps the difference, and earns it on a much smaller equity stake.
+-   **The profit has fallen** by £14, from £35 to £21. This is not a coincidence. The drawdown and repayment of the loan cancel each other out, so the only extra cash flow is the interest: 5 × £2.80 = £14. (In practice there would also be arrangement, legal and exit fees.)
+-   **The equity multiple has risen**, from 1.35 to £51 ÷ £30 = 1.70.
+
+### 4.3 What if the cost of debt changes?
+
+Table 5 repeats the calculation at interest rates of 6.75% -- roughly the unlevered IRR -- and 9%.
+
+**Table 5:** The effect of the interest rate on returns to equity (70% LTV)
+
+  --------------------------------------------------------------------------------------------------------------
+  **Measure**                                 **Unlevered**   **70% at 4%**   **70% at 6.75%**   **70% at 9%**
+  ------------------------------------------- --------------- --------------- ------------------ ---------------
+  **Levered annual cash flow (years 1--4)**   £5.00           £2.20           £0.28              −£1.30
+
+  **IRR**                                     6.75%           12.53%          6.74%              2.06%
+
+  **Profit**                                  £35.00          £21.00          £11.38             £3.50
+
+  **Equity multiple**                         1.35            1.70            1.38               1.12
+  --------------------------------------------------------------------------------------------------------------
+
+When the cost of debt is (almost) the same as the unlevered IRR, borrowing has a negligible effect on the IRR. (The levered IRR is not exactly 6.75%, because the unlevered IRR is not exactly 6.75% either.) Profit still falls by the interest paid, and the equity multiple rises only marginally.
+
+When debt costs more than the unlevered IRR, leverage works against the investor. Borrowing at 9% to fund an asset that returns 6.75% reduces the IRR to 2.06%, profit falls to £3.50, and the equity multiple falls well below its unlevered level. The rent no longer covers the interest, so the investor must find £1.30 a year from elsewhere.
+
+The general rule is:
+
+-   if the cost of debt is below the unlevered IRR, leverage increases the IRR on equity (*positive leverage*);
+-   if it is equal, leverage has little effect on the IRR;
+-   if it is above, leverage reduces the IRR (*negative leverage*).
+
+In every case, the profit falls by the amount of interest paid.
+
+### 4.4 Sensitivity to the loan and to the property's performance
+
+Table 6 shows how the levered IRR varies with the LTV ratio and the interest rate. Reading across a row, a higher interest rate reduces the IRR; reading down a column, a higher LTV magnifies whatever the debt is doing -- positive leverage becomes more positive, and negative leverage more negative.
+
+**Table 6:** Levered IRR by LTV ratio and interest rate
+
+  ---------------------------------------------------------------------------
+  **LTV ratio**        **2%**     **4%**     **6%**     **8%**     **10%**
+  -------------------- ---------- ---------- ---------- ---------- ----------
+  **0% (unlevered)**   6.75%      6.75%      6.75%      6.75%      6.75%
+
+  **30%**              8.69%      7.87%      7.05%      6.24%      5.42%
+
+  **50%**              11.20%     9.32%      7.45%      5.58%      3.71%
+
+  **60%**              13.33%     10.55%     7.78%      5.02%      2.28%
+
+  **70%**              16.77%     12.53%     8.31%      4.14%      0.00%
+
+  **80%**              23.30%     16.24%     9.30%      2.51%      −4.14%
+
+  **90%**              40.97%     25.96%     11.80%     −1.42%     −13.71%
+  ---------------------------------------------------------------------------
+
+Leverage also magnifies the effect of the property's own performance. Table 7 keeps the loan at 70% and 4%, and varies the rent and the sale price together.
+
+**Table 7:** Unlevered and levered IRR as the property's performance varies (70% LTV at 4%)
+
+  ----------------------------------------------------------------------------
+  **Rent per year**   **Sale price**    **Unlevered IRR**   **Levered IRR**
+  ------------------- ----------------- ------------------- ------------------
+  **£3.00**           £90               1.04%               −7.00%
+
+  **£4.00**           £100              4.00%               4.00%
+
+  **£5.00**           **£110**          **6.75%**           **12.53%**
+
+  **£6.00**           £120              9.32%               19.68%
+
+  **£7.00**           £130              11.75%              25.96%
+  ----------------------------------------------------------------------------
+
+When the property does well, the investor's return rises much faster with debt than without it. When it does badly, it falls much faster. Notice the row where the unlevered IRR is exactly 4% -- the cost of debt -- and leverage makes no difference. This is why there is a positive relationship between the level of debt and the volatility of returns.
+
+## 5. Types of debt and loan
+
+### 5.1 Typical senior real estate debt
+
+A typical commercial real estate investment loan:
+
+-   is secured on a specific property and is non-recourse or limited recourse -- if the borrower defaults, the lender can take the property, but has little or no claim on the borrower's other assets;
+-   comes from a bank or, increasingly, a non-bank lender;
+-   gives the lender interest but no other financial interest in the property;
+-   has an LTV ratio that might be 40%, 50% or 60% -- it varies with the market cycle, the asset, the lender, the borrower, the security and the other loan terms;
+-   may have a fixed or variable interest rate, sometimes with caps or collars to limit how far a variable rate can move;
+-   usually carries an arrangement fee, and often exit and other fees.
+
+### 5.2 Repayment structures
+
+The first consideration is how the loan is repaid. There are three main structures:
+
+-   **Interest-only with a bullet repayment.** Interest is paid each period and the whole principal is repaid at the end, usually from the sale or refinancing of the property. This is the structure used in Section 4 and Section 9.
+-   **Amortising.** Each payment covers the interest and repays part of the principal, so the loan balance falls over time (Section 5.3).
+-   **Rolled-up interest with a bullet repayment.** Nothing is paid until the end, when the principal and all the accumulated interest are repaid together. This is common in development finance, where there is no income to pay interest from, but it is the most risky structure for the lender. For example, £8 million borrowed for five years at 6% with interest rolled up would require a single payment of £8,000,000 × 1.06^5^ = £10,705,805 at the end of year 5, of which £2,705,805 is interest.
+
+There may also be ongoing costs, such as the cost of regular valuations and, for development loans, project monitoring.
+
+### 5.3 Amortisation
+
+An amortising loan is repaid through a series of equal payments, each made up of interest and a repayment of principal. As the balance falls, the interest element shrinks and the principal element grows. The payment can be found by dividing the loan by the present value of £1 per annum -- the Years' Purchase for a period certain introduced in the chapter on net initial and equivalent yields:
+
+**Annual payment = Loan ÷ \[(1 − (1 + i)^−n^) ÷ i\]**
+
+For example, the annual payment needed to repay a loan of £10,000,000 over five years at 5%, with payments annually in arrears, is:
+
+**£10,000,000 ÷ \[(1 − 1.05^−5^) ÷ 0.05\] = £10,000,000 ÷ 4.3295 = £2,309,748**
+
+In Excel, ***=PMT(0.05,5,-10000000)*** gives the same answer. Table 8 shows the amortisation schedule.
+
+**Table 8:** Amortisation schedule: £10 million over five years at 5%
+
+  -------------------------------------------------------------------------------------------------------
+  **Year**    **Payment**       **Interest**     **Principal repaid**   **Loan balance at end of year**
+  ----------- ----------------- ---------------- ---------------------- ---------------------------------
+  **0**                                                                 £10,000,000
+
+  **1**       £2,309,748        £500,000         £1,809,748             £8,190,252
+
+  **2**       £2,309,748        £409,513         £1,900,235             £6,290,017
+
+  **3**       £2,309,748        £314,501         £1,995,247             £4,294,769
+
+  **4**       £2,309,748        £214,738         £2,095,010             £2,199,760
+
+  **5**       £2,309,748        £109,988         £2,199,760             £0
+
+  **Total**   **£11,548,740**   **£1,548,740**   **£10,000,000**        
+  -------------------------------------------------------------------------------------------------------
+
+Each year's interest is 5% of the opening balance, and the principal repaid is the payment less the interest. The present value of the five payments at 5% is exactly £10,000,000 -- the lender earns 5% on the money outstanding. Notice, too, that the principal repaid grows at 5% a year: as each year's repayment reduces the balance, the next year's interest falls by 5% of that repayment, and the principal element rises by the same amount.
+
+### 5.4 Partial amortisation
+
+Loans can also be partially amortising. For example, of a £10 million loan, £5 million might be interest-only, repaid at the end, while the other £5 million is amortised over the loan period.
+
+### 5.5 What goes wrong?
+
+Loans go into default when the borrower fails to meet the terms. This may be because of:
+
+-   unpaid interest -- the rent no longer covers the interest, perhaps because a tenant has left;
+-   unpaid principal -- the borrower cannot repay or refinance the loan at maturity, perhaps because values have fallen;
+-   a breach of a covenant, such as a maximum LTV or loan-to-cost (LTC) ratio, or a minimum interest cover ratio;
+-   a combination of these, or other breaches of the loan agreement.
+
+## 6. The capital stack
+
+Larger investments are often funded by several layers of finance, known together as the *capital stack*. The two main types of debt are:
+
+-   **senior debt** -- the first claim on the property's cash flow and on the property itself if things go wrong, and therefore the lowest risk and the lowest interest rate;
+-   **junior or mezzanine debt** -- ranking behind senior debt, but ahead of the equity. It fills part of the gap between the senior loan and the equity, at a higher interest rate, and sometimes with a share of the profits.
+
+The equity sits at the bottom of the stack: it is paid last, absorbs losses first, and receives whatever is left after all the lenders have been paid. The further down the stack, the higher the risk and the higher the return required.
+
+## 7. Loan terms and risk mitigation
+
+### 7.1 Security
+
+Lenders and borrowers pull in opposite directions on security. Lenders usually seek to maximise it, through:
+
+-   rights over specified assets, such as a charge over the property;
+-   charges over the borrowing company's other assets;
+-   personal guarantees, for smaller borrowers.
+
+Borrowers seek to minimise it -- limited or no recourse -- for example by giving a charge only over the property itself, and by holding the property in a special purpose vehicle (SPV) that is bankruptcy remote from the rest of their business.
+
+### 7.2 Reducing risk through loan design
+
+Lenders also manage their risk through the terms of the loan. The most important are:
+
+-   **loan-to-value (LTV) or loan-to-cost (LTC) ratios** -- the loan as a percentage of the property's value, or of the total cost of a development;
+-   **interest cover ratio (ICR)** -- the net rent divided by the interest payable; and **debt service cover ratio (DSCR)** -- the net rent divided by interest *plus* any scheduled principal repayments;
+-   **variable interest rates**, which pass interest rate risk to the borrower;
+-   **covenants and penalties** -- for example, a maximum LTV or minimum ICR that, if breached, allows the lender to intervene;
+-   **guarantees and insurance**.
+
+Before lending, lenders also carry out due diligence. In corporate lending, the focus is on the strength of the company -- its balance sheet, cash flow and assets. In project lending, it is on the property: its value, costs, income projections and risks. Lenders can also spread risk by diversifying across many loans, by syndicating large loans among several lenders led by one bank, and by securitising loans -- packaging them into bonds sold to investors.
+
+## 8. The lenders
+
+The main types of lender to UK commercial real estate are:
+
+-   domestic and international banks, including investment banks;
+-   institutional investors -- insurance companies, private equity and other fund managers, sovereign wealth funds and family offices;
+-   specialist real estate finance providers, including debt funds;
+-   fintech lenders.
+
+The lending market has been transformed since the global financial crisis. The best source on the UK market is the Bayes Business School Commercial Real Estate Lending Report (formerly the Cass report). According to its latest year-end survey, £52.7 billion of new commercial real estate loans were written in 2025, the highest for a decade. Debt funds' share of the UK real estate lending market had risen to 31%, from 15% in 2020, and together with insurance companies, these alternative lenders held 45% of all outstanding UK commercial real estate loans. Most major institutional investment managers now have significant allocations to private credit, part of which involves lending against real estate, and many both originate and trade loans.
+
+## 9. Back to the West End office
+
+### 9.1 The loan
+
+The chapter on cash flow modelling appraised a hypothetical West End office let at £6,500,000 a year, with a rent review in two years' time and a projected sale at the end of year 7 for £178,302,863. At the asking price of £150,000,000, the unlevered IRR was 7.12%. Now suppose the investor buys at the asking price with an interest-only loan:
+
+-   LTV ratio of 60%, so the loan is 60% × £150,000,000 = £90,000,000 and the equity is £60,000,000;
+-   interest at 6% a year, payable annually in arrears: £5,400,000 a year;
+-   the whole £90,000,000 repaid from the sale proceeds at the end of year 7;
+-   no arrangement, legal or exit fees, and no other loan costs.
+
+All the other simplifications in the cash flow modelling chapter still apply -- transaction costs, property-level costs and voids are ignored, and rent is received annually in arrears.
+
+### 9.2 The levered cash flow
+
+Table 9 adds the loan to the cash flow.
+
+**Table 9:** The West End office: unlevered and levered cash flows (60% LTV, 6% interest-only)
+
+  -----------------------------------------------------------------------------------------------------------
+  **Year**   **Unlevered cash flow**   **Loan drawdown / repayment**   **Interest**   **Levered cash flow**
+  ---------- ------------------------- ------------------------------- -------------- -----------------------
+  **0**      −£150,000,000             £90,000,000                                    −£60,000,000
+
+  **1**      £6,500,000                                                −£5,400,000    £1,100,000
+
+  **2**      £6,500,000                                                −£5,400,000    £1,100,000
+
+  **3**      £7,879,688                                                −£5,400,000    £2,479,688
+
+  **4**      £7,879,688                                                −£5,400,000    £2,479,688
+
+  **5**      £7,879,688                                                −£5,400,000    £2,479,688
+
+  **6**      £7,879,688                                                −£5,400,000    £2,479,688
+
+  **7**      £186,182,551              −£90,000,000                    −£5,400,000    £90,782,551
+  -----------------------------------------------------------------------------------------------------------
+
+Table 10 compares the results.
+
+**Table 10:** The West End office: unlevered and levered returns
+
+  ---------------------------------------------------------------------------------
+  **Measure**                    **Unlevered**        **Levered (60% LTV at 6%)**
+  ------------------------------ -------------------- -----------------------------
+  **Equity invested**            £150,000,000         £60,000,000
+
+  **IRR**                        7.12%                8.54%
+
+  **Profit**                     £80,701,301          £42,901,301
+
+  **Equity multiple**            1.54                 1.72
+  ---------------------------------------------------------------------------------
+
+The results follow the pattern of Section 4. The cost of debt (6%) is below the unlevered IRR (7.12%), so leverage is positive: the IRR on equity rises to 8.54% and the equity multiple to 1.72. Profit falls by exactly the interest paid, 7 × £5,400,000 = £37,800,000.
+
+### 9.3 A closer look at the cash flow
+
+The debt is not free of strain. In years 1 and 2, the rent of £6,500,000 covers the interest of £5,400,000 only 1.20 times, leaving the investor £1,100,000 a year. After the rent review, the interest cover ratio rises to £7,879,688 ÷ £5,400,000 = 1.46 times -- assuming the tenant stays and pays. A lender would look closely at these figures. If the projected sale price is achieved, the LTV at exit would be about 50% (£90,000,000 ÷ £178,302,863).
+
+The positive leverage also depends on the forecasts. Much of the unlevered return comes from the rent review, rental growth and the sale price at the end of year 7. If these do not materialise, the unlevered IRR falls -- and if it falls below the 6% cost of debt, leverage starts to work against the investor, as Section 9.4 shows.
+
+### 9.4 Sensitivity
+
+Section 5.7 of the cash flow modelling chapter showed that the exit yield is the most important assumption in this appraisal. Table 11 shows how leverage changes that sensitivity.
+
+**Table 11:** West End office: IRR by exit yield and LTV ratio (6% interest-only)
+
+  ---------------------------------------------------------------------------
+  **Exit yield**   **Unlevered**   **40% LTV**   **60% LTV**   **80% LTV**
+  ---------------- --------------- ------------- ------------- --------------
+  **4.5%**         8.48%           9.87%         11.39%        14.97%
+
+  **5.0%**         7.12%           7.78%         8.54%         10.43%
+
+  **5.5%**         5.91%           5.86%         5.80%         5.63%
+
+  **6.0%**         4.84%           4.07%         3.12%         0.27%
+  ---------------------------------------------------------------------------
+
+At an exit yield of 5% or below, more debt means a higher IRR. But if the exit yield is 5.5%, the unlevered IRR falls below the 6% cost of debt and leverage starts to reduce returns; at 6%, an 80% LTV loan wipes out almost all of the return. The interest rate matters in the same way: at 60% LTV, the levered IRR falls to 7.26% if the loan costs 7%, and to 6.00% if it costs 8% -- below the unlevered IRR.
+
+One final point. The investor's target rate of 7.5% was set for the unlevered property. The levered equity is riskier -- its returns are more volatile -- so an investor would normally expect a higher return on it. A levered IRR of 8.54% is not automatically "better" than an unlevered IRR of 7.12%: it is a higher expected return for a higher risk.
+
+## 10. Summary
+
+-   Debt changes the risk--return profile of an investment. There is a positive relationship between the level of debt and the volatility of returns.
+-   If the cost of debt is below the unlevered IRR, leverage increases the IRR on equity; if it is above, leverage reduces it. In every case, profit falls by the interest (and fees) paid.
+-   The advantages of debt include the tax shield on interest, the potential to amplify returns, the transfer of some risk to the lender, and diversification -- more assets for the same equity.
+-   The disadvantages include lower profits, more volatile returns, refinancing risk, reduced managerial control and flexibility, and transaction costs.
+-   Loans may be interest-only, amortising or have rolled-up interest. Amortising payments can be calculated using the present value of £1 per annum.
+-   Lenders manage risk through security, LTV/LTC ratios, interest and debt service cover ratios, covenants and due diligence. Senior debt ranks ahead of mezzanine debt, which ranks ahead of equity.
+-   Non-bank lenders now hold a large and growing share of UK commercial real estate debt.
+-   In the West End example, 60% debt at 6% raised the IRR from 7.12% to 8.54% and reduced the profit by the £37.8 million of interest paid. The gain depends on the forecasts: at an exit yield of 5.5% or more, the debt reduces returns.
+
+## 11. Practice questions
+
+**Question 1.** You buy a property for £500,000 with an 80% LTV loan at 4% interest, payable with the principal at the end of the year. A year later you sell it for £540,000. Ignoring fees and income, what is your unlevered IRR, and what is your levered IRR?
+
+**Question 2.** Using the simple cash flow in Section 4 (£100 price, £5 rent, £110 sale after five years), what are the levered IRR, profit and equity multiple with a 50% LTV interest-only loan at 5%?
+
+**Question 3.** Calculate the annual payment needed to repay a loan of £5,000,000 over ten years at 6%, with payments annually in arrears. What is the total interest paid? How much of the first payment is interest, and how much is principal?
+
+**Question 4.** How much would have to be repaid at the end of the loan if £8,000,000 were borrowed for five years at 6% with interest rolled up?
+
+**Question 5.** Recalculate the levered IRR for the West End office with a 70% LTV interest-only loan at 6%. Why does the IRR rise? What is the interest cover ratio in year 1?
+
+**Question 6.** In the West End example, explain why the loan increases the IRR but reduces the profit.
+
+### Answers
+
+**Question 1.** Unlevered IRR = £40,000 ÷ £500,000 = 8%. Levered: equity £100,000; loan £400,000; interest £16,000. Cash back = £540,000 − £400,000 − £16,000 = £124,000, so the levered IRR = £24,000 ÷ £100,000 = 24%.
+
+**Question 2.** Equity £50; interest £2.50 a year; levered cash flow −£50, then £2.50 a year for four years and £62.50 in year 5. IRR = 8.38%. Profit = £35 − 5 × £2.50 = £22.50. Equity multiple = £72.50 ÷ £50 = 1.45.
+
+**Question 3.** Payment = £5,000,000 ÷ \[(1 − 1.06^−10^) ÷ 0.06\] = £679,340 (***=PMT(0.06,10,-5000000)***). Total interest = 10 × £679,340 − £5,000,000 = £1,793,398. Year 1 interest = 6% × £5,000,000 = £300,000, so principal repaid = £379,340. The principal repaid then grows at 6% a year, reaching £640,887 in year 10.
+
+**Question 4.** £8,000,000 × 1.06^5^ = £10,705,805, of which £2,705,805 is interest.
+
+**Question 5.** Loan £105,000,000; equity £45,000,000; interest £6,300,000 a year. Levered IRR = 9.22%. It rises because the 6% cost of debt is below the 7.12% unlevered IRR, and more of the purchase is funded at that lower cost. But the year 1 interest cover ratio is only £6,500,000 ÷ £6,300,000 = 1.03 times -- the rent barely covers the interest.
+
+**Question 6.** Profit falls by the interest paid (£37.8 million), because the loan drawdown and repayment cancel out. But the IRR is a rate of return on the equity invested, which falls from £150 million to £60 million. Because the 6% cost of debt is below the 7.12% unlevered IRR, the investor earns more on the borrowed £90 million than it costs, and that surplus accrues to a much smaller equity stake.
+
+## Further reading
+
+Baum, A., Crosby, N. and Devaney, S. (2021) *Property Investment Appraisal*, 4th edn. Chichester: Wiley-Blackwell.
+
+Baum, A. and Hartzell, D. (2021) *Real Estate Investment and Finance: Strategies, Structures, Decisions*, 2nd edn. Chichester: Wiley.
+
+Lux, N. (bi-annual) *Bayes Business School Commercial Real Estate Lending Report*. London: Bayes Business School.

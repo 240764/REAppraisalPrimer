@@ -1,0 +1,435 @@
+
+# Core Concepts and Context in Real Estate Appraisal
+
+::: {.content-visible when-format="html"}
+![](../images/ch2/cover.png){.chapter-cover fig-alt="Cover page for Core Concepts and Context in Real Estate Appraisal"}
+:::
+
+
+## 1. Introduction
+
+The previous chapter was about technique: compounding, discounting, capitalising income and measuring returns. This chapter steps back and looks at the context in which those techniques are used. It is less about how to do the calculations and more about why valuations are needed, what exactly they are trying to estimate, who carries them out, and the rules, standards and organisations that shape how they are done.
+
+Two ideas run through the whole chapter. The first is that real estate values are formed by combining two elements: *current and prospective cash flows*, and the *discount rates* that investors apply to them. Almost every question about value comes back to one or both of these. The second is that there is more than one concept of value. What a property would sell for in the open market is not necessarily what it is worth to a particular investor, and the difference affects how we approach the task of valuation.
+
+The chapter also considers how difficult it is to produce an "accurate" valuation of a commercial property. The bad news is that most of your valuations will be wrong. The good news is that it is usually very hard to prove that they are wrong.
+
+To give the material a clear thread, the chapter is organised around six questions, set out in Table 1.
+
+**Table 1:** How this chapter is organised
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Question**                            **Key ideas**                                                                                             **Section**
+  --------------------------------------- --------------------------------------------------------------------------------------------------------- -------------
+  **Why are valuations needed?**          Infrequent trading; the many purposes of valuation                                                        2
+
+  **What determines value?**              Cash flows from the space market; discount rates from the asset market                                    3
+
+  **What is being estimated?**            Value in exchange and value in use; Market Value, Market Rent, Investment Value; value, worth and price   4
+
+  **How is value estimated?**             Five traditional methods; three internationally recognised approaches                                     5
+
+  **Who values, and under what rules?**   The valuation profession; regulation; RICS and the Red Book; independence                                 6
+
+  **How accurate are valuations?**        Valuations compared with sale prices; margins of error                                                    7
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+By the end of this chapter you should have a better understanding of:
+
+-   why valuations are needed for an asset class that trades infrequently, and the main purposes for which they are prepared;
+-   how cash flows from the space (user or occupier) market and discount rates from the asset (investment) market combine to form value;
+-   the difference between Market Value, Market Rent and Investment Value, and between value, worth and price;
+-   the traditional methods of valuation and how they map onto the three internationally recognised approaches;
+-   who carries out valuations, how the profession is regulated, and the role of valuation standards such as the RICS Red Book;
+-   the evidence on how closely valuations match subsequent sale prices.
+
+### 1.1 A note on terms
+
+The words *valuation* and *appraisal* are used loosely and sometimes interchangeably, and their meaning varies between countries. In the UK, *valuation* usually refers to a professional opinion of the value of a property on a stated basis -- most often Market Value -- at a specified date, of the kind prepared by a regulated valuer. *Appraisal*, and especially *investment appraisal*, usually refers to a wider assessment of whether an investment or development is worthwhile for a particular party, often using explicit cash flow models of the kind introduced in the previous chapter. In the USA, by contrast, an *appraisal* is what UK practitioners would call a valuation. In this primer, *valuation* is used in the UK sense and *appraisal* as the broader term.
+
+## 2. Why are valuations needed?
+
+### 2.1 An asset class that rarely trades
+
+A valuation is, in essence, an assessment of the monetary payment that a party would make to obtain a legal interest in land. The RICS defines it more formally as an opinion of the value of an asset or liability on a stated basis, at a specified date.
+
+This raises an obvious question. For most financial assets, there is no need for anyone to estimate value: the shares of a listed company are priced continuously on a stock exchange, and their latest price is a good indication of what they are worth. Why not simply refer to the price at which a property last traded? The short answer is that individual properties do not trade very often, and when they do, the price is not always easy to observe or interpret. There are four main reasons:
+
+-   **the market is private and decentralised** -- there is no central exchange. Deals are not always negotiated (many are done by inviting best bids), but they are done privately, and information on prices and terms is often incomplete or confidential;
+-   **assets are lumpy and costly to trade** -- individual properties are large, indivisible and expensive to buy and sell, which leads to long holding periods and infrequent trading;
+-   **transactions take time** -- searching for suitable assets and buyers, and the due diligence process (legal, technical, environmental and financial checks), tend to result in protracted transaction periods, often of several months;
+-   **every property is different** -- buildings differ widely in their location and their physical and legal characteristics, so even a recent sale of a similar property is only an approximate guide to the value of another.
+
+These features explain why the real estate market relies so heavily on valuations to approximate the prices that properties would fetch if they were sold.
+
+### 2.2 The purposes of valuation
+
+Valuations are prepared for a wide range of purposes. Table 2 lists the main ones, together with the parties who typically rely on them and the basis of value that is usually adopted (bases of value are explained in Section 4). The key point is that a valuation is always prepared for a purpose, and the purpose largely determines what is being estimated and how.
+
+**Table 2:** Main purposes of valuation
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Purpose**                                            **Typical users**                                         **Typical basis of value**
+  ------------------------------------------------------ --------------------------------------------------------- ----------------------------------------------------------
+  **Buying or selling real estate**                      Investors, owner-occupiers, developers                    Market Value; Investment Value
+
+  **Measuring investment performance**                   Fund managers, investors, index providers                 Market Value
+
+  **Pricing the units of private investment vehicles**   Unit trusts, open-ended funds and their investors         Market Value (or Fair Value)
+
+  **Disclosure in financial statements**                 Companies, REITs, auditors, shareholders                  Fair Value (IFRS 13), broadly equivalent to Market Value
+
+  **Granting or monitoring a loan or mortgage**          Banks and other lenders, borrowers                        Market Value
+
+  **Decisions about development or refurbishment**       Developers, owners, lenders                               Market Value; Investment Value
+
+  **Negotiating lettings and rent reviews**              Landlords, tenants, arbitrators and independent experts   Market Rent, subject to the lease terms
+
+  **Insurance**                                          Owners, insurers                                          Reinstatement cost (not a market value)
+
+  **Taxation**                                           Tax authorities, owners                                   Statutory definitions, often close to Market Value
+
+  **Statutory purposes, such as compulsory purchase**    Acquiring authorities, owners, tribunals                  Statutory compensation rules
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The list is not exhaustive. Valuations are also needed for company takeovers and mergers, for litigation and dispute resolution, for leasehold enfranchisement and lease extensions, for the management of public sector property, and in personal matters such as probate and divorce. It is a useful exercise to think of others.
+
+## 3. What determines value? Cash flows and discount rates
+
+### 3.1 Two steps
+
+Whatever the purpose, valuing an income-producing property involves two important steps:
+
+-   estimating the future cash flows from the asset; and
+-   discounting those cash flows at an appropriate rate.
+
+This builds directly on the time value of money covered in the previous chapter: if I have to wait for a cash flow, it is less valuable to me today. Each of the two steps is driven by a different market. Future cash flows are influenced mainly by the *user market*, also called the *space market* or the *occupier market*, in which occupiers rent space from owners. Required returns, and therefore discount rates, are influenced mainly by the *investment market*, also called the *asset market*, in which investors buy and sell the right to receive those cash flows. Table 3 summarises the distinction.
+
+**Table 3:** The space market and the asset market
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                                     **Space (user or occupier) market**                                 **Asset (investment) market**
+  ---------------------------------- ------------------------------------------------------------------- ------------------------------------------------------------------------
+  **What is traded**                 The right to use space, usually through a lease                     The right to receive the income from a property
+
+  **Main participants**              Occupiers (tenants) and owners (landlords)                          Investors: institutions, funds, REITs, private buyers
+
+  **What is priced**                 Rent per square metre                                               Capital value, expressed through yields and required returns
+
+  **Main drivers**                   Occupier demand, the supply of space, the economy of the location   Interest rates, returns on other assets, risk, availability of capital
+
+  **Feeds into valuation through**   Expected cash flows                                                 Discount rates and yields
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### 3.2 Future cash flows and the space market
+
+The cash flows from a property investment comprise rental income, regular expenses (such as management and irrecoverable costs), capital expenditure on repairs and refurbishment, and the eventual sale price. Rents are determined by the interaction of demand and supply in the space market, and rental values vary:
+
+-   through time, with general economic and market conditions;
+-   across locations -- between districts, cities and regions;
+-   across buildings -- with their specification, age and condition.
+
+The income actually received by an investor is also shaped by the terms of the leases in place. Rents are typically fixed between reviews, may only be revised at set intervals, and may be subject to upward-only review clauses, breaks and incentives such as rent-free periods. As a result, the *contract rent* that a tenant is actually paying often differs from the current *Market Rent* (or rental value) of the space. A property let at a rent below Market Rent is said to be *reversionary*; one let at a rent above Market Rent is *over-rented*. Much of the craft of valuation lies in reflecting these differences.
+
+### 3.3 Pricing cash flows and the asset market
+
+From an investor's point of view, a property investment is simply a claim on a set of future cash flows. Cash is cash, whether it comes from real estate, equities, government bonds or anywhere else. Real estate therefore competes with other asset classes for investment capital. Investor demand for real estate depends on its expected cash flows, and the risks attached to them, relative to the returns and risks available on other assets.
+
+This competition determines the rates at which investors are prepared to discount real estate cash flows -- their required returns -- and, through them, the yields observed in the market. When returns on government bonds rise, for example, investors usually require higher returns from real estate too, and yields tend to move out and values to fall, even if nothing has changed in the space market. How target rates and yields are set and used to discount real estate cash flows is the subject of the next part of the primer.
+
+Note that, in the income capitalisation method introduced in the previous chapter, both elements are bundled together. A single yield (or cap rate) reflects the investor's required return and their expectations of rental growth and risk -- which is why valuers say "it's all in the yield". Discounted cash flow methods separate the two elements explicitly.
+
+## 4. What is being estimated? Concepts and bases of value
+
+### 4.1 Value in exchange and value in use
+
+There is more than one concept of value. Two are of particular interest here. *Value in exchange* is the value of an asset when it is traded: what it would sell (or let) for. *Value in use* is the value of an asset to a particular party, reflecting the benefits it would bring to them given their own circumstances and objectives. In valuation standards, these concepts are made operational through defined *bases of value*. A basis of value is a statement of the fundamental premises on which a reported value is based, and every valuation must state which basis it uses. Three bases matter most for this primer:
+
+-   **Market Value** -- an estimate of exchange price;
+-   **Market Rent** -- an estimate of exchange rent;
+-   **Investment Value** -- an estimate of what a specific investor would pay, also referred to as *worth*.
+
+### 4.2 Market Value
+
+Market Value is the basis of value most commonly required. The International Valuation Standards (IVS), adopted by the RICS Red Book, define it as follows:
+
+> *"The estimated amount for which an asset or liability should exchange on the valuation date between a willing buyer and a willing seller in an arm's length transaction, after proper marketing and where the parties had each acted knowledgeably, prudently and without compulsion."*
+
+Every phrase in the definition matters. Table 4 unpacks the main elements.
+
+**Table 4:** Key elements of the definition of Market Value
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Element**                                           **What it means**
+  ----------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Estimated amount**                                  A best estimate of price, not a figure that is guaranteed to be achieved. It excludes inflated or deflated prices caused by special terms, such as unusual financing or sale-and-leaseback arrangements.
+
+  **Should exchange**                                   The amount that a sale ought to achieve, rather than a prediction that a sale will happen.
+
+  **On the valuation date**                             Value is specific to a single date. Market conditions on that date apply; earlier or later changes do not.
+
+  **Willing buyer**                                     A buyer who is motivated but not compelled to buy, and who will not pay more than the market requires. Not a particular buyer.
+
+  **Willing seller**                                    A seller who is neither over-eager nor forced, and who will sell at the best price obtainable in the market, whatever that is.
+
+  **Arm's length transaction**                          The parties have no special relationship (such as parent and subsidiary, or landlord and tenant) that might distort the price.
+
+  **After proper marketing**                            The property is assumed to have been exposed to the market in the most appropriate way, for long enough to attract reasonable attention, before the valuation date.
+
+  **Knowledgeably, prudently and without compulsion**   Both parties are reasonably informed about the property and the market, act in their own interests, and are under no pressure to complete.
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+It is worth noticing how vague some of these assumptions are. What exactly is a *willing* buyer or seller? How long is a *reasonable* or *proper* period of marketing for a large office building, compared with a flat? What does it mean to act *prudently* in a market where prices are rising rapidly, or to be *knowledgeable* when much of the relevant information is private? The standards add commentary on each phrase, but none of them can be pinned down precisely. The definition describes an idealised, hypothetical transaction, and applying it always involves the valuer's judgement. This is one reason why two competent valuers can reach different figures for the same property.
+
+### 4.3 Market Rent
+
+Market Rent applies the same logic to lettings. It is defined as:
+
+> *"The estimated amount for which an interest in real property should be leased on the valuation date between a willing lessor and a willing lessee on appropriate lease terms in an arm's length transaction, after proper marketing and where the parties had each acted knowledgeably, prudently and without compulsion."*
+
+The same vague assumptions apply, with one more: *appropriate* lease terms. Because rent depends on the terms of the lease -- its length, review pattern, repair obligations, incentives and so on -- Market Rent must always be stated together with the lease terms that it assumes.
+
+### 4.4 Investment Value (worth)
+
+Investment Value is defined as:
+
+> *"The value of an asset to a particular owner or prospective owner for individual investment or operational objectives."*
+
+The Red Book refers to it explicitly as investment value, or *worth*, and the two terms are used interchangeably. Whereas Market Value is about the market in general, Investment Value is about one party. It is usually estimated by projecting the cash flows that the particular investor expects and discounting them at that investor's own target rate of return. In other words, it is the gross present value introduced in the previous chapter: the most that the investor could pay and still achieve their target return.
+
+Investment Value may differ from Market Value for many reasons, including:
+
+-   different expectations of future rents, growth and risk from those of the market as a whole;
+-   a different target rate of return, perhaps reflecting a different cost of capital;
+-   the investor's tax position, or their ability to finance the purchase on favourable terms;
+-   synergies with other property the investor already owns (for example, the potential to merge two adjoining interests, known as marriage value);
+-   the way the property would fit with, and diversify, the investor's existing portfolio.
+
+### 4.5 Other bases of value
+
+Several other bases of value are used for particular purposes. The most important for investors is *Fair Value* as defined in International Financial Reporting Standard 13, which applies to valuations for financial statements prepared under IFRS. It is defined as the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date. For most real estate, Fair Value under IFRS 13 and Market Value will produce the same figure. Many valuations are also carried out on bases set out in legislation, such as those used for tax and compulsory purchase, and these can depart from Market Value in important ways.
+
+### 4.6 Value, worth and price
+
+It helps to keep three terms distinct:
+
+-   **Market Value** is an estimate of a *collective* outcome: what is likely to be paid, given the range of participants in the market;
+-   **Investment Value**, or worth, is an estimate of an *individual* outcome: what a specific investor should pay or accept, given their objectives and circumstances;
+-   **price** is the actual amount for which a property sold. It is a fact, not an estimate.
+
+Prices are influenced by the number and nature of the buyers and sellers in the market and their respective views on value. In a transaction, the buyer will usually be the party with the highest worth, and the price is likely to lie somewhere between the worth of the successful bidder and that of the underbidder. Recent prices for similar assets are analysed to estimate the Market Value of a subject property -- a comparative process. Price, in turn, is the evidence against which valuations are ultimately tested (Section 7).
+
+An analogy with shares and bonds helps. For shares and bonds listed on a stock exchange, there is usually no need to estimate Market Value: they trade more or less continuously on electronic exchanges, so the Market Value of a holding of listed shares or bonds can easily be estimated from the latest prices. Estimates of the Market Value of shares and bonds tend to be needed only when they are *not* listed -- for example, shares in private companies. Investment Value, on the other hand, is needed for listed securities too. It is analogous to the values that equity analysts place on listed companies when they decide whether a share is cheap or expensive at its current price. And just as in real estate, there is a great deal of variation in the values that different analysts put on the same listed shares, because they make different forecasts and apply different required returns.
+
+### 4.7 Using Market Value and Investment Value together
+
+Investors often commission both a Market Value and an Investment Value, and compare the two to support decisions. Table 5 shows how the comparison might be used in two scenarios: deciding whether to bid for a property that would fit well in a portfolio, and deciding whether to sell a property already owned.
+
+**Table 5:** Using Market Value (MV) and Investment Value (IV) to support decisions
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                                                               **If MV \> IV**                                                                                                                                                              **If MV \< IV**
+  ------------------------------------------------------------ ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Scenario 1: considering a bid for a property**             The market is likely to pay more than the property is worth to us. We are unlikely to win without overpaying, so we should not bid above IV and should probably walk away.   The property is worth more to us than the market is likely to pay. We should bid: we can pay up to IV if necessary, but ideally we would buy at or close to MV.
+
+  **Scenario 2: deciding whether to sell a property we own**   The market will pay more than the property is worth to us. We should consider selling and reinvesting the proceeds elsewhere.                                                The property is worth more to us than we could sell it for. We should hold it.
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+In practice, both figures are estimates, so small differences between MV and IV may not be meaningful. But the logic is a useful discipline, and it shows why valuers and investment analysts are often asked different questions about the same property.
+
+## 5. How is value estimated? Approaches and methods
+
+### 5.1 The five traditional methods
+
+Traditionally, UK valuation practice recognised five methods of valuation, each associated with particular types of property, as summarised in Table 6.
+
+**Table 6:** The five traditional methods of valuation
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Method**       **Principle**                                                                                                                                   **Typically used for**
+  ---------------- ----------------------------------------------------------------------------------------------------------------------------------------------- ---------------------------------------------------------------------------
+  **Comparison**   Value is inferred directly from the prices (or rents) achieved for similar properties.                                                          Residential property; rental valuations
+
+  **Investment**   Value is found by capitalising the income the property is expected to produce.                                                                  Commercial investment property
+
+  **Profits**      Value is found by capitalising the profits that a business occupying the property could generate, or the rent that could be paid out of them.   Other commercial property, such as hotels, pubs and leisure property
+
+  **Residual**     Value of a site is the value of the completed development less the costs of creating it, including profit.                                      Development land and property
+
+  **Cost**         Value is the cost of replacing the property with one of equal utility, less an allowance for depreciation and obsolescence.                     Specialised, non-income-producing property, such as schools and hospitals
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### 5.2 Three approaches
+
+International standards now group valuation methods under three *approaches*: the market approach, the income approach and the cost approach. These are set out in IVS 103 and adopted in the Red Book (VPS 3). Each approach rests on a different economic principle:
+
+-   **the market approach** relies on substitution: a buyer will pay no more for a property than the price of a comparable alternative;
+-   **the income approach** relies on anticipation: value is the present value of the future income or cash flow a property is expected to generate;
+-   **the cost approach** relies on the cost of creating an equivalent: a buyer will pay no more for a property than the cost of obtaining one of equal utility, by purchase or construction.
+
+Table 7 shows how the traditional methods map onto the three approaches.
+
+**Table 7:** Valuation approaches and methods
+
+  ------------------------------------------------------------------------
+  **Approach**          **Method**
+  --------------------- --------------------------------------------------
+  **Market approach**   Direct comparison method
+
+  **Income approach**   Income capitalisation method
+
+                        Discounted cash flow (DCF) method
+
+                        Profits method
+
+                        Residual method
+
+  **Cost approach**     Depreciated replacement cost
+  ------------------------------------------------------------------------
+
+The approaches are not mutually exclusive. Valuers are encouraged to use more than one approach or method where possible, to cross-check their conclusions, and market evidence remains important even when the market approach is not the main one used -- for example, in the yields and rents adopted in an income approach.
+
+### 5.3 Market valuation and investment appraisal
+
+If Investment Value is essentially a matter of estimating cash flows and discounting them at an appropriate rate, one might expect Market Value to be estimated in the same way, using the market's expectations and required returns. In practice, market valuation has developed in a distinct way from investment appraisal, especially in the UK. Valuers have tended to rely heavily on comparable evidence, capitalising current rents at yields derived from recent transactions, rather than on explicit forecasts of cash flows and target rates. The core tasks are the same, but they are done differently, with most of the focus on comparables.
+
+An important consequence is that comparable-driven approaches tend to be intrinsically *backward looking*. They rely on transactions that have already happened -- often weeks or months before the valuation date -- and so reflect the market as it was, not as it is or will be. When the market is turning, valuations based on comparables tend to lag behind it (a pattern visible in the evidence in Section 7). Investment Value approaches, by contrast, tend to be *forward looking*: they require explicit forecasts of future rents, costs, growth and exit values, and an explicit view of the return required to compensate for risk. That makes them more transparent about what is being assumed, but also more dependent on forecasts that may turn out to be wrong.
+
+This is beginning to change. An independent review of real estate investment valuations commissioned by the RICS, chaired by Peter Pereira Gray and published in January 2022, recommended that discounted cash flow should become the primary method for investment valuations. The relationship between the two traditions -- and how target rates and yields are used in each -- is a theme that runs through the rest of this primer.
+
+## 6. Who values, and under what rules?
+
+### 6.1 Who carries out valuations?
+
+Who carries out a valuation varies according to the subject and purpose of the valuation. An investor estimating the worth of a property to itself may do so in-house. But in many cases -- for secured lending, for financial statements, for pricing the units of property funds, and for many statutory purposes -- an independent, third-party estimate of value is required, and it must conform to recognised standards.
+
+### 6.2 How is the profession regulated?
+
+The existence, structure and regulation of a valuation profession varies between countries. Broadly, there are two models:
+
+-   **regulation by government** -- valuers must be licensed by, or registered with, a national, state or local government body. In the USA, for example, real estate appraisers are licensed or certified by individual states;
+-   **self-regulation through professional bodies** -- valuers are regulated by a professional body that sets entry requirements, standards and rules of conduct, and disciplines members who breach them.
+
+The UK follows the second model, with the Royal Institution of Chartered Surveyors (RICS) as the main professional body. RICS members who undertake valuations must comply with the Red Book and, in most countries, must also join the RICS Valuer Registration scheme. This is a quality assurance and monitoring scheme under which registered valuers agree to have their work and compliance checked by RICS.
+
+### 6.3 Valuation standards
+
+Valuation standards support the quality, integrity and consistency of the valuation process. Adherence to accepted standards is not only good practice; it also provides a defence against claims of professional negligence. Standards exist at national, regional and international levels. The main international standards are the International Valuation Standards (IVS), issued by the International Valuation Standards Council (IVSC). International standards matter because real estate markets are increasingly global, with substantial cross-border investment and occupation. Investors want to report the values of their assets, and occupiers the values of their liabilities, in a consistent way wherever they are located. Standards also recognise that different situations and purposes require different approaches -- which is why they define several bases of value rather than one.
+
+### 6.4 The RICS Red Book
+
+The RICS sets out its valuation standards in *RICS Valuation -- Global Standards*, universally known as the *Red Book*. The current edition took effect on 31 January 2025, the same date as the current edition of the IVS, which it incorporates. It is supplemented by national material, such as the UK National Supplement. The Red Book:
+
+-   incorporates the IVS and adds RICS's own requirements;
+-   covers compliance, ethics, disclosure, objectivity and competence;
+-   covers terms of engagement and other aspects of the valuation process, including inspection, records and reporting;
+-   sets out the main bases of value and the assumptions and special assumptions that may be made;
+-   from the 2025 edition, requires valuers to consider significant environmental, social and governance (ESG) factors.
+
+The mandatory valuation technical and performance standards (VPS) in the 2025 edition are summarised in Table 8. Note that they were renumbered in 2025, so older sources -- including some of the readings listed at the end of this chapter -- refer to different section numbers. In particular, bases of value were previously covered by VPS 4.
+
+**Table 8:** Valuation technical and performance standards in the Red Book (2025 edition)
+
+  ---------------------------------------------------------------------------
+  **Standard**   **Coverage**
+  -------------- ------------------------------------------------------------
+  **VPS 1**      Terms of engagement (scope of work)
+
+  **VPS 2**      Bases of value, assumptions and special assumptions
+
+  **VPS 3**      Valuation approaches and methods
+
+  **VPS 4**      Inspections, investigations and records
+
+  **VPS 5**      Valuation models
+
+  **VPS 6**      Valuation reports
+  ---------------------------------------------------------------------------
+
+The Red Book has traditionally said much more about the valuation *process* -- who may value, what must be agreed and what must be reported -- than about the detail of valuation *methods*. The 2025 edition says more about approaches, methods and models than its predecessors, but it remains a set of principles and requirements rather than a manual on how to carry out the calculations. That is the job of textbooks, guidance notes and courses such as this one. Standards are revised regularly: the IVSC is consulting on a new edition of the IVS, and RICS has indicated that a new edition of the Red Book will follow. It is always worth checking which edition applies.
+
+### 6.5 Independence and conflicts of interest
+
+Because valuations are relied on by people other than the client -- lenders, investors in funds, shareholders, auditors -- the independence and objectivity of the valuer are central concerns. One long-running debate is whether valuations should be carried out by dedicated valuation firms, or whether it is acceptable for firms that also offer agency, investment and consultancy services to value the same assets. Multi-service firms argue that their market knowledge improves their valuations; critics argue that the risk of conflicts of interest, and of pressure from clients, is too great.
+
+The Pereira Gray review considered these issues. It did not recommend separating valuation from other advisory services, but it made 13 recommendations to strengthen independence and confidence in investment valuations, including more formal procurement and rotation of valuers. RICS accepted all of the recommendations and has been implementing them.
+
+## 7. How accurate are valuations?
+
+### 7.1 Valuations compared with prices
+
+A valuation is an estimate, so it will almost never match the price eventually achieved exactly. One way of assessing accuracy is to compare valuations with the prices at which the same properties subsequently sold. MSCI, which compiles the main indexes of commercial real estate performance, publishes such a comparison every year for properties sold from the portfolios it measures. It reports two measures: the average *absolute* difference between price and valuation, which ignores whether prices were above or below valuations; and the average difference, which shows whether prices tended to be above (positive) or below (negative) valuations.
+
+Table 9 summarises the results for France, Germany and the UK over 2000 to 2020.
+
+**Table 9:** Differences between sale prices and previous valuations, 2000--2020
+
+  -------------------------------------------------------------------------------------------------------------
+                                                                **France**      **Germany**     **UK**
+  ------------------------------------------------------------- --------------- --------------- ---------------
+  **Average absolute difference**                               11.4%           12.2%           10.5%
+
+  **Range of annual absolute differences**                      7.6% to 14.3%   8.1% to 17.4%   8.2% to 13.4%
+
+  **Average difference (price minus valuation)**                +4.3%           +3.1%           +4.1%
+
+  **Years in which prices were above valuations, on average**   20 of 21        14 of 21        19 of 21
+  -------------------------------------------------------------------------------------------------------------
+
+Source: calculated from MSCI (2021), *Private Real Estate: Valuation and Sale Price Comparison 2020*.
+
+Two patterns stand out. First, the absolute differences are substantial: on average, the sale prices of individual properties differed from their previous valuations by 10% to 12%. Second, prices were usually *above* valuations. This is consistent with valuations lagging the market: valuers rely on evidence from past transactions, so when prices are rising, valuations tend to trail behind. It also reflects a selection effect, since owners are more likely to sell when they are offered more than the current valuation. In the UK, the years in which prices fell below valuations, 2008 and 2012, were years of falling or weak markets. MSCI's more recent analysis of its global data over 2000 to 2025 tells a similar story, with an average absolute difference of around 9% and prices typically above valuations except in downturns.
+
+### 7.2 The margin of error
+
+Since some difference between valuation and price is inevitable, the courts in England and Wales have developed the idea of a permissible *margin of error*. A valuer is not negligent simply because their valuation turns out to differ from the "correct" figure; a claimant must show that the valuation fell outside the range that a reasonably competent valuer could have reached. In *K/S Lincoln v CB Richard Ellis Hotels Ltd* (2010), the court summarised the margins established in earlier cases:
+
+-   for a standard residential property, the margin of error may be as low as plus or minus 5%;
+-   for a one-off property, it will usually be plus or minus 10%;
+-   where a property has exceptional features, it could be plus or minus 15%, or even more.
+
+Most commercial investment properties fall into the second or third category. Combined with the evidence in Table 9, this explains the remark at the start of the chapter: most valuations will be "wrong", in the sense that they will not match the eventual price, but it is usually very hard to prove that they are wrong.
+
+## 8. Summary
+
+Valuations are needed because real estate trades infrequently, privately and in large, heterogeneous lots, so observed prices are rarely available for the property in question. They are prepared for many purposes, and the purpose largely determines what is estimated and how. Underlying every valuation of an income-producing property are two elements: expected cash flows, shaped by the space market, and discount rates, shaped by the asset market.
+
+The two main concepts of value are value in exchange and value in use. They are recognised in the bases of Market Value (and Market Rent) and Investment Value. For Investment Value, the core tasks are estimating future cash flows and discounting them at an appropriate rate. Market valuation, especially in the UK, has developed in a distinct way, with most of the focus on comparables. Valuation methods are now grouped into market, income and cost approaches, and the process is governed by standards -- in the UK, principally the RICS Red Book, which incorporates the IVS. Finally, valuations are estimates: on average they differ from subsequent sale prices by around 10%, and the courts accept a margin of error of a similar order.
+
+The next part of the primer looks at how target rates and yields are used to discount real estate cash flows in these different contexts.
+
+### Questions for discussion
+
+**Question 1.** Why is a valuation needed for a commercial property but not for a share in a listed company? Are there circumstances in which shares need to be valued too?
+
+**Question 2.** Choose three of the purposes of valuation in Table 2. For each, who relies on the valuation and what might go wrong if it is inaccurate?
+
+**Question 3.** A fall in government bond yields is accompanied by no change in rents. What would you expect to happen to property values, and why?
+
+**Question 4.** Why might a pension fund and a private investor place different Investment Values on the same property?
+
+**Question 5.** Should valuations of property funds be carried out by firms that also act as agents for those funds? What are the arguments on each side?
+
+**Question 6.** Given the evidence in Table 9, how much confidence should investors place in valuation-based performance indexes?
+
+## Further reading
+
+Baum, A. (2015) *Real Estate Investment: A Strategic Approach*, 3rd edn. Abingdon: Routledge, Chapter 1.
+
+Baum, A., Crosby, N. and Devaney, S. (2021) *Property Investment Appraisal*, 4th edn. Chichester: Wiley-Blackwell, Chapter 1.
+
+Crosby, N., Hutchison, N., Lusht, K. and Yu, S.M. (2019) 'Valuations and their importance for real estate investments', in MacGregor, B.D. et al. (eds) *Routledge Companion to Real Estate Investment*. Abingdon: Routledge, pp. 143--171.
+
+International Valuation Standards Council (2024) *International Valuation Standards*, effective 31 January 2025. London: IVSC.
+
+MSCI (2021) *Private Real Estate: Valuation and Sale Price Comparison 2020*. MSCI. (Later editions are published annually.)
+
+Pereira Gray, P.J. (2021) *Independent Review of Real Estate Investment Valuations*. London: RICS.
+
+RICS (2023) *Discounted Cash Flow Valuations*, RICS practice information. London: RICS.
+
+RICS (2024) *RICS Valuation -- Global Standards*, effective 31 January 2025. London: RICS.
+
+Wyatt, P. (2013) *Property Valuation*, 2nd edn. Chichester: Wiley-Blackwell, Chapter 3.
+
+For a US rather than UK perspective, see Geltner, D., Miller, N.G., Clayton, J. and Eichholtz, P. (2014) *Commercial Real Estate Analysis and Investments*, 3rd edn. Mason, OH: OnCourse Learning.

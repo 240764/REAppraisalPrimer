@@ -1,0 +1,704 @@
+
+# Some Basic Financial Mathematics for Real Estate Appraisal
+
+::: {.content-visible when-format="html"}
+![](../images/ch1/cover.png){.chapter-cover fig-alt="Cover page for Some Basic Financial Mathematics for Real Estate Appraisal"}
+:::
+
+
+## 1. Introduction
+
+Like most investment projects, real estate investment involves paying out money and getting money back over time, often over many years. A buyer pays a price today and expects to receive rent and, eventually, a sale price. A developer pays for land and construction and expects to be paid when the completed building is sold or let. In both cases it usually only makes sense to invest if more money comes back than was put in. How much more needs to come back is a question that runs through the whole of this primer.
+
+Answering it needs a small set of financial tools. We can usually estimate today's costs and values with some confidence, but we also need to estimate how they are likely to change, and we need a consistent way of comparing money spent and received at different dates. None of it is difficult, and most of it rests on one idea: that £1 today is worth more than £1 in the future.
+
+It is worth being clear from the outset that this chapter is deliberately basic. Its focus is on the minimum calculation techniques needed to follow the appraisal and valuation methods in the rest of the primer, rather than on financial mathematics for its own sake. It covers the essential building blocks and little more. Each topic could be taken in much greater detail and depth -- there is a large literature on valuation mathematics, yields and investment analysis -- and later parts of the primer will need to bolt on a few further bits and pieces as they are needed, such as transaction costs, more complex income patterns and the treatment of growth. For now, though, there is enough here to be getting on with, and enough to make sense of the appraisal methods that follow.
+
+By the end of this chapter you should have a better understanding of:
+
+-   what is meant by a rate of return, a profit and an interest rate, and how they relate to one another;
+-   how to calculate the future value of a present sum using compounding;
+-   why money received in the future is worth less than money received today, and how to calculate its present value using discounting;
+-   how to value a regular income received for a fixed number of years using the present value of £1 per annum, and why it becomes 1 ÷ *i* when the income continues forever;
+-   how to value a perpetual income by capitalising it at a yield (or cap rate), and why the cap rate is best thought of as an income multiplier;
+-   how to calculate net present value (NPV) and gross present value (GPV), and how to use the NPV rule;
+-   what the internal rate of return (IRR) measures, and why the IRR, profit and equity multiple can tell different stories about the same investment.
+
+The chapter is designed to be worked through with a spreadsheet open. Each section includes worked examples and a short set of practice questions. It is worth trying the questions before checking the answers, which are given in Section 9. Throughout, *i* (or *r*) is the rate of growth, interest or discount per period, expressed as a decimal (so 10% is 0.10), and *n* is the number of periods.
+
+## 2. Return, profit and interest
+
+Before looking at how money changes value over time, it helps to be clear about three closely related ideas.
+
+### 2.1 Rate of return and profit
+
+Suppose an investor pays £10,000 for an investment and receives £11,000 a year later. Their *profit* is the cash difference between what they get back and what they put in: £11,000 − £10,000 = £1,000. Their *rate of return* expresses that profit as a percentage of the amount invested:
+
+**Rate of return = Profit ÷ Amount invested = £1,000 ÷ £10,000 = 10%**
+
+Profit is measured in pounds; the rate of return is measured in per cent per period. Both matter, and they are not interchangeable. As Section 6 shows, a large cash profit does not necessarily mean an acceptable rate of return.
+
+### 2.2 Interest and the cost of debt
+
+Now reverse the roles. A borrower borrows £10,000 and repays £11,000 a year later. The interest is £1,000, which is 10% of the loan. For the lender, that 10% is their rate of return on the £10,000 they have, in effect, invested in the loan. For the borrower, the same 10% is their *cost of finance*, or cost of debt.
+
+Interest rates and rates of return are therefore two views of the same thing. This is why the same compounding and discounting arithmetic can be applied to loans, to investments and to forecasts of costs and values.
+
+## 3. Future value and compounding
+
+### 3.1 Why future value matters
+
+Appraisals are usually built from current estimates of costs and values, but the money is often spent or received later. Future value calculations are needed whenever we want to know what a current figure is likely to become. Typical questions include:
+
+-   how much will £10,000 be worth in one year's time if it grows at 10% per annum?
+-   how much will it cost to refurbish a flat in a year's time if the work would cost £10,000 today and costs are expected to rise by 10% per annum?
+-   how much will an apartment sell for on completion in a year's time if it is worth £1,000,000 today and prices are expected to grow by 10% per annum?
+-   how much will be owed after five years on a loan of £10,000 at 10% per annum, if the loan and all interest (including interest on the accumulating interest) are repaid at the end?
+
+The first three questions have the same answer in proportional terms: the figure rises by 10%, to £11,000 or £1,100,000. The fourth is more interesting, because the growth happens over several years.
+
+### 3.2 Compounding year by year
+
+How much will £10,000 be worth in five years' time if it grows at 10% per annum? It is worth having a guess before reading on. A common guess is £15,000 (£10,000 plus five lots of £1,000), but that is too low. Each year's growth is earned not only on the original £10,000 but also on the growth already added. Table 1 shows the calculation one year at a time.
+
+**Table 1:** Growing £10,000 at 10% per annum for five years
+
+  --------------------------------------------------------------------------------------
+  **Year**   **Value at start of year**   **Multiplied by**   **Value at end of year**
+  ---------- ---------------------------- ------------------- --------------------------
+  **1**      £10,000                      1.10                £11,000
+
+  **2**      £11,000                      1.10                £12,100
+
+  **3**      £12,100                      1.10                £13,310
+
+  **4**      £13,310                      1.10                £14,641
+
+  **5**      £14,641                      1.10                £16,105
+  --------------------------------------------------------------------------------------
+
+This process is called *compounding*. The answer, £16,105, is about £1,105 more than the £15,000 guess. That difference is the interest earned on interest, and it grows as the number of periods and the rate increase.
+
+### 3.3 The compounding formula
+
+Multiplying by 1.10 five times is the same as multiplying by 1.10 to the power of five. In general, the future value of a present sum is:
+
+**FV = PV × (1 + i)^n^**
+
+where FV is the future value, PV is the present value, *i* is the growth (or interest) rate per period and *n* is the number of periods. The term (1 + *i*)^n^ is sometimes called the *amount of £1*. In this case (1.10)^5^ = 1.61051, so £10,000 × 1.61051 = £16,105.10.
+
+In Excel, you can type ***=1.1\^5*** into any cell and multiply £10,000 by the result, or do it in one step with ***=10000\*1.1\^5***. You can also use the calculator app on a smartphone to do the same job.
+
+It is worth being clear about what the formula is *not*. Growing £100 at 5% per annum for three years gives £100 × 1.05 × 1.05 × 1.05 = £100 × (1.05)^3^ = £115.76. It does not give £100 × 1.15 = £115.00. The second calculation is *simple interest*, where interest is earned only on the original sum. Simple interest is rarely used in real estate appraisal, and treating compound growth as if it were simple is a common source of error.
+
+### 3.4 Falling values and changing growth rates
+
+The same formula works when values are expected to fall. A fall of 3% per annum is simply growth of −3%, so the multiplier is (1 − 0.03) = 0.97 rather than 1.03.
+
+Be careful not to confuse a fall in value with discounting. Multiplying by 0.97 tells you what something will be worth after a 3% *fall*: £100 becomes £97. Discounting at 3%, covered in Section 4, means multiplying by 1 ÷ 1.03 = 0.9709, so £100 receivable in a year is worth £97.09 today (because £97.09 growing at 3% gives back £100). Over one year the difference is small, but it grows with time: over ten years 0.97^10^ = 0.7374, whereas 1.03^−10^ = 0.7441. This has been a bit of a sneaky introduction to discounting and present value...more of which later.
+
+Growth rates do not have to be the same every year either. If costs are expected to rise by 2% in the first year, 3% in the second and 4% in the third, the multipliers are applied in turn:
+
+**£1,000,000 × 1.02 × 1.03 × 1.04 = £1,092,624**
+
+Note that the order in which the rates are applied makes no difference to the answer.
+
+### 3.5 Practice questions
+
+**Question 1.** If construction costs are expected to grow by 5% per annum, how much will a construction project currently costing £1,000,000 cost in five years' time?
+
+**Question 2.** If apartments are currently selling at £500,000 each, how much would they be expected to sell for in three years' time, assuming prices grow by 3% per annum?
+
+**Question 3.** If apartments are currently selling at £500,000 each, how much would they be expected to sell for in three years' time, assuming prices fall by 3% per annum?
+
+**Question 4.** If construction costs are expected to grow by 2% in the first year, 3% in the second year and 4% in the third year, how much will a project currently costing £1,000,000 cost at the beginning of the fourth year?
+
+**Question 5.** If the current Market Rent is £300,000 per annum, what is it expected to be in three years' time if rental growth is forecast to be 3% per annum?
+
+## 4. Present value and discounting
+
+### 4.1 Why present value matters
+
+If future value is useful, present value is essential. Estimating the present value of future costs and revenues is at the heart of the techniques used to value investment and development opportunities. If we are deciding today whether to buy a property or a site, we need to work out how much to pay now for the right to a series of payments and receipts that will happen in the future. Present value is the tool that does this, and it is the foundation of the discounted cash flow (DCF) appraisals that follow later in this primer.
+
+### 4.2 The time value of money
+
+All else equal, £1 received today is worth more than £1 received in the future. There are four main reasons:
+
+-   **inflation** -- £1 is likely to buy less in the future than it does today;
+-   **loss of liquidity** -- money that is tied up in an investment cannot be spent;
+-   **risk** -- some or all of the money may never be received;
+-   **opportunity cost** -- money available today could be invested elsewhere to earn a return.
+
+Taken together, these explain why an investor who gives up £1 today expects to get back more than £1 later. The extra is the return. It follows that if we are buying the right to £1 next year, we should pay less than £1 for it today. There should be a discount. The obvious question is how big that discount should be, or, put differently, what the *discount rate* should be[^1].
+
+### 4.3 Timing and the discount rate
+
+The present value of £1 in the future depends on two variables:
+
+-   **timing** -- the further into the future £1 is received, the less it is worth today;
+-   **the discount rate** -- the higher the discount rate, the less £1 in the future is worth today.
+
+Table 2 shows both effects. Reading across a row shows the effect of waiting longer; reading down a column shows the effect of a higher discount rate. At 10%, £1 receivable in 20 years is worth less than 15p today.
+
+**Table 2:** Present value of £1 receivable in the future
+
+  ----------------------------------------------------------------------------------------------------
+  **Discount rate**   **After 1 year**   **After 5 years**   **After 10 years**   **After 20 years**
+  ------------------- ------------------ ------------------- -------------------- --------------------
+  **5%**              0.9524             0.7835              0.6139               0.3769
+
+  **8%**              0.9259             0.6806              0.4632               0.2145
+
+  **10%**             0.9091             0.6209              0.3855               0.1486
+
+  **15%**             0.8696             0.4972              0.2472               0.0611
+  ----------------------------------------------------------------------------------------------------
+
+### 4.4 Discounting a single future sum
+
+How much is £11,000 receivable in one year's time worth today if the discount rate is 10%? The same question can be asked in two other ways, which mean exactly the same thing:
+
+-   if an investor requires a return of 10% per annum, how much should they pay today for an investment that pays out £11,000 in a year's time?
+-   at a discount rate of 10%, what is the present value of £11,000 receivable in a year's time?
+
+The answer must be less than £11,000. It is the amount that, if invested today, would grow to £11,000 in a year at 10% per annum. Since discounting is the reverse of compounding, the formula is the inverse of the compounding formula:
+
+**PV = FV × (1 + i)^−n^ which is the same as PV = FV ÷ (1 + i)^n^**
+
+The term (1 + *i*)^−n^ is known as the *present value of £1*, the *PV factor* or the *discount factor*. It is common to work out the discount factor first. Here, 1.1^−1^ = 0.909091, so £11,000 × 0.909091 = £10,000. As a check, £10,000 growing at 10% for a year gives £11,000.
+
+The answer is not £9,900. Discounting does not mean subtracting 10% of the future sum. That mistake is common, and it always produces a present value that is too low.
+
+### 4.5 Discounting over several periods
+
+What is the present value of the right to receive £16,105 in five years' time? The question cannot be answered without one crucial piece of information: the discount rate. Using 10% again, the sum could be discounted one year at a time, as in Table 3, which simply runs Table 1 in reverse.
+
+**Table 3:** Discounting £16,105 receivable in five years at 10% per annum
+
+  --------------------------------------------------------------------------------------------
+  **Years before receipt**   **Value**        **Multiplied by**   **Value one year earlier**
+  -------------------------- ---------------- ------------------- ----------------------------
+  **5**                      £16,105          1 ÷ 1.10            £14,641
+
+  **4**                      £14,641          1 ÷ 1.10            £13,310
+
+  **3**                      £13,310          1 ÷ 1.10            £12,100
+
+  **2**                      £12,100          1 ÷ 1.10            £11,000
+
+  **1**                      £11,000          1 ÷ 1.10            £10,000
+  --------------------------------------------------------------------------------------------
+
+It is much quicker to use the formula. Here (1.10)^−5^ = 0.62092, and £16,105 × 0.62092 = £10,000. Note that £100 × 1.05^−3^, £100 × 1/(1.05)^3^ and £100 ÷ (1.05)^3^ are three ways of writing the same calculation. In Excel, ***=16105\*1.1\^-5*** gives the answer directly.
+
+### 4.6 Periods other than years, and timing within a period
+
+Nothing in the formulas requires the period to be a year. If cash flows are quarterly, *i* should be a quarterly rate and *n* a number of quarters; if they are monthly, both should be monthly. The rate and the period must always match. For example, discounting £1,000,000 receivable in three years at 2% per quarter uses *n* = 12, not *n* = 3.
+
+A quarterly rate is not simply an annual rate divided by four, because of compounding. 2% per quarter is equivalent to (1.02)^4^ − 1 = 8.24% per annum, not 8%. Going the other way, the quarterly rate equivalent to an annual rate is:
+
+**Quarterly rate = (1 + annual rate)^1/4^ − 1 Monthly rate = (1 + annual rate)^1/12^ − 1**
+
+So 10% per annum is equivalent to 2.41% per quarter and 0.80% per month. Converting rates in this way is routine in real estate investment appraisal and valuation, because UK commercial rents are normally paid quarterly in advance. A cash flow that reflects when the rent is actually received therefore needs a quarterly discount rate equivalent to the investor's annual target rate.
+
+Timing within a period matters too. Payments can be made at the end of each period (*in arrears*) or at the start (*in advance*). As noted above, UK commercial rents are normally paid in advance. A payment in advance is received one period earlier than the same payment in arrears, so it is discounted for one period less and is worth more.
+
+### 4.7 Practice questions
+
+**Question 6.** If an investor has a target rate of return of 8% per annum, how much should they be prepared to pay today for an investment that pays out £1 million in three years' time?
+
+**Question 7.** If an investor has a target rate of return of 2% per quarter, how much should they be prepared to pay today for an investment that pays out £1 million in three years' time?
+
+**Question 8.** What is the present value of the right to receive five rental payments of £100,000, receivable annually in advance, assuming a discount rate of 8%?
+
+**Question 9.** What is the present value of the right to receive five rental payments of £100,000, receivable annually in arrears, assuming a discount rate of 8%?
+
+## 5. Valuing a regular income
+
+### 5.1 Why capitalisation matters
+
+Most investment appraisals need an estimate of what the property will sell for, either now or at the end of a holding period. Commercial real estate is usually valued using the income method, which involves *capitalising* the expected rental income at a rate known as a capitalisation rate (cap rate) or yield. Underlying this is a present value calculation: the value of the property is the sum of the present values of all the rent it is expected to produce. If the rent is received for a fixed number of years, its value can be found using the present value of £1 per annum. If it is assumed to continue forever, an even simpler formula does the job.
+
+### 5.2 The present value of £1 per annum
+
+Very often in real estate appraisal we need the present value of the same sum received every period for a fixed number of periods: the rent payable under a lease for the next five years, say, or the ground rent due over the remaining term of a lease. Questions 8 and 9 did this the long way, by discounting each payment separately and adding up the results. Because the payments are all the same, there is a short cut. The present value of £1 received at the end of each period for *n* periods is:
+
+**PV of £1 per annum = (1 + i)^−1^ + (1 + i)^−2^ + ... + (1 + i)^−n^ = \[1 − (1 + i)^−n^\] ÷ i**
+
+The first part of the formula simply says that the PV of £1 per annum is the sum of the PV of £1 factors for each period. The second part is the short cut, which gives the same answer in one step. Multiply the result by the regular payment and you have the present value of the whole income. In UK valuation practice the PV of £1 per annum is also known as the *Years' Purchase* (YP) for *n* years, a term explained in Section 5.5.
+
+**Worked example.** What is the present value of a rent of £100,000 per annum, receivable annually in arrears for five years, at a discount rate of 10%? Table 4 sets out the cash flow. Each payment is multiplied by the PV of £1 factor for its year, and the present values are added up.
+
+**Table 4:** Present value of £100,000 per annum for five years at 10%: the cash flow method
+
+  ----------------------------------------------------------------------------
+  **Year**       **Rent**         **PV of £1 at 10%**   **Present value**
+  -------------- ---------------- --------------------- ----------------------
+  **1**          £100,000         0.9091                £90,909
+
+  **2**          £100,000         0.8264                £82,645
+
+  **3**          £100,000         0.7513                £75,131
+
+  **4**          £100,000         0.6830                £68,301
+
+  **5**          £100,000         0.6209                £62,092
+
+  **Total**      **£500,000**     **3.7908**            **£379,079**
+  ----------------------------------------------------------------------------
+
+The present value is £379,079 (the figures in the table do not add up exactly because of rounding). Note that the total of the PV of £1 column, 3.7908, is the PV of £1 per annum for five years at 10%. Using the formula instead:
+
+**PV of £1 per annum = \[1 − (1.10)^−5^\] ÷ 0.10 = (1 − 0.62092) ÷ 0.10 = 3.7908**
+
+**Present value = £100,000 × 3.7908 = £379,079**
+
+The two methods give the same answer, and the formula is much quicker, particularly when there are many payments. In Excel, ***=(1-1.1\^-5)/0.1*** gives the PV of £1 per annum and ***=100000\*(1-1.1\^-5)/0.1*** gives the present value directly. Excel also has a PV function, ***=PV(0.1,5,-100000)***, which gives the same answer (the payment is entered as a negative number, otherwise Excel returns a negative present value).
+
+The formula assumes the payments are received *in arrears*, at the end of each period. Applying it to Question 9 gives £100,000 × \[1 − (1.08)^−5^\] ÷ 0.08 = £100,000 × 3.9927 = £399,271, the same answer as before. If the payments are received *in advance*, the first payment is received today and is not discounted at all, and the remaining payments form an income in arrears for one period fewer. So the PV of £1 per annum in advance is simply 1 plus the PV of £1 per annum in arrears for *n* − 1 periods. For Question 8 that is 1 + 3.3121 = 4.3121, and £100,000 × 4.3121 = £431,213, again the same as before. As with all the formulae in this chapter, *i* and *n* must match the period: for quarterly rents, use a quarterly rate and a number of quarters.
+
+### 5.3 From a fixed term to perpetuity
+
+What happens to the PV of £1 per annum as the number of years gets longer? Look at the term (1 + *i*)^−n^ in the formula. It is the present value of £1 received in year *n*, and as Table 2 showed, it gets smaller and smaller the further into the future that £1 is received. Table 5 shows the effect at 10%.
+
+**Table 5:** The PV of £1 per annum at 10% as the term lengthens
+
+  ----------------------------------------------------------------------------------------------------------------
+  **Term (years)**   **(1.10)^−n^**   **1 − (1.10)^−n^**   **PV of £1 p.a. at 10%**   **Value of £100,000 p.a.**
+  ------------------ ---------------- -------------------- -------------------------- ----------------------------
+  **5**              0.6209           0.3791               3.7908                     £379,079
+
+  **10**             0.3855           0.6145               6.1446                     £614,457
+
+  **20**             0.1486           0.8514               8.5136                     £851,356
+
+  **50**             0.0085           0.9915               9.9148                     £991,481
+
+  **100**            0.0001           0.9999               9.9993                     £999,927
+
+  **Perpetuity**     **0**            **1**                **10.0000**                **£1,000,000**
+  ----------------------------------------------------------------------------------------------------------------
+
+As the term lengthens, (1 + *i*)^−n^ shrinks towards zero: at 10%, £1 receivable in 100 years is worth about one hundredth of a penny today. The top line of the formula, 1 − (1 + *i*)^−n^, therefore gets closer and closer to 1, and the formula gets closer and closer to:
+
+**PV of £1 in perpetuity = \[1 − 0\] ÷ i = 1 ÷ i**
+
+At 10% that is 1 ÷ 0.10 = 10, so £100,000 per annum forever is worth £1,000,000. This is the important point. The perpetuity formula is not a different idea or a rule of thumb: it is still discounting every single rent payment and adding up the present values, exactly as in Table 4. It is just that, when the payments go on forever, the very distant ones are worth so little today that the total settles down at 1 ÷ *i*. Notice too how quickly this happens. At 10%, the first 20 years of rent account for 85% of the value of a perpetual income, and the first 50 years for over 99%. This is one reason why, in practice, a very long income and a perpetual income are valued in much the same way.
+
+### 5.4 Capitalising a rent in perpetuity
+
+Suppose the estimated Market Rent for an office building is £100,000 per annum and the cap rate is 10%. In principle, the value is found by discounting every future rent payment of £100,000 at 10% and adding up all the present values. Since the payments continue forever, that is a lot of payments. Fortunately, as Section 5.3 showed, the sum of all of them reduces to dividing the rent by the cap rate:
+
+**Value = Rent ÷ Cap rate = £100,000 ÷ 0.10 = £1,000,000**
+
+### 5.5 The cap rate as an income multiplier
+
+The same calculation can be turned around and expressed as an *income multiplier*. Dividing by 0.10 is exactly the same as multiplying by 10, so a property valued at a 10% cap rate is worth 10 times its rent. A 5% cap rate implies a multiplier of 20; a 4% cap rate implies a multiplier of 25. The multiplier is simply the reciprocal of the cap rate, and the cap rate is the reciprocal of the multiplier:
+
+**Multiplier = 1 ÷ Cap rate Cap rate = 1 ÷ Multiplier Value = Rent × Multiplier**
+
+In UK valuation practice the multiplier is traditionally called the *Years' Purchase* (YP), because it tells you how many years' worth of the current rent a buyer is paying. For a perpetual income, YP in perpetuity = 1 ÷ cap rate. The idea is very similar to the price--earnings ratio used for shares: a property bought at 20 times its rent is, in effect, being bought on a "P/E" of 20.
+
+Thinking in multipliers is often more intuitive than thinking in percentages. Table 6 shows the multipliers implied by a range of cap rates and the resulting value of a property let at £100,000 per annum.
+
+**Table 6:** Cap rates, income multipliers and values for a rent of £100,000 per annum
+
+  ----------------------------------------------------------------------------------
+  **Cap rate (yield)**   **Multiplier (YP in perpetuity)**   **Value**
+  ---------------------- ----------------------------------- -----------------------
+  **3.0%**               33.33                               £3,333,333
+
+  **4.0%**               25.00                               £2,500,000
+
+  **4.5%**               22.22                               £2,222,222
+
+  **5.0%**               20.00                               £2,000,000
+
+  **6.0%**               16.67                               £1,666,667
+
+  **7.0%**               14.29                               £1,428,571
+
+  **8.0%**               12.50                               £1,250,000
+
+  **10.0%**              10.00                               £1,000,000
+  ----------------------------------------------------------------------------------
+
+Three points stand out. First, *lower* cap rates mean *higher* multipliers and *higher* values: a low yield signals that investors are prepared to pay many years' rent, usually because they expect the income to grow or regard it as secure. Second, the relationship is not linear. A fall in the cap rate from 5% to 4.5% looks small, but it raises the multiplier from 20 to 22.2 and the value by 11%, or £222,222 on a rent of £100,000. Small movements in yields can therefore produce large movements in values, and the effect is stronger the lower the yield. Third, the multiplier provides a quick sense check. If similar properties are trading at around 16 to 17 times their rent, a valuation at 25 times the rent needs a very good explanation.
+
+Rearranging the formula gives the yield produced by a transaction, which is how cap rates are usually obtained:
+
+**Cap rate = Rent ÷ Price**
+
+### 5.6 Where does the cap rate come from?
+
+This may seem too simple, and in practice it can certainly be made more complex. Two questions tend to arise.
+
+The first is where the cap rate comes from. In real estate markets it is usually found by analysing the prices paid for similar properties. Put simply, deals yield yields. If comparable properties are selling at 20 times their rent, they are selling at a cap rate of 5%, and the property being valued should probably be valued at about 20 times its rent too. Expressed as a multiplier, the logic is the same as pricing anything else by comparison: if similar assets sell for 20 times their income, this one should too. The cap rate (or multiplier) is therefore best seen as a unit of comparison drawn from evidence in the investment market.
+
+The second is why a constant rent of £100,000 is assumed when rents are unlikely to stay the same forever. The answer is that a great deal is implicit in the cap rate. Expectations of rental growth, and the risks attached to the income, are reflected in the price that buyers are prepared to pay, and therefore in the yield. Valuers often say "it's all in the yield", and you may come across the term *all risks yield* for this reason. A lower cap rate usually signals that the market expects stronger growth or sees less risk, or both. We will return to this many times.
+
+One further complication should be flagged. Buyers of UK commercial property also pay transaction costs, such as Stamp Duty Land Tax and agents' and legal fees. How these are reflected in the price and the yield is covered later in the primer.
+
+### 5.7 Practice questions
+
+**Question 10.** An investor is offered the right to receive £80,000 per annum, annually in arrears, for the next ten years. If their target rate of return is 7% per annum, how much should they pay? Use the PV of £1 per annum formula, then check your answer by setting out the cash flow in Excel and discounting each payment.
+
+**Question 11.** Assuming a cap rate of 6%, what is the value of a property with a rental income of £100,000 per annum?
+
+**Question 12.** Assuming a cap rate of 4%, what is the value of a property with a rental income of £100,000 per annum?
+
+**Question 13.** Assuming a cap rate of 8%, what is the value of a property with a rental income of £100,000 per annum?
+
+**Question 14.** If a property with a rental income of £100,000 per annum has sold for £1,428,571, what cap rate does the deal produce, and what multiplier?
+
+**Question 15.** Comparable properties have recently sold at around 18 times their rent. What cap rate does this imply, and what is the value of a similar property let at £250,000 per annum?
+
+**Question 16.** By how much does the value of a property let at £100,000 per annum change if the cap rate moves out from 4% to 5%? Express the answer in pounds and as a percentage.
+
+**Question 17.** A property is let at £100,000 per annum, payable annually *in advance*, and the rent is assumed to continue forever. At a cap rate of 5%, what is the property worth? (Hint: the first payment is received today. How much is it worth, and what is left?)
+
+**Exercise.** Search online for recent published yields for prime office investments in central London. How have they changed over time, and what might explain the changes?
+
+## 6. Net present value and gross present value
+
+### 6.1 The NPV rule
+
+Net present value (NPV) is the standard technique in investment and project appraisal for deciding whether a project is worth doing or an investment is worth making. The NPV is the sum of the present values of all the cash flows an investment generates, both negative (money paid out) and positive (money received), discounted at the investor's target rate of return:
+
+**NPV = CF~0~ + CF~1~(1 + r)^−1^ + CF~2~(1 + r)^−2^ + ... + CF~n~(1 + r)^−n^**
+
+where CF~t~ is the net cash flow in period *t* and *r* is the target rate of return. The NPV rule is that, when the cash flow is discounted at the target rate of return, an investment is acceptable if its NPV is not negative.
+
+The *gross present value* (GPV) is the same calculation, except that the initial outlay at the start of the investment period is left out. The GPV is, in effect, an estimate of the worth of the investment to that investor: the most they could pay and still achieve their target return. The label is not used much in practice, but the idea is used constantly.
+
+### 6.2 Setting out the cash flow
+
+To estimate an NPV, you need to answer five questions, set out the cash flow and discount it. The five questions are:
+
+-   how much is paid out?
+-   when is it paid out?
+-   how much is received?
+-   when is it received?
+-   what is the target rate of return?
+
+### 6.3 A worked example
+
+Consider a simplified buy-to-let (BTL) investment. An investor buys a let residential property for £1,000,000, collects the rent for five years and then sells it. The investment has the following characteristics:
+
+-   initial cost: £1,000,000;
+-   income: £50,000 per annum, receivable annually in arrears for five years;
+-   capital receipt: £1,200,000 on sale at the end of year five;
+-   target rate of return: 10% per annum.
+
+The example is deliberately stripped down. It ignores the costs of buying and selling (such as Stamp Duty Land Tax and legal and agents' fees), void periods between tenancies, management, repairs and maintenance, borrowing and tax. A real BTL appraisal would need to allow for all of these, and each of them would reduce the return. The point here is the mechanics of the calculation, not a realistic forecast.
+
+Table 7 sets out the cash flow. It is worth building it in Excel yourself. Each net cash flow is multiplied by the discount factor for its year, and the discounted cash flows are added together.
+
+**Table 7:** Discounted cash flow of the investment at a price of £1,000,000
+
+  ---------------------------------------------------------------------------------------------------------------------------------
+  **Year**   **Capital outlay**   **Income**   **Capital receipt**   **Net cash flow**   **PV factor at 10%**   **Present value**
+  ---------- -------------------- ------------ --------------------- ------------------- ---------------------- -------------------
+  **0**      −£1,000,000          £0           £0                    −£1,000,000         1.0000                 −£1,000,000
+
+  **1**      £0                   £50,000      £0                    £50,000             0.9091                 £45,455
+
+  **2**      £0                   £50,000      £0                    £50,000             0.8264                 £41,322
+
+  **3**      £0                   £50,000      £0                    £50,000             0.7513                 £37,566
+
+  **4**      £0                   £50,000      £0                    £50,000             0.6830                 £34,151
+
+  **5**      £0                   £50,000      £1,200,000            £1,250,000          0.6209                 £776,152
+
+  **NPV**                                                                                                       **−£65,355**
+  ---------------------------------------------------------------------------------------------------------------------------------
+
+The NPV is −£65,355. On the NPV rule, the investment should not be accepted at a price of £1,000,000, because it does not deliver the target return of 10% per annum.
+
+How much could be paid and still meet the target? For the NPV not to be negative, the price must fall by £65,355, to £934,645. This is the GPV: the sum of the discounted cash flows from years 1 to 5, ignoring the initial outlay.
+
+Excel has an NPV function that does the discounting and adding up in one step, but it needs to be used with care. Its form is ***=NPV(rate, range of cash flows)***, and it assumes that the *first* cash flow in the range falls at the end of period 1, so it discounts that cash flow by one full period. It has no concept of a year 0. If the net cash flows in Table 7 are in cells B1 to B6, with the year 0 outlay in B1, the correct approach is to apply the function to years 1 to 5 and add the year 0 cash flow separately:
+
+***=NPV(0.1,B2:B6)+B1* gives the NPV of −£65,355**
+
+***=NPV(0.1,B2:B6)* gives the GPV of £934,645**
+
+Typing ***=NPV(0.1,B1:B6)*** instead is a very common mistake. Excel would discount the outlay by a year, and every later cash flow by one year too many, giving an answer of −£59,414 rather than −£65,355.
+
+### 6.4 Profit, profit margin and equity multiple
+
+The same cash flow can be summarised in several other ways. Each is simple to calculate, but each tells only part of the story.
+
+**Table 8:** Other measures of the investment at a price of £1,000,000
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------
+  **Measure**           **Calculation**                                                                                      **Result**
+  --------------------- ---------------------------------------------------------------------------------------------------- ---------------------
+  **Profit**            Total received − total paid out = £1,450,000 − £1,000,000                                            £450,000
+
+  **Profit margin**     Profit ÷ initial investment = £450,000 ÷ £1,000,000                                                  45%
+
+  **Equity multiple**   Sum of positive cash flows ÷ sum of negative cash flows (ignoring signs) = £1,450,000 ÷ £1,000,000   1.45
+
+  **Income return**     Annual income ÷ initial investment = £50,000 ÷ £1,000,000                                            5% per annum
+
+  **Capital return**    (Capital receipt − capital outlay) ÷ capital outlay = £200,000 ÷ £1,000,000                          20% over five years
+  ------------------------------------------------------------------------------------------------------------------------------------------------
+
+A profit of £450,000 and a 45% margin sound attractive, and an equity multiple of 1.45 means that £1.45 comes back for every £1 invested. Yet the investment fails the NPV test. The reason is time. None of these measures takes account of *when* the money is received, and most of it arrives five years after the outlay. Note also that the 20% capital return is earned over five years, not per annum.
+
+In fact, an experienced investor could probably see straight away, without a spreadsheet, that this investment will not deliver 10% per annum. The overall return is made up of an income return and a capital return. The income return is 5% per annum (£50,000 on £1,000,000). The capital return is 20%, but over five years. Spread evenly, that would be 4% per annum, and once compounding is allowed for it must be less than that: the annual growth rate that turns £1,000,000 into £1,200,000 over five years is (1.2)^1/5^ − 1 = 3.71% per annum (in Excel, ***=1.2\^(1/5)-1***). Adding the two together gives a rough total of under 9% per annum, which is clearly short of the 10% target.
+
+The rough total is, if anything, a little generous. The rent stays at £50,000 while the value of the property rises, so the income return on the property's current value slips from 5% towards 4.2% by year five. Section 7 shows that the investment actually delivers 8.38% per annum. Simple sense checks like this are well worth doing: if a spreadsheet produces an answer that is very different from the rough figure, it is often a sign that something has gone wrong in the spreadsheet.
+
+## 7. Internal rate of return
+
+### 7.1 What the IRR measures
+
+The internal rate of return (IRR) is the key performance measure used in mainstream business for making investment decisions, and it is the standard target performance measure in real estate investment. It is also widely used in real estate development, although things are a bit messier there.
+
+Technically, the IRR is the discount rate at which the NPV of a cash flow is zero. More intuitively, it is the average return on the cash invested, combining both income and capital return, expressed as a percentage per period. The standard decision rule is that an investment should be accepted if its IRR is equal to or higher than the target rate of return (also called the required, hurdle, threshold or minimum acceptable rate).
+
+The IRR usually has to be found by trial and error, which is why it is almost always calculated in a spreadsheet. In Excel, enter the cash flows in a column, starting with the outlay in year 0, and type ***=IRR(*** followed by the range of cells and a closing bracket, for example ***=IRR(B1:B6)***.
+
+### 7.2 The worked example revisited
+
+Return to the investment in Table 7, but suppose that the price paid is £934,645, the GPV found in Section 6.3. Discounting at 10% now gives an NPV of exactly zero, so the IRR at this price is 10%. The expected profit is £1,450,000 − £934,645 = £515,355.
+
+This produces a useful check. The sum of the undiscounted net cash flows is £515,355, while the sum of the discounted cash flows is zero. The difference between the two is precisely where the investor's return is taken into account in the appraisal: as a rate of return, it is 10% per annum; as a cash profit, it is £515,355.
+
+Table 9 shows what happens at other prices. At £1,000,000, Excel's IRR function gives 8.38% per annum, which is below the 10% target, consistent with the negative NPV and with the quick sense check in Section 6.4. At £1,450,000, the investor simply gets their money back, so both profit and IRR are zero.
+
+**Table 9:** Effect of the price paid on the outcome of the investment
+
+  -----------------------------------------------------------------------------------
+  **Price paid**   **NPV at 10%**   **IRR**      **Profit**     **Equity multiple**
+  ---------------- ---------------- ------------ -------------- ---------------------
+  **£934,645**     £0               10.00%       £515,355       1.55
+
+  **£1,000,000**   −£65,355         8.38%        £450,000       1.45
+
+  **£1,450,000**   −£515,355        0.00%        £0             1.00
+  -----------------------------------------------------------------------------------
+
+The pattern is general: the more that is paid for a given set of future cash flows, the lower the return. Price and return are two sides of the same calculation.
+
+### 7.3 IRR, profit and equity multiple compared
+
+Because IRR, profit and equity multiple measure different things, they can rank investments differently. Table 10 shows five simple cash flows, labelled A to E. Each starts with an outlay of £1,000 in year 0, and each year's cash flow is shown separately. Before looking at the last three columns, it is worth guessing the IRR of each one.
+
+**Table 10:** IRR, profit and equity multiple for five cash flows
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------
+          **Year 0**   **Year 1**   **Year 2**   **Year 3**   **Year 4**   **Year 5**   **Year 6**   **IRR**   **Profit**   **Equity multiple**
+  ------- ------------ ------------ ------------ ------------ ------------ ------------ ------------ --------- ------------ ---------------------
+  **A**   −£1,000      £30          £30          £1,030                                              3.00%     £90          1.09
+
+  **B**   −£1,000      £30          £30          £30          £30          £30          £1,030       3.00%     £180         1.18
+
+  **C**   −£1,000      £0           £0           £1,093                                              3.01%     £93          1.09
+
+  **D**   −£1,000      £0           £0           £0           £0           £0           £1,340       5.00%     £340         1.34
+
+  **E**   −£1,000      £50          £50          £50          £50          £50          £1,050       5.00%     £300         1.30
+  -----------------------------------------------------------------------------------------------------------------------------------------------
+
+In A, B and E, the investor receives a regular income each year and gets the original £1,000 back with the final payment (so £1,030 in year 3 of A is £30 of income plus £1,000 of capital). In C and D, nothing is received until the end, when a single lump sum is paid.
+
+Several lessons follow:
+
+-   A and B have the same IRR, but B makes twice the profit, simply because the money is invested for twice as long. The IRR is a rate per period; profit and equity multiple are totals.
+-   A and C have almost the same IRR. C pays nothing until the end, and its final receipt of £1,093 is the future value of £1,000 growing at 3.01% for three years. An IRR does not require regular income.
+-   D and E have the same IRR, but D makes more profit, because it defers all of its return to the end and so earns "interest on interest" for longer. The £1,340 in D is the future value of £1,000 growing at 5% for six years.
+-   Where income is received each year and the capital is returned at the end with no change in value (A, B and E), the IRR is equal to the income return.
+
+In short, the IRR tells you the rate at which money is being earned, while profit and equity multiple tell you how much is earned in total. Investors usually look at all three, and it is important to be clear about which one is being used.
+
+### 7.4 From investment appraisal to development appraisal
+
+So far the examples have been investments: an asset is bought, income is received and the asset is eventually sold. Development appraisals are also commonly based on cash flow models, and exactly the same tools apply. What changes is the set of key variables. In an investment appraisal, the key variables are the acquisition price, the rental income and the sale price. In a development appraisal, they are the land cost, the non-land development costs (construction, professional fees, finance and so on) and the revenue from selling or letting the completed scheme. Table 11 sets the two side by side.
+
+**Table 11:** Key variables in investment and development cash flows
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+                            **Investment appraisal**                               **Development appraisal**
+  ------------------------- ------------------------------------------------------ -------------------------------------------------------------
+  **Outlay at the start**   Acquisition price (plus purchase costs)                Land cost (plus acquisition costs)
+
+  **Interim cash flows**    Rental income, mostly positive                         Construction and other development costs, mostly negative
+
+  **Final receipt**         Sale price at the end of the holding period            Sales revenue, or the value of the completed and let scheme
+
+  **Typical period**        Years                                                  Months or quarters
+
+  **Target return**         Investor's target rate of return                       Developer's target rate of return (or profit)
+
+  **Typical unknown**       How much to pay for the property (its worth, or GPV)   How much to pay for the land (the residual land value)
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+
+The shape of the cash flow is different -- a development typically has a long run of outgoings before any money comes in, whereas an investment produces income from the start -- but the underlying principles are the same. Cash flows are set out period by period, discounted at a target rate, and summarised as an NPV, a GPV or an IRR. Compounding, discounting, converting annual rates to period rates and capitalising rents at a yield (to estimate what a completed and let scheme is worth) are all used in both. The example below shows this in miniature.
+
+### 7.5 NPV and IRR in Excel: a development example
+
+A housebuilder is considering a residential plot. Building a dwelling will cost £50,000 per quarter for four quarters, paid to the contractor at the end of each quarter. The dwelling is expected to sell on completion, at the end of the fourth quarter, for £500,000. The developer's target rate of return is 5% per quarter. What is the NPV of the project?
+
+Excel's NPV function can be used here directly. As Section 6.3 explained, ***=NPV(0.05,*** followed by the range of cash flows treats the first cash flow in the range as falling at the end of period 1. Here that is exactly right, since the first construction payment is made at the end of quarter 1 and nothing is paid at quarter 0.
+
+**Table 12:** Quarterly cash flow for the residential plot, excluding the cost of the plot
+
+  ----------------------------------------------------------------------------------------------------------
+  **Quarter**   **Construction**   **Sale**    **Net cash flow**   **PV factor at 5%**   **Present value**
+  ------------- ------------------ ----------- ------------------- --------------------- -------------------
+  **1**         −£50,000           £0          −£50,000            0.9524                −£47,619
+
+  **2**         −£50,000           £0          −£50,000            0.9070                −£45,351
+
+  **3**         −£50,000           £0          −£50,000            0.8638                −£43,192
+
+  **4**         −£50,000           £500,000    £450,000            0.8227                £370,216
+
+  **NPV**                                                                                **£234,054**
+  ----------------------------------------------------------------------------------------------------------
+
+The NPV is £234,054. Because the cash flow does not include anything paid for the plot itself, this figure is really a GPV: it is the most the developer could pay for the plot today and still earn 5% per quarter. If £234,054 were paid for the plot at quarter 0, the NPV would be exactly zero and the IRR exactly 5% per quarter (about 21.6% per annum).
+
+Now suppose the plot can actually be bought for £200,000, paid at the start (quarter 0). Table 13 adds this land cost to the cash flow and shows the resulting performance measures. In Excel, the NPV is now ***=NPV(0.05,B2:B5)+B1***, where B1 holds the quarter 0 land payment, and the IRR is ***=IRR(B1:B5)***.
+
+**Table 13:** Quarterly cash flow for the residential plot, including a land cost of £200,000
+
+  -----------------------------------------------------------------------------------------------------------------------------
+  **Quarter**   **Land**        **Construction**   **Sale**       **Net cash flow**   **PV factor at 5%**   **Present value**
+  ------------- --------------- ------------------ -------------- ------------------- --------------------- -------------------
+  **0**         −£200,000       £0                 £0             −£200,000           1.0000                −£200,000
+
+  **1**         £0              −£50,000           £0             −£50,000            0.9524                −£47,619
+
+  **2**         £0              −£50,000           £0             −£50,000            0.9070                −£45,351
+
+  **3**         £0              −£50,000           £0             −£50,000            0.8638                −£43,192
+
+  **4**         £0              −£50,000           £500,000       £450,000            0.8227                £370,216
+
+  **Total**     **−£200,000**   **−£200,000**      **£500,000**   **£100,000**                              **£34,054**
+  -----------------------------------------------------------------------------------------------------------------------------
+
+**Table 14:** Performance measures for the residential plot with a land cost of £200,000
+
+  -------------------------------------------------------------------------------------------------------------------
+  **Measure**                   **Calculation**                                                   **Result**
+  ----------------------------- ----------------------------------------------------------------- -------------------
+  **NPV at 5% per quarter**     Sum of present values in Table 13                                 £34,054
+
+  **IRR**                       Discount rate at which NPV = 0                                    8.19% per quarter
+
+  **IRR (annual equivalent)**   (1.0819)^4^ − 1                                                   37.0% per annum
+
+  **Profit**                    Total received − total paid out = £500,000 − £400,000             £100,000
+
+  **Profit on cost**            Profit ÷ total cost = £100,000 ÷ £400,000                         25.0%
+
+  **Equity multiple**           Positive cash flows ÷ negative cash flows = £500,000 ÷ £400,000   1.25
+  -------------------------------------------------------------------------------------------------------------------
+
+At a land price of £200,000 the project passes the NPV test comfortably. The NPV of £34,054 is simply the difference between the £234,054 the developer could afford to pay and the £200,000 actually paid, and the IRR of 8.19% per quarter is well above the 5% target. The profit of £100,000 and profit on cost of 25% look healthy too, but note again that these cash measures say nothing about the fact that the project takes a year: the same £100,000 earned over three years would give the same profit and equity multiple but a much lower IRR.
+
+This is the residual principle in miniature: the value of a development site can be found as the present value of what the completed development is worth, less the present value of what it costs to build, at the developer's target return. It is the basis of the development appraisal methods covered later in the primer.
+
+### 7.6 There is a lot more to NPV and IRR
+
+This chapter has deliberately kept NPV and IRR simple. We could spend a lot more time on both, and there is a substantial literature, and quite a lot of debate, about how they should be used. Some of the issues that later parts of the primer may need to pick up are:
+
+-   **mutually exclusive projects** -- where only one of several options can be chosen (for example, alternative schemes for the same site), NPV and IRR can rank them differently, particularly when the options differ in scale or timing. A small project can have a higher IRR but a lower NPV than a large one;
+-   **incremental IRRs** -- one way of choosing between mutually exclusive options is to calculate the IRR of the *difference* between their cash flows, and to ask whether the extra outlay on the larger option earns at least the target return;
+-   **multiple IRRs** -- when a cash flow changes sign more than once (for example, a major refurbishment part-way through a holding period, or a phased development), there may be more than one IRR, or none at all;
+-   **the reinvestment assumption** -- the IRR is sometimes said to assume that interim cash flows are reinvested at the IRR itself. Whether this matters, and whether alternatives such as the modified IRR (MIRR) are an improvement, is debated;
+-   **choosing the target rate** -- the NPV is only as good as the discount rate, and setting a target rate that properly reflects risk is a topic in its own right;
+-   **leverage** -- borrowing changes the cash flows to the investor's equity, so leveraged and unleveraged IRRs can be very different.
+
+None of these changes the basic arithmetic set out above, but they do affect how the results should be interpreted. For now, the essentials are that the NPV tells you whether an investment meets the target return and by how much in pounds, while the IRR tells you the rate of return it is expected to achieve.
+
+## 8. Summary
+
+Almost everything in this chapter follows from the idea that money has a time value. Compounding moves a sum forward in time; discounting moves it back. The present value of £1 per annum is a short cut for discounting a regular income that lasts a fixed number of periods, and capitalising a rent at a yield is the same short cut for an income that continues forever. NPV applies discounting to a whole cash flow at a target rate and asks whether the result is negative; the IRR asks what rate would make the NPV zero. Table 15 brings together the key formulae and their Excel equivalents.
+
+**Table 15:** Key formulae
+
+  ----------------------------------------------------------------------------------------------------------------------------------
+  **Concept**                                **Formula**                                                  **In Excel (example)**
+  ------------------------------------------ ------------------------------------------------------------ --------------------------
+  **Rate of return**                         Profit ÷ amount invested                                     ***=1000/10000***
+
+  **Future value**                           FV = PV × (1 + i)^n^                                         ***=10000\*1.1\^5***
+
+  **Present value**                          PV = FV × (1 + i)^−n^                                        ***=16105\*1.1\^-5***
+
+  **PV of £1 per annum**                     \[1 − (1 + i)^−n^\] ÷ i                                      ***=(1-1.1\^-5)/0.1***
+
+  **PV of £1 in perpetuity**                 1 ÷ i (add 1 if in advance)                                  ***=1/0.1***
+
+  **Equivalent quarterly rate**              (1 + annual rate)^1/4^ − 1                                   ***=1.1\^(1/4)-1***
+
+  **Value of a perpetual income**            Rent ÷ cap rate                                              ***=100000/0.1***
+
+  **Cap rate from a deal**                   Rent ÷ price                                                 ***=100000/1428571***
+
+  **Income multiplier (YP in perpetuity)**   1 ÷ cap rate (or price ÷ rent)                               ***=1/0.05***
+
+  **Net present value**                      Sum of all discounted cash flows, including the outlay       ***=NPV(0.1,B2:B6)+B1***
+
+  **Internal rate of return**                Discount rate at which NPV = 0                               ***=IRR(B1:B6)***
+
+  **Equity multiple**                        Positive cash flows ÷ negative cash flows (ignoring signs)   ***=1450000/1000000***
+  ----------------------------------------------------------------------------------------------------------------------------------
+
+In the Excel examples for NPV and IRR, cell B1 holds the period 0 cash flow and cells B2 to B6 hold the cash flows for periods 1 to 5.
+
+## 9. Answers to practice questions
+
+**Question 1.** £1,000,000 × (1.05)^5^ = £1,276,282.
+
+**Question 2.** £500,000 × (1.03)^3^ = £546,364.
+
+**Question 3.** £500,000 × (1 − 0.03)^3^ = £500,000 × (0.97)^3^ = £456,337.
+
+**Question 4.** £1,000,000 × 1.02 × 1.03 × 1.04 = £1,092,624.
+
+**Question 5.** £300,000 × (1.03)^3^ = £327,818 per annum.
+
+**Question 6.** £1,000,000 × (1.08)^−3^ = £793,832.
+
+**Question 7.** Three years is 12 quarters, so £1,000,000 × (1.02)^−12^ = £788,493.
+
+**Question 8.** In advance, the payments are received at the start of years 1 to 5, i.e. at times 0, 1, 2, 3 and 4. PV = £100,000 × (1 + 1.08^−1^ + 1.08^−2^ + 1.08^−3^ + 1.08^−4^) = £431,213.
+
+**Question 9.** In arrears, the payments are received at times 1 to 5. PV = £100,000 × (1.08^−1^ + 1.08^−2^ + ... + 1.08^−5^) = £399,271. This is lower than the answer to Question 8 because every payment arrives a year later. In fact, £431,213 = £399,271 × 1.08.
+
+**Question 10.** PV of £1 per annum = \[1 − (1.07)^−10^\] ÷ 0.07 = (1 − 0.50835) ÷ 0.07 = 7.0236. The value is £80,000 × 7.0236 = £561,887. In Excel, ***=80000\*(1-1.07\^-10)/0.07*** or ***=PV(0.07,10,-80000)***. The cash flow check discounts each payment separately: £74,766 in year 1, £69,875 in year 2 and so on down to £40,668 in year 10, which add up to the same £561,887.
+
+**Question 11.** £100,000 ÷ 0.06 = £1,666,667 (the value is 16.67 times the rent).
+
+**Question 12.** £100,000 ÷ 0.04 = £2,500,000 (the value is 25 times the rent).
+
+**Question 13.** £100,000 ÷ 0.08 = £1,250,000 (the value is 12.5 times the rent).
+
+**Question 14.** £100,000 ÷ £1,428,571 = 0.07, or 7%. The multiplier is £1,428,571 ÷ £100,000 = 14.29, which is 1 ÷ 0.07. In practice, the buyer's transaction costs would also need to be taken into account.
+
+**Question 15.** A multiplier of 18 implies a cap rate of 1 ÷ 18 = 5.56%. The value is £250,000 × 18 = £4,500,000.
+
+**Question 16.** At 4% the multiplier is 25 and the value is £2,500,000; at 5% the multiplier is 20 and the value is £2,000,000. The value falls by £500,000, or 20%, even though the cap rate has risen by only one percentage point.
+
+**Question 17.** With the rent paid in advance, payments are received at times 0, 1, 2, 3 and so on forever. The payment at time 0 is received today, so it is not discounted and is worth exactly £100,000. Everything after it is a perpetual income in arrears, worth £100,000 ÷ 0.05 = £2,000,000. The total is £2,100,000. Put another way, the PV of £1 in perpetuity in advance is simply 1 + (1 ÷ *i*) = 1 + 20 = 21: you just add 1 to the in-arrears figure. As a check, 20 × 1.05 = 21, because every payment arrives one year earlier than it would in arrears. The same trick works for a fixed term, as Question 8 showed.
+
+## Further reading
+
+Baum, A., Crosby, N. and Devaney, S. (2021) *Property Investment Appraisal*, 4th edn. Chichester: Wiley-Blackwell.
+
+Baum, A., Mackmin, D. and Nunnington, N. (2018) *The Income Approach to Property Valuation*, 7th edn. Abingdon: Routledge.
+
+Davidson, A.W. (2013) *Parry's Valuation and Investment Tables*, 13th edn. London: Estates Gazette.
+
+Isaac, D. and O'Leary, J. (2013) *Property Investment*, 2nd edn. Basingstoke: Palgrave Macmillan.
+
+[^1]: Actually, in some very unusual circumstances, the truism isn't true. Whenever the appropriate discount rate is zero or negative, or when changes in risk or purchasing power outweigh the normal opportunity cost of capital, an investor may prefer £1 in the future over £1 today. For instance, if interest rates are negative and investors must make coupon payments to the government rather than holding them. Such situations are very rare and tend to be associated with periods of deflation.

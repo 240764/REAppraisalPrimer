@@ -1,0 +1,412 @@
+
+# Cash Flow Modelling in Real Estate Appraisal
+
+::: {.content-visible when-format="html"}
+![](../images/ch6/cover.png){.chapter-cover fig-alt="Cover page for Cash Flow Modelling in Real Estate Appraisal"}
+:::
+
+
+## 1. Introduction
+
+Most major real estate investors build cash flow models of the assets they are thinking of buying, and of the assets they already own. This chapter introduces the basic process and the core information that a cash flow model needs. The aim is to estimate the *Investment Value* -- the worth -- of an asset to a particular investor.
+
+There is some overlap with earlier chapters, and that is deliberate. The chapter on financial mathematics introduced gross present value (GPV), net present value (NPV) and the internal rate of return (IRR). The chapter on core concepts defined Investment Value and contrasted it with Market Value. The chapter on target rates of return and yields discussed how target rates are set, and listed the key inputs to a cash flow model. The chapter on net initial and equivalent yields showed how Market Value is usually estimated in the UK by capitalising current rents at yields with growth implied in them. Here the growth, depreciation and exit assumptions are set out explicitly, year by year.
+
+The chapter is built around a single hypothetical example. It is deliberately simplified: many costs, fees and practical details are stripped out so that the logic of the model can be seen clearly. Section 5.2 lists the main simplifications, and Section 6 lists some of the detail that a fuller model would add. Real models are considerably more detailed, and some of that detail is picked up later in the programme.
+
+By the end of this chapter you should have a better understanding of:
+
+-   what a financial model is, and why all models are simplifications;
+-   why real estate investors build cash flow models, and how they relate to Investment Value;
+-   the basic steps in building a cash flow model and estimating GPV, NPV and IRR;
+-   how rent, rent reviews, rental growth, depreciation and the exit yield feed into the cash flow;
+-   which details are commonly added to a basic model, and why they matter;
+-   where the key inputs -- rental growth, exit yields, depreciation, void costs and the target rate -- come from, and how reliable they are.
+
+## 2. What is a financial model?
+
+### 2.1 Definitions
+
+There are many definitions of a financial model. Most share three ideas. A financial model is a *numerical* representation of the financial performance of a business, project or asset. It is a *simplified* version of reality. And it is used to *forecast* future performance in order to support decisions -- whether to invest, how much to pay, or how an asset might perform under different economic scenarios. A cash budget, prepared by hand or in a spreadsheet, is a basic financial model. So is the cash flow for a real estate investment.
+
+Financial models are particularly useful for assets that are not actively traded. Shares in listed companies have a market price every few seconds; an individual office building may change hands once a decade. A model provides a structured way of estimating what such an asset is worth to an investor when there is no observable price.
+
+It is worth being clear about how a cash flow model differs from the valuation methods in the previous chapter. A simple yield valuation capitalises the current rent (and perhaps the Market Rent) at a yield taken from comparable sales, and it is an attempt to estimate the price the property would fetch in the market -- its Market Value. A cash flow model is not a simple yield valuation, and it is usually not trying to be a proxy for market prices. It sets out the cash flows that a particular investor expects, period by period, and discounts them at that investor's own target rate. The result is an estimate of what the asset is worth to them, which may be more or less than the market would pay.
+
+### 2.2 All models are wrong
+
+The important questions are how simplified, how basic and how abstract a model should be. The statistician George Box famously observed that "all models are wrong, but some models are useful". No model captures every feature of reality, and its assumptions are never exactly true. The question is not whether the model is true -- it never is -- but whether it is good enough for the job in hand. Box also warned that, since all models are wrong, the modeller must be alert to what is *importantly* wrong, and not worry about mice when there are tigers abroad.
+
+Two other quips are worth keeping in mind. One, of unknown origin, is that a great deal more fiction is written in Microsoft Excel than in Microsoft Word. The other, attributed to several people including the physicist Niels Bohr, is that prediction is very difficult, especially about the future. A cash flow model is only as good as its inputs, and most of its inputs are forecasts.
+
+## 3. Why do investors model cash flows?
+
+Investors use cash flow models for two main purposes:
+
+-   **to acquire** -- to work out how much they can pay for an asset that they are considering buying;
+-   **to hold or dispose** -- to work out whether an asset that they already own is likely to deliver their required return, or whether it should be sold.
+
+The underlying idea is the one introduced in the chapter on financial mathematics: an asset's value is the sum of the present values of its future cash flows. That value depends on three things -- the cash flows themselves, the target rate of return used to discount them, and time.
+
+When the cash flows and the target rate are those of a particular investor, the result is an estimate of Investment Value, defined in the Red Book as:
+
+> *"The value of an asset to a particular owner or prospective owner for individual investment or operational objectives."*
+
+A useful analogy is with equity analysts. They estimate the future cash flows of a company, discount them to a present value, and compare that figure with the price at which the company's shares are trading, to judge whether the shares are overpriced or underpriced. Terms such as *intrinsic*, *fundamental* or *fair* value are often used for this kind of estimate. A real estate investor does the same thing with a building: the cash flow model estimates what the asset is worth to them, which can then be compared with the asking price.
+
+## 4. The basic approach
+
+A common approach is set out in Table 1.
+
+**Table 1:** Building a basic cash flow model
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Step**   **What to do**
+  ---------- --------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **1**      Choose the time period -- usually quarterly, but it could be annual or monthly -- and the holding period.
+
+  **2**      Estimate how much cash will be paid out, and when.
+
+  **3**      Estimate how much cash will be received, and when -- including the proceeds of selling the asset at the end of the holding period.
+
+  **4**      Estimate the target rate of return.
+
+  **5**      Discount the net cash flow at the target rate to find its gross present value; compare it with the price to find the NPV, or calculate the IRR at the price.
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Some of the "how much" and "when" answers in Table 1 are facts. The rent currently being paid, the date of the next rent review and the date the lease expires are set out in the lease. But most of the rest -- future rents, growth, depreciation, voids, costs, the sale price and the target rate -- are estimates. That is the most important thing to remember about cash flow models, and it is a theme that runs through the rest of this chapter.
+
+## 5. A hypothetical example
+
+### 5.1 The property and the inputs
+
+Consider an office building of 10,000 m² (gross internal area) in London's West End. It was let three years ago to a single tenant on a 15-year lease, with rent reviews to Market Rent every five years. An investor is considering buying it and expects to hold it for seven years. Table 2 lists the basic inputs.
+
+**Table 2:** Basic inputs for the hypothetical example
+
+  -----------------------------------------------------------------------------------------------------------------------------
+  **Input**                   **Assumption**                                                 **Source**
+  --------------------------- -------------------------------------------------------------- ----------------------------------
+  **Rent passing**            £6,500,000 per annum                                           The lease (a fact)
+
+  **Market Rent today**       £7,500,000 per annum                                           Letting agents (an estimate)
+
+  **Market rental growth**    3.5% per annum for seven years                                 Research department (a forecast)
+
+  **Rental depreciation**     1% per annum                                                   Research department (a forecast)
+
+  **Exit yield**              5% -- a sale price of 20 times the rent in seven years' time   Research department (a forecast)
+
+  **Target rate of return**   7.5% per annum                                                 The investor
+
+  **Holding period**          Seven years                                                    The investor
+
+  **Asking price**            £150,000,000                                                   The current owner
+  -----------------------------------------------------------------------------------------------------------------------------
+
+Notice how few of these inputs are facts. Only the rent passing and the lease terms are known with certainty. Everything else is an estimate, a forecast or a choice.
+
+### 5.2 What has been simplified
+
+The example strips out a great deal of detail. It is worth being clear about what has been left out, because each simplification would change the answer in a real appraisal:
+
+-   **Transaction costs are ignored** -- on both the purchase and the sale. In the UK, purchaser's costs of around 6.8% would normally be allowed for.
+-   **Rent is received annually in arrears.** In practice, UK rents are normally paid quarterly in advance, and cash flows are commonly set out quarterly in advance.
+-   **There are no property-level costs** -- no management fees, rent review fees, capital expenditure, insurance or irrecoverable service charges.
+-   **The tenant is assumed to stay and to pay** throughout the holding period. There is no allowance for default, voids or re-letting costs.
+-   **Growth and depreciation are simply subtracted.** Market rental growth of 3.5% less depreciation of 1% is treated as net growth of 2.5% a year. Strictly, the two should be compounded. Depreciation of 1% a year means the building's rent keeps 99% of the market's growth path each year, so the growth factor is multiplied by (1 − 0.01) = 0.99: 1.035 × 0.99 − 1 = 2.465%. The difference is trivial and not financially meaningful, given how approximate the growth and depreciation forecasts themselves are.
+-   **There is no debt and no tax.** The analysis is unlevered and before tax.
+
+None of this makes the example wrong in principle. The structure of the model -- project the cash flows, discount them at the target rate, compare the result with the price -- is exactly the same in a simple model and a detailed one.
+
+### 5.3 Projecting the rent
+
+For the first two years the tenant pays the contracted rent of £6,500,000. The first rent review falls five years into the lease, which is two years from now. At that review the rent is reset to the Market Rent at that time. The Market Rent is £7,500,000 today, and is projected to grow at a net 2.5% a year (3.5% market growth less 1% depreciation). So the projected rent from year 3 is:
+
+**Rent from year 3 = £7,500,000 × 1.025^2^ = £7,879,688**
+
+This rent is then fixed for five years, until the next review at the end of year 7 -- which is also when the investor expects to sell.
+
+### 5.4 Projecting the sale price
+
+The sale price at the end of year 7 is the product of the rent at sale and the rental multiplier implied by the exit yield. Because a rent review is due at the point of sale, the relevant rent is the projected Market Rent in seven years' time:
+
+**Market Rent in year 7 = £7,500,000 × 1.025^7^ = £8,915,143**
+
+**Sale price = £8,915,143 ÷ 0.05 = £8,915,143 × 20 = £178,302,863**
+
+As noted above, the costs of selling, and the purchaser's costs that the eventual buyer would deduct from their bid, are ignored for now.
+
+### 5.5 Discounting the cash flow
+
+Table 3 sets out the cash flow. Each year's net cash flow is multiplied by the present value of £1 at 7.5%, (1.075)^−n^, and the discounted cash flows are added up.
+
+**Table 3:** The hypothetical cash flow, discounted at 7.5%
+
+  ---------------------------------------------------------------------------------------------------------------------------------------
+  **Year**                  **Rental income**   **Sale receipts**   **Net cash flow**   **PV of £1 at 7.5%**   **Discounted cash flow**
+  ------------------------- ------------------- ------------------- ------------------- ---------------------- --------------------------
+  **0**                     £0                                      £0                  1.0000                 £0
+
+  **1**                     £6,500,000                              £6,500,000          0.9302                 £6,046,512
+
+  **2**                     £6,500,000                              £6,500,000          0.8653                 £5,624,662
+
+  **3**                     £7,879,688                              £7,879,688          0.8050                 £6,342,838
+
+  **4**                     £7,879,688                              £7,879,688          0.7488                 £5,900,314
+
+  **5**                     £7,879,688                              £7,879,688          0.6966                 £5,488,664
+
+  **6**                     £7,879,688                              £7,879,688          0.6480                 £5,105,734
+
+  **7**                     £7,879,688          £178,302,863        £186,182,551        0.6028                 £112,222,445
+
+  **Gross present value**                                                                                      **£146,731,169**
+  ---------------------------------------------------------------------------------------------------------------------------------------
+
+The gross present value is £146,731,169. This is the most the investor should pay if they require a 7.5% return -- their Investment Value for the asset, on these assumptions. In Excel, with the net cash flows for years 1 to 7 in cells B2:B8, it can be found with ***=NPV(0.075,B2:B8)***. (Recall from the chapter on financial mathematics that Excel's NPV function assumes the first cash flow arrives at the end of the first period.)
+
+### 5.6 NPV and IRR at the asking price
+
+The owner wants £150,000,000. If the investor pays that price, the cash flow in Table 3 gains an initial outflow of £150,000,000 in year 0, as in Table 4. The NPV is the sum of the discounted cash flows, including the price paid; the IRR is the discount rate at which that sum would be zero.
+
+**Table 4:** The hypothetical cash flow if the investor pays the asking price of £150 million
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------
+  **Year**          **Price paid**   **Rental income**   **Sale receipts**   **Net cash flow**   **PV of £1 at 7.5%**   **Discounted cash flow**
+  ----------------- ---------------- ------------------- ------------------- ------------------- ---------------------- --------------------------
+  **0**             −£150,000,000                                            −£150,000,000       1.0000                 −£150,000,000
+
+  **1**                              £6,500,000                              £6,500,000          0.9302                 £6,046,512
+
+  **2**                              £6,500,000                              £6,500,000          0.8653                 £5,624,662
+
+  **3**                              £7,879,688                              £7,879,688          0.8050                 £6,342,838
+
+  **4**                              £7,879,688                              £7,879,688          0.7488                 £5,900,314
+
+  **5**                              £7,879,688                              £7,879,688          0.6966                 £5,488,664
+
+  **6**                              £7,879,688                              £7,879,688          0.6480                 £5,105,734
+
+  **7**                              £7,879,688          £178,302,863        £186,182,551        0.6028                 £112,222,445
+
+  **NPV at 7.5%**                                                                                                       **−£3,268,831**
+
+  **IRR**                                                                                                               **7.12%**
+  ------------------------------------------------------------------------------------------------------------------------------------------------
+
+At £150 million the NPV is negative and the projected IRR, 7.12%, is below the target rate of 7.5%. To achieve 7.5%, the investor would need to pay £3,268,831 less -- that is, no more than the GPV of £146,731,169. With the full cash flow, including the −£150,000,000 in year 0, in cells B1:B8, the IRR is ***=IRR(B1:B8)***.
+
+The two ways of looking at the problem are equivalent. An investor deciding *whether* to buy at a given price looks at the NPV or IRR. An investor deciding *how much* to pay leaves the price out of the cash flow, and the GPV is the answer.
+
+### 5.7 Which assumptions matter most?
+
+Notice where the value comes from. Of the GPV of £146.7 million, about £107.5 million -- 73% -- is the present value of the sale proceeds in year 7. Only about £39.3 million comes from seven years of rent. In a short holding period, the exit assumptions dominate. Table 5 shows how the GPV changes with the exit yield and the net rate of rental growth, with everything else held constant.
+
+**Table 5:** Sensitivity of gross present value (£ million) to the exit yield and net rental growth
+
+  -------------------------------------------------------------------------------------------
+  **Exit yield**   **Net growth 1.5% pa**   **Net growth 2.5% pa**   **Net growth 3.5% pa**
+  ---------------- ------------------------ ------------------------ ------------------------
+  **4.5%**         150.2                    158.7                    167.6
+
+  **5.0%**         139.1                    146.7                    154.8
+
+  **5.5%**         129.9                    137.0                    144.4
+
+  **6.0%**         122.3                    128.8                    135.7
+  -------------------------------------------------------------------------------------------
+
+A change of half a percentage point in the exit yield moves the GPV by around £8--13 million; a change of one percentage point in net rental growth moves it by around £6--9 million. Neither is a large change in the input, and neither can be forecast with much confidence. The asking price of £150 million is justified only if the exit yield is about 4.85% or lower, holding the other assumptions constant.
+
+## 6. Some of the missing detail
+
+Most of what was left out of the example is costs and fees. Table 6 lists the main items that a fuller model would include.
+
+**Table 6:** Items commonly added to a basic cash flow model
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Item**                           **What it covers**
+  ---------------------------------- -------------------------------------------------------------------------------------------------------------------------------
+  **Purchaser's costs**              Stamp Duty Land Tax, agents' and legal fees on acquisition -- and the equivalent costs reflected in the sale price on exit
+
+  **Selling costs**                  Agents' and legal fees when the asset is sold
+
+  **Management costs**               Fees for managing the property and collecting the rent
+
+  **Rent review fees**               Professional fees for negotiating or arbitrating rent reviews
+
+  **Capital expenditure**            Repairs, refurbishment and upgrades not recoverable from the tenant, including works to meet energy efficiency standards
+
+  **Void costs**                     Lost rent, business rates, insurance, security and service charge on empty space; letting fees and incentives when re-letting
+
+  **Bad debts and irrecoverables**   Rent that is not paid, and costs that cannot be recovered from tenants through the service charge
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+For a single-let office, the full cash flow might run to a few dozen rows. For a large multi-let asset such as a shopping centre, it could run to hundreds, with separate rows for each tenant's rent, lease events, service charge and void assumptions. The principles are the same; the bookkeeping is heavier.
+
+## 7. The key inputs
+
+The rest of this chapter looks at where the key inputs come from, and how reliable they are.
+
+### 7.1 Forecasting rents
+
+Four questions are worth asking about any rental forecast: how is it produced, by whom, what exactly is being forecast, and how reliable is it? The UK commercial real estate market is one of the most forecast real estate markets in the world. Forecasts are usually produced by specialist forecasters using a blend of econometric modelling and subjective sense-checking -- although econometric models themselves involve a lot of subjective choices, about which variables to include, which data to use and which periods to estimate over. They come from:
+
+-   the research teams of major investors and fund managers, such as M&G and Aviva;
+-   the research departments of real estate advisers, such as JLL, Cushman & Wakefield and CBRE;
+-   some investment banks;
+-   specialist research and data providers, such as PMA, MSCI and CoStar.
+
+A useful summary of these forecasts is the quarterly *UK Consensus Forecasts*, which collates contributors' forecasts of rental value growth, capital value growth and total returns for the main sectors of the MSCI UK property index. They were published by the Investment Property Forum (IPF) from 2000; since the IPF merged with the British Property Federation and the Association of Real Estate Funds to form Real Estate:UK (RE:UK) at the start of 2026, they have been published by RE:UK. Forecasts tend to be tightly clustered: in the Spring 2026 survey, five-year forecasts for All Property rental growth fell in a narrow range of about 2.5% to 2.7% a year.
+
+It is important to be clear about what is being forecast. Rental forecasts are typically for a sector (such as offices or industrial) or for a location (such as the West End or a regional city). Often they are for a prime building in a prime location within a sub-market. The UK Consensus Forecasts are for the (weighted) average of sectors within the MSCI universe -- the properties held by the investors whose performance MSCI measures. None of these is a forecast for the building being appraised. A key job of an analyst can therefore be to judge how sector or location forecasts should be transmitted to a specific building: is it better or worse located than the average, newer or older, more or less exposed to obsolescence? These adjustments are usually subjective.
+
+And a forecast is not a fact. McAllister and Nase (2020) examined the accuracy of the one-year-ahead consensus forecasts from 2006 to 2017. Rental growth forecasts were considerably more accurate than capital growth forecasts, and clearly better than naïve forecasts -- for example, simply assuming that next year's growth will be the same as this year's -- but they still erred -- on average on the pessimistic side, with the largest errors around the 2007--09 downturn, when they underestimated the upside and overestimated the downside.
+
+*Try this.* Ask two or three different generative AI models the same question: how do researchers and analysts in the private sector forecast rental growth in office markets? Compare the answers. Are they consistent? Is one better than the others? Are there any blind spots?
+
+### 7.2 Forecasting exit yields
+
+In a cash flow of five years or less, the exit yield is very likely to be the single most important assumption in the appraisal -- as Section 5.7 showed, even over seven years the sale proceeds account for nearly three-quarters of the value. It is also highly uncertain, so it deserves the most scrutiny.
+
+The change in a building's yield between purchase and sale will depend on:
+
+-   changes in investment market conditions over the holding period;
+-   changes in occupier market conditions over the holding period;
+-   changes in the asset itself -- improvement or depreciation, changes in the lease structure (for example, a shorter unexpired term at sale), and changes in the quality of the tenant.
+
+Forecasts of market yield shifts tend to be much less accurate than rental growth forecasts, and they are thinner on the ground. Some providers, such as CoStar, produce yield forecasts for sub-markets. One reasonable starting point is to consider where market yields are now relative to their long-term average, and whether there are good reasons to expect them to move towards it.
+
+The UK Consensus Forecasts do not include yields, but an implied yield forecast can be derived from them. Capital value growth is driven mainly by two things: rental growth and yield change. If you know two, you can estimate the third. If rents are forecast to rise by 10% and capital values by 10%, rental growth explains all of the capital growth and no yield change is implied. If capital values were forecast to rise by 20%, yields would have to fall. More formally:
+
+**Yield~t+n~ = Yield~t~ × (1 + g~R~)^n^ ÷ (1 + g~C~)^n^**
+
+where g~R~ is the forecast annual rental growth rate and g~C~ the forecast annual capital growth rate over n years. For example, suppose the average yield is 5% and the average rent is £50 per sq ft, giving an average capital value of £1,000 per sq ft. If rents are forecast to grow at 1% a year for five years, the rent will be £52.55. If capital values are forecast to fall by 1% a year, the capital value will be £951. For both to happen, the yield must rise:
+
+**Yield in five years = 5% × 1.01^5^ ÷ 0.99^5^ = 5% × 1.0510 ÷ 0.9510 = 5.53%**
+
+A red flag: this is an implied forecast for a sector or sub-market, not for the building being appraised. And implied yield forecasts have not been very accurate. McAllister and Nase (2020) derived them in exactly this way from the consensus forecasts and concluded that failure to forecast yields was the main source of error in forecasts of capital growth and total returns -- a further reason to treat the exit yield in any cash flow with caution.
+
+*Try this.* Ask several generative AI models how researchers and analysts in the private sector forecast exit yields (or terminal capitalisation rates) in office markets. How do the answers compare?
+
+### 7.3 Forecasting depreciation
+
+We know surprisingly little about depreciation. We can be fairly sure that buildings typically lose value relative to new buildings as they get older, through physical deterioration and functional and aesthetic obsolescence. Some of this can be offset by capital expenditure, which may be regular or "lumpy" -- a major refurbishment every 15 or 20 years, for example. Studies suggest that rental depreciation is about 1--2% a year for offices, a little higher for industrial property and a little lower for high street retail. Expected depreciation needs to be built into the cash flow, as it was in the example. In an era of low rental growth it can be one of the more important inputs, because it can wipe out much of the market growth.
+
+### 7.4 Forecasting void costs
+
+Tenants may leave at lease expiry or at a break, or become insolvent. While a property is empty, the investor receives no rent, but must still insure, secure and maintain it. The investor also becomes liable for business rates (after a short period of relief -- in England, three months for most properties and six months for industrial property) and for the service charge on the empty space. Then there are the costs of re-letting: agents' and legal fees, and lease incentives such as rent-free periods.
+
+Three questions need to be answered: how often do tenants leave, how long does it take to find a new one, and what does it cost? All three vary a great deal and are uncertain. Some sources can help:
+
+-   MSCI has published analysis of lease events -- expiries, breaks and renewals -- that provides market averages;
+-   BDO's PropCost reports benchmark service charge costs, which tend to cover items such as insurance, utilities, cleaning, security and maintenance;
+-   business rates can be estimated from the property's rateable value, which for England and Wales can be found on the Valuation Office Agency website, and the relevant multiplier, with an allowance for empty property relief.
+
+It is difficult to say whether any individual tenant will leave. To assess the probability properly, we would need to know much more about how the tenant's business is changing -- its trading performance, its space needs and its plans -- than is usually available to an investor. However, broad market averages can be helpful. It is also worth knowing that owners of new developments tend to go hunting for tenants among the existing tenant base -- so a new scheme nearby can increase the risk that a tenant will leave at its next lease event. The balance of supply and demand in the local market affects both the likelihood of tenants leaving and the expected length of any void. The expected void cost in a given period is therefore an estimate of the cost if a void occurs, multiplied by the probability that it does.
+
+### 7.5 Setting the target rate of return
+
+Target rates were discussed in the chapter on target rates of return and yields, so only the key points are repeated here. There is no accepted procedure for determining the target rate for a real estate asset, which is also called the required rate, hurdle rate or minimum rate of return. It depends on the investor, and their particular objectives and constraints:
+
+-   investors benchmarked against an index (such as an MSCI index) tend to set target rates above the forecast index return;
+-   investors focused on absolute returns may choose a number, albeit with reasons -- for example, 3% above CPI inflation;
+-   others use a *build-up* approach, adding a risk premium for the asset -- reflecting its tenants, location, leases and construction -- to the yield on government bonds with a similar time horizon;
+-   companies and REITs may link required returns to their weighted average cost of capital (WACC);
+-   a few may use the Capital Asset Pricing Model (CAPM), although its assumptions are so far removed from real estate market reality that it is rarely applied;
+-   sometimes the client simply stipulates the target rate.
+
+Research for the IPF by Hutchison and colleagues (2017) found that "IRRs are the dominant decision metric", but that practice in setting hurdle rates varied widely with the type and size of organisation and the style of investment. Where hurdle rates were not set by clients, they did not generally follow a WACC approach. Instead, they tended to follow the valuation tradition of a risk-free rate plus a risk premium, adjusted at project level for market, sector and cycle, and for property-specific factors such as covenant, lease structure, building quality and micro-location. The wider portfolio context did not appear to be well integrated into formal investment processes.
+
+Setting a target rate is not a precise science. There are too many data uncertainties, and it generally involves a blend of calculation and qualitative judgement -- what has been called *qualculation*.
+
+## 8. Who produces the inputs?
+
+The inputs to a cash flow model are rarely produced by one person. In a large investment organisation they are often produced jointly by several professionals, each bringing their own information and perspective, as Table 7 illustrates. Organisations differ: some firms have specialist acquisition teams, while others leave acquisitions to their asset managers.
+
+**Table 7:** Who typically contributes which inputs
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Contributor**                               **Typical inputs**
+  --------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Client**                                    Target rate of return; lot size; covenant strength; lease structure; geographical and sector preferences
+
+  **Researcher**                                Target rate of return; market exit yield; market rental growth; Market Rent; market depreciation; voids
+
+  **Fund manager**                              Target rate of return; building exit yield; building and market rental growth; Market Rent; building and market depreciation; voids, bad debts and management
+
+  **Acquisition specialist or asset manager**   Target rate of return; building exit yield and rental growth; Market Rent; building depreciation; capital expenditure, refurbishment and redevelopment; voids, bad debts and management; the terms of the deal
+
+  **Broker**                                    May introduce the asset and supply a ready-made cash flow model, with its own assumptions on rents, growth, exit yield and price
+
+  **Other advisers**                            Letting agents on Market Rent and void periods; building surveyors on condition and capital expenditure
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Having several contributors can improve the quality of the inputs, but it also raises a risk. Each contributor may have different incentives -- a broker wants a deal to happen, an acquisition specialist may be rewarded for deploying capital -- and the model can be tuned, consciously or not, to produce the answer that someone wants. It can also be murky who is actually making the assumptions. A broker who introduces an asset to a potential buyer will often provide a cash flow model along with it, and some of its assumptions may find their way into the buyer's own appraisal without much scrutiny.
+
+For these reasons, investment organisations usually have an *investment committee* that oversees acquisition and disposal decisions. Part of its role is to scrutinise the cash flow model and challenge its inputs -- where the rental growth, exit yield and void assumptions came from, and whether they are robust -- before a decision is made.
+
+## 9. Garbage in, garbage out
+
+A cash flow model is a disciplined way of organising a set of forecasts. It makes the assumptions explicit, which is a great strength: they can be examined, challenged and changed. But it does not make them any more reliable. If the rental growth forecast, the exit yield or the void assumptions are wrong, the GPV, NPV and IRR will be wrong too -- however carefully the spreadsheet has been built. Since most of the key inputs are predictions, the outputs are prone to significant uncertainty.
+
+In practice, investors therefore test how sensitive their results are to the key assumptions, as in Table 5, and may model alternative scenarios. These techniques, and the more detailed treatment of costs, leases and voids, are picked up later in the programme.
+
+## 10. Summary
+
+-   Discounted cash flow modelling is widely used to estimate the Investment Value, or worth, of real estate assets.
+-   It applies the standard project appraisal techniques of NPV and IRR. The GPV at the investor's target rate is the most they can pay and still achieve that rate.
+-   It requires estimates of how much cash will be received and paid out, and when, over the holding period -- including the sale proceeds at the end.
+-   The hypothetical example in this chapter is deliberately simplified. Transaction costs, property-level costs, voids and quarterly payments all matter in practice.
+-   In short holding periods, the exit yield is usually the most important -- and least predictable -- assumption.
+-   Rental growth, exit yield, depreciation and void assumptions all rely on forecasts, many of which are made for markets rather than buildings.
+-   All models are wrong, but some are useful. Because the inputs are uncertain, so are the outputs: garbage in, garbage out.
+
+## 11. Practice questions
+
+**Question 1.** Using the hypothetical example, what is the projected sale price in year 7 if the exit yield is 5.5% rather than 5%? What is the GPV at 7.5%?
+
+**Question 2.** Using the original assumptions, what is the GPV if the investor's target rate of return is 8%? And 7%?
+
+**Question 3.** Using the original cash flow, what IRR would the investor achieve if they paid £140,000,000 (ignoring transaction costs)?
+
+**Question 4.** In the example, net rental growth was taken as 3.5% − 1% = 2.5%. What is the net growth rate if market growth and depreciation are compounded? Recalculate the rent from year 3 and the sale price on this basis.
+
+**Question 5.** The average yield in a market is 6%. Rents are forecast to grow at 2% a year for the next five years, and capital values are forecast not to change. What yield is implied in five years' time?
+
+**Question 6.** List five costs that were left out of the hypothetical cash flow. For each, say whether including it would raise or lower the GPV.
+
+**Question 7.** Why is the exit yield likely to be more important than rental growth in a five-year cash flow? Why might it be the least reliable input?
+
+### Answers
+
+**Question 1.** Sale price = £8,915,143 ÷ 0.055 = £162,093,512. The GPV falls to £136,960,903 -- nearly £10 million less than at a 5% exit yield.
+
+**Question 2.** At 8%, GPV = £142,602,229. At 7%, GPV = £151,009,478 -- just above the asking price.
+
+**Question 3.** About 8.32%. (Enter −£140,000,000 in year 0 followed by the net cash flows for years 1 to 7, and use ***=IRR()***.)
+
+**Question 4.** 1.035 × 0.99 − 1 = 2.465% a year. Rent from year 3 = £7,500,000 × 1.02465^2^ = £7,874,307. Market Rent in year 7 = £7,500,000 × 1.02465^7^ = £8,893,856, giving a sale price of £177,877,112. The GPV falls slightly, to £146,455,709 -- a difference of less than 0.2%, which is trivial given the uncertainty in the forecasts.
+
+**Question 5.** 6% × 1.02^5^ ÷ 1^5^ = 6% × 1.1041 = 6.62%. With rents rising and capital values flat, yields must rise.
+
+**Question 6.** Examples include purchaser's costs, selling fees, management costs, rent review fees, capital expenditure, void costs and bad debts. All are costs, so including any of them lowers the GPV.
+
+**Question 7.** Because the sale proceeds account for most of the present value in a short cash flow (73% in the seven-year example, and more in a five-year one), and a small change in the yield produces a large change in the sale price. Exit yields depend on future investment market conditions, occupier markets and the state of the building and its lease at the time of sale, all of which are hard to forecast, and forecasts of yield shifts are less accurate and less widely available than rental growth forecasts.
+
+## Further reading
+
+Baum, A., Crosby, N. and Devaney, S. (2021) *Property Investment Appraisal*, 4th edn. Chichester: Wiley-Blackwell.
+
+Box, G.E.P. (1976) Science and statistics. *Journal of the American Statistical Association*, 71(356), 791--799.
+
+Hutchison, N., Lizieri, C., MacGregor, B., Mansley, N., Portlock, R., Schulz, R. and Zhao, Y. (2017) *An Investigation of Hurdle Rates in the Real Estate Investment Process*. London: Investment Property Forum.
+
+McAllister, P. and Nase, I. (2020) The accuracy of consensus real estate forecasts revisited. *Journal of Property Research*, 37(2), 147--170.
+
+Real Estate:UK (quarterly) *UK Consensus Forecasts*. London: RE:UK (formerly published by the Investment Property Forum).
+
+Wyatt, P. (2013) *Property Valuation*, 2nd edn. Chichester: Wiley-Blackwell.

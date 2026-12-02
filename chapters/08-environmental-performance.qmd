@@ -1,0 +1,347 @@
+
+# Environmental Performance, Valuation and Investment Appraisal
+
+::: {.content-visible when-format="html"}
+![](../images/ch8/cover.png){.chapter-cover fig-alt="Cover page for Environmental Performance, Valuation and Investment Appraisal"}
+:::
+
+
+## 1 Introduction
+
+Environmental performance in real estate appraisals provides a useful case study because it highlights many recurring challenges in valuation and appraisal such as imperfect evidence, uncertain forecasts, changing markets and the need for judgement that have been recurring themes in the primer. However, it is more debateable whether its inclusion is justified on the grounds of it being foundational and core content rather than a specialist application. The RICS seem to be very keen on increasing awareness of its members on sustainability, ESG etc. Ditto, Reading University. Who are we to argue with them?
+
+Arguably, few topics in real estate generate as many requests for a single number as the relationship between environmental performance and financial performance. Investors, lenders, occupiers, policymakers and the odd student want to know how much a BREEAM Excellent rating, an EPC B or a heat pump adds to rent or value, or how much an inefficient building should be discounted. The question is reasonable. The difficulty is that a reliable, general answer probably does not exist.
+
+This is not because the question is unimportant or because researchers have not tried. Climate change is arguably one of the greatest threats facing humanity, buildings are a major source of emissions, and the debate about whether \'green\' buildings are worth more has run for around two decades. Rather, it is because the effects are likely to vary between buildings, markets and periods, and because the evidence needed to measure them is often thin. As H.L. Mencken put it, for every complex problem there is an answer that is clear, simple and wrong.
+
+There is also a tendency towards what might be called magical thinking involving an assumption that because an answer is wanted, it must be findable. In practice, valuers and appraisers are asked to translate a plausible but only partly proven \'good news story\' into specific inputs for specific buildings. Much of that translation can involve judgement presented as calculation.
+
+Two cautions apply throughout the chapter. First, the term \'environmental performance\' covers many things: certification, energy efficiency, carbon emissions, resilience to physical climate risk and, increasingly, wellbeing. They are related but not interchangeable. Second, much of the evidence relates to US offices and European housing, and the material here is probably best read as a framework for thinking about the issues rather than a source of numbers to apply.
+
+**Core Content**
+
+After reading this chapter, you should have an improved understanding of:
+
+-   why questions about the \'impact of\' environmental performance on financial performance rarely have a single, reliable answer;
+
+-   the role of valuers as information intermediaries, and why they are sometimes seen as a barrier to improving the environmental performance of buildings;
+
+-   the mechanisms through which environmental performance is expected to affect rents, yields, depreciation, voids, operating costs and value, and where each enters a valuation or cash flow appraisal;
+
+-   what the empirical research on \'green premiums\' and \'brown discounts\' tells us, and what it does not;
+
+-   how the costs of improving a building can be used as a check on estimates of price effects;
+
+-   why some of the valuation problems are likely to be transitional, and why new ones are very likely to keep emerging as regulation, certification and market priorities change.
+
+## 2 What is the impact of x on y?
+
+Most questions in this area take the form \'what is the impact of x on y?\'. The x is some measure of environmental performance and the y some measure of financial performance. The table sets out the main candidates on each side.
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                                     Examples
+  ---------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **x: environmental performance**   Voluntary eco-certification (BREEAM, LEED, NABERS UK Energy for Offices); compulsory ratings (EPCs, DECs); building fabric and services with high energy efficiency or low environmental impact; measured operational performance (energy use, carbon emissions); resilience to physical climate risk
+
+  **y: financial performance**       Market Rent and Market Value; rental growth, depreciation, capital expenditure and yields; capital, income and total returns; liquidity, occupancy rates, void periods and tenant quality; operating costs, energy consumption, carbon emissions and service charges; occupier productivity and business performance
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The number of possible combinations is large, and each is a separate empirical question. The impact of an EPC rating on the sale price of a house is a different question from the impact of LEED certification on office rental growth, or of measured energy use on void periods. An answer to one says relatively little about the others.
+
+The drivers of these effects are fairly easy to name but hard to quantify. The literature suggests that the benefits of better environmental performance fall into three broad groups:
+
+-   **measurable tangible benefits**, such as lower utility costs, lower yields, higher rents;
+
+-   **hard-to-measure tangible benefits**, such as lower depreciation or better occupier business performance;
+
+-   **hard-to-measure intangible benefits**, such as a \'halo\' or branding effect for owners and occupiers.
+
+We know rather little about the relative size of these groups. If most of any premium comes from the first group, it should be fairly predictable from energy prices and consumption. If it comes mainly from the third, it is likely to depend on fashion, reputation and market sentiment, and could change quickly.
+
+## 3 Valuers and valuations: scorekeepers or gatekeepers?
+
+### 3.1 Valuers as information intermediaries
+
+Valuers sit at the centre of these questions. They are key information intermediaries in real estate markets, and their interpretation of the market feeds into financial reporting, lending, investment decisions and performance measurement. Many of the effects listed in section 2 feed directly into valuation inputs, and most of the others feed in indirectly.
+
+As the earlier chapters showed, in the income approach value is essentially a function of four variables: rent, yield, time and transaction costs. Several of these are themselves driven by more than one variable. Rental income is affected by voids as well as by rental value, and capital value is driven by both rents and yields. Capital values in turn feed total return calculations. If performance is measured using valuations, as it usually is in private real estate, then valuations matter to everyone whose performance is measured. A valuer who will not reflect a premium for a refurbished, low-carbon building may therefore be blamed for weak reported returns, a lower loan or a project that fails to raise capital.
+
+### 3.2 A recurring problem: valuing what is new
+
+The difficulty valuers face with environmental performance is not peculiar to sustainability, or to early adopters. It is a generic problem in valuation whenever something new appears. The new feature may have no transaction evidence for its effect on price, so valuers may have no evidence to reflect. The problem tends to solve itself as adoption increases and transactions accumulate, but that can take years.
+
+UK lease structures provide a good example. For much of the post-war period, long institutional leases with upward-only rent reviews were the norm. When lease incentives, break clauses and shorter leases became more common, particularly from the early 1990s, valuers initially had little evidence on how the market priced them. New techniques and specialist software emerged to deal with them. However, once shorter, more flexible leases became normal, comparable evidence reflected them, and the market price set the adjustment. Now, it is likely to be challenging to find comparable evidence to value a property let on a 25 year lease let on FRI terms with upward only rent reviews every five years. Such leases were once the norm.
+
+A simple residential example makes the same point. A valuer can estimate with reasonable confidence what value a loft conversion adds to a house where many similar houses with and without conversions have sold. A ground source heat pump has historically been much harder, because there was far less comparable evidence. As installations increase, that is likely to change.
+
+Lorenz and Lützkendorf (2008) identified the problem fairly early in the context of sustainability, arguing that years of data would be needed to justify a valuation premium for sustainable buildings or a reduction for conventional ones. But it has been a recurring problem in real estate valuation more broadly, and the sustainability version of the debate has now run for around two decades.
+
+### 3.3 Market valuations and comparable evidence
+
+Market valuations estimate the price at which a property would probably trade at the valuation date, using evidence from comparable transactions. They are often described as backward-looking, because that evidence comes from past transactions. The approach works well where there are many similar transactions and the attribute being valued is common. It works less well when markets are thin, opaque and heterogeneous, and when the attribute is new.
+
+Where good comparables differ in their environmental performance, the valuer can adjust for it, as for any other building feature. Where they do not, the valuer has to rely on judgement, model-based evidence and research findings of uncertain relevance. In these circumstances caution is understandable and arguably rational. Valuers are likely to update their beliefs as new transaction evidence arrives, in an informal process that resembles Bayesian updating. The IVSC (2021) suggested that the impact of ESG should be measured from market behaviour rather than white papers, and that valuation methods can \'begin to reflect\' changing attitudes. The caveats in that language are worth noticing.
+
+Professional standards take a similar line. The RICS standard on sustainability and ESG in commercial property valuation (3rd edition, effective January 2022) asked valuers to collect relevant data and reflect sustainability where the market does, while recognising that evidence may not support differential values and that it varies by location and sector. Its 4th edition took effect on 30 April 2026, alongside Red Book and IVS editions that contain mandatory ESG content and gives more attention to how ESG-related cost information should be used.
+
+### 3.4 Cash flow appraisals: where narrative becomes numbers
+
+Cash flow appraisals primarily look forwards. They estimate Investment Value using explicit expectations about the future. The spreadsheet is the arena in which narrative becomes numbers. A story about how a building will perform has to be translated into forecasts of rental growth, depreciation, exit yields, void costs, operating costs and capital expenditure.
+
+Those forecasts of inputs are uncertain at the best of times, and outturns will rarely match them. Professional forecasters, who often combine econometric models with judgement, generally accept that they cannot get individual variables right. Their value probably lies more in running a robust process and identifying relative winners and losers. Asking an appraiser to forecast how a building\'s environmental performance will change its rental growth, exit yield and depreciation adds a second layer of forecasting on top of the first. Justifying such adjustments is possible, but the language of proof is rarely appropriate, and the word \'accurate\' is probably best used sparingly.
+
+### 3.5 Gatekeepers?
+
+Until transaction evidence accumulates, valuers face a dilemma. Owners who have invested in better buildings may want valuations that reflect that investment, to support borrowing, fundraising or reported performance. Typical client questions include:
+
+-   How will an investment in a sustainable technology affect the lending valuation?
+
+-   Will the valuer value at the price we agreed to pay, which reflected our view of the building\'s environmental performance?
+
+-   Will a price premium for strong environmental performance be recovered through higher rents?
+
+Valuers often cannot give reliable answers, frequently through no fault of their own. If they reflect a premium that the market does not later confirm, they risk negligence claims. If they do not, clients may complain that valuers are blocking \'the right thing\', and some projects may fail to raise capital or be abandoned. Some commentators argue that valuers should be more willing to lead the market (see, for example, the ULI report *Breaking the Value Deadlock*, 2022). Others are more sceptical, on the grounds that a valuation is meant to reflect the market rather than to change it. Whether valuers are best seen as scorekeepers or gatekeepers remains a live question.
+
+## 4 From environmental to financial performance
+
+The expected narrative is plausible and fairly well understood. Better environmental performance is expected to increase demand from both occupiers and investors, and that demand should show up as higher net income, lower yields, or both. The diagram sets out the main transmission mechanisms.
+
+![Expected transmission mechanisms · space market and asset market](../images/ch8/image2.png){width="6.0in" height="4.098214129483814in"}
+
+Expected transmission mechanisms · space market and asset market
+
+The left-hand side works through the space market and the right-hand side through the asset market, echoing the framework in the earlier chapter on core concepts.
+
+### 4.1 The mechanisms
+
+In the space market, occupiers who care about their own environmental impact, energy costs, staff wellbeing or reputation may be willing to pay more for better buildings or may simply prefer them at the same rent. Better buildings may therefore let more quickly, have shorter voids and lower void costs, and retain tenants more easily. Where occupiers pay energy costs directly or through the service charge, lower operating costs may justify them paying a higher rent.
+
+In the asset market, investors with environmental commitments, or who expect occupiers and regulators to move in that direction, may pay more for the same income. Better buildings may be seen as less risky, more liquid and less exposed to tightening regulation. They may also depreciate more slowly and need less capital expenditure to stay lettable. Each of these effects would show up as a lower yield or discount rate.
+
+The demand story is plausible. The difficulty, as later sections show, is measuring it. Expectations about returns are also more ambiguous than expectations about prices (section 6.4).
+
+### 4.2 Where each mechanism enters an appraisal
+
+Each mechanism maps onto inputs that appraisers already use. The table shows where, and how much evidence there is to support each input.
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Mechanism                                  Yield-based market valuation                                    Cash flow appraisal                                                  Evidence base
+  ------------------------------------------ --------------------------------------------------------------- -------------------------------------------------------------------- -------------------------------------------
+  Higher rents                               Market Rent from comparable lettings                            Current rent and rental growth                                       Moderate: many studies, mostly US offices
+
+  Shorter voids, better retention            Implicit in the yield                                           Void periods, letting costs, tenant renewal probabilities            Limited
+
+  Lower operating costs                      Net rent where costs are irrecoverable; service charge levels   Irrecoverable costs and service charge shortfalls                    Limited and inconsistent
+
+  Reduced depreciation                       Implicit in the yield                                           Rental growth net of depreciation; capital expenditure; exit yield   Very limited
+
+  Reduced risk premium and regulatory risk   Lower capitalisation rate                                       Lower target rate of return; lower exit yield                        Very limited
+
+  Increased liquidity                        Lower capitalisation rate                                       Exit yield; time and cost of sale                                    Very limited
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+In a yield-based valuation, most of these effects are bundled into the capitalisation rate taken from comparable transactions. That is convenient if the comparables share the subject property\'s environmental performance, and problematic if they do not. In a cash flow appraisal, the effects have to be separated and forecast one by one, which makes the assumptions visible but not necessarily more reliable.
+
+## 5 What the empirical research tells us
+
+### 5.1 The body of research
+
+There is now a large empirical literature, mostly using hedonic regression to estimate the price or rent of certified buildings relative to otherwise similar uncertified ones. Two features stand out. For commercial property, most studies examine the effect of LEED and Energy Star certification on rents and sale prices in US office markets. For residential property, most examine the effect of EPC ratings on sale prices in European housing markets.
+
+Whilst isolating any \'greenium\' raises significant methodological challenges, most studies find a positive relationship between environmental ratings and rents or prices. Influential early studies of US offices include Eichholtz, Kok and Quigley (2010) and Fuerst and McAllister (2011). For housing in England, Fuerst et al. (2015) found that higher EPC ratings were associated with higher sale prices. A full review of the literature is beyond the scope of this chapter.
+
+Meta-analysis has been used to pull these findings together. Dalton and Fuerst (2018), which appears to be the most recent meta-analysis of this literature, reviewed several dozen studies and reported average premiums in the region of 6% for rents and 8% for sale prices. Such averages are useful as a broad-brush summary. They are probably less useful as an input to a valuation, for reasons set out in section 6.
+
+### 5.2 Operating costs, returns and productivity
+
+Studies of operating costs are fewer and less clear-cut. Eco-certified and more energy efficient buildings do not always use less energy in practice, and the link between modelled and actual performance can be weak. This is sometimes described as an operating expense puzzle and is related to the wider energy efficiency gap. Studies of investment returns are rare, and the expected relationship is itself contested (section 6.4). Convincing evidence on occupier productivity is, perhaps unsurprisingly, very limited.
+
+### 5.3 Survey evidence
+
+Surveys tell a broadly similar story. In the RICS Sustainability Report for Q2 2021, about half of global respondents believed that green buildings achieve a rental and price premium. Over a third put that premium at up to 10%, and around 15% thought it was higher. Over 30% reported a \'brown discount\' for non-green buildings, even where they saw no green premium.
+
+Two points are worth noting. First, it is not obvious that a green premium and a brown discount are different things. Both describe the price gap between better and worse buildings, measured from a different reference point. As strong environmental performance becomes the norm, the reference point shifts, and what was a premium for the best buildings can become a discount for the rest. Second, the same survey found that higher potential financial returns were the least important reason for shifting preferences. That gap between stated reasons and investment outcomes is a reminder that stated and revealed preferences can differ. Survey findings are, in any case, non-specific. Valuers and investors deal with specific buildings, in specific markets, at specific times.
+
+## 6 What the research does not tell us
+
+The research is broadly consistent with a positive relationship between environmental and financial performance. What it does not do is tell a valuer how to estimate the current effect of a specific building\'s environmental performance on its value. This section sets out why.
+
+### 6.1 From averages to specific buildings
+
+The research typically provides an estimate of an average effect, for a specific sample, in a specific market, over a specific period. Valuation is concerned with a particular building now. The effect for any individual building may be larger or smaller than the average or absent altogether.
+
+Most studies also use binary labels: certified or not, or a small number of rating bands. Real buildings come in many shades of green. Two buildings with the same BREEAM rating can differ considerably in energy use, carbon emissions, flexibility for future upgrades and occupier appeal, and the financial effects are likely to vary along that spectrum. A general finding is therefore probably best not applied directly to an individual asset.
+
+### 6.2 Effects that change over time
+
+There is little reason to expect any premium to be stable. Energy efficiency premiums should move with actual and expected energy prices, so a premium estimated before 2022 may say little about one after the energy price spike that followed. Green premiums also depend on the supply of and demand for green buildings. Chegut, Eichholtz and Kok (2014) found that premiums for BREEAM-rated offices in London fell as the local supply of rated buildings increased. Regulation changes the picture too. The prospect of a tighter minimum energy standard can create a discount for buildings that will not meet it, whatever their current rent.
+
+### 6.3 Uncertain estimates
+
+Even for a given market and period, estimates are uncertain. Studies of the same question, such as the effect of LEED on US office rents, report a range of results. Different samples, model specifications, controls for confounding factors, treatment of outliers and transformations produce different estimates, sometimes from the same data and the same researchers. Precision may therefore be spurious.
+
+Two potential biases also need to be borne in mind. Publication bias may mean that positive and significant results are more likely to be published than null ones. Omitted variable bias may mean that some of the measured premium reflects other features of certified buildings, such as newer construction, better management or better locations within a submarket, that the models do not fully capture.
+
+### 6.4 Returns, operating costs and productivity
+
+The research on returns is much thinner than the research on price levels, and the expected relationship is less clear. If better environmental performance reduces risk, investors may accept lower expected returns, and green buildings could deliver lower returns over time while still being priced correctly. If the market is slow to recognise the benefits, early buyers may earn higher returns as prices adjust. If the market overpays, returns could be lower than expected. Holtermans and Kok (2019) found that certified US offices had higher rent and occupancy levels but did not outperform in rental growth. As noted in section 5.2, the research on operating costs has produced puzzling and inconsistent results, and there is little convincing research on productivity.
+
+### 6.5 Geography and sector
+
+Most of the commercial evidence relates to US offices. There is less literature on the UK and European office markets, and less again on the retail, industrial and alternative sectors. Findings from one institutional setting, with its own leases, service charge arrangements and certification schemes, may not transfer readily to another.
+
+## 7 The costs of improvement as evidence
+
+### 7.1 The principle
+
+Where direct price evidence is thin, the costs of improving a building may offer a useful check. If an inefficient building can be upgraded, a rational buyer should not pay much more for an equivalent building that is already efficient than the cost of the upgrade, plus an allowance for the disruption, lost rent, risk and effort involved. Equally, a seller should not accept a discount much larger than that. In a reasonably competitive market, the cost to correct therefore puts a rough ceiling on the price gap between the two.
+
+This gives a simple sense check. Suppose a study finds that houses rated EPC E sell for £50,000 more than otherwise similar houses rated F, but the upgrade from F to E costs about £10,000. Either something other than energy efficiency is driving the difference, or the estimate is questionable. Reviewers of academic papers often ask for exactly this kind of check when making sense of findings on price effects, and it is a useful habit for valuers too.
+
+There is a precedent. In the 1990s, contaminated land was often valued using a \'cost to correct\' approach - the value of the land as if clean, less the cost of remediation and an allowance for residual stigma. The approach was partial and imperfect, because stigma proved hard to measure and remediation costs were uncertain. But it gave valuers something more concrete to work with than an unexplained discount.
+
+### 7.2 Costs in the RICS standard
+
+Professional standards have moved in this direction. The RICS 4th edition (2026) gives costs considerable attention. It treats current and expected capital and operational costs as one of the main ways in which significant ESG factors, including climate and transition risks, enter a commercial property valuation. Several points stand out:
+
+-   Capital and operating expenditure are normal features of valuation whether or not ESG is involved, and separating ESG-specific costs from others can be difficult or impossible. The terms of engagement and report should say whether a specific or holistic approach has been taken.
+
+-   Valuers generally do not give cost advice. They can typically rely on cost assumptions only where the estimates were prepared by a suitably qualified cost professional, such as a quantity surveyor, and confirmed as appropriate to the basis of value, reflecting market considerations rather than the client\'s own aims.
+
+-   In limited circumstances, such as low-value, generic property, valuers may use published, index-based or research-based cost information, but must state that it is less reliable and set out the limitations.
+
+-   Professional scepticism applies to any cost data relied on as evidence.
+
+The standard does not say that costs should be deducted in full, or that cost equals value. It asks the valuer to consider the impact of agreed cost information on value, consistent with the purpose and basis of the valuation. It also indicates that ESG risks which have not caused measurable impairment would not lead to an explicit adjustment, although commentary on valuation risk may be appropriate for properties affected by MEES even without clear evidence of a change in market value. In other words, costs are treated as a source of evidence and a check, not a substitute for market evidence.
+
+### 7.3 Limits
+
+The cost approach has clear limits. Upgrade costs are uncertain and building-specific, and some buildings cannot reach a higher standard at any reasonable cost. Cost and value are not the same. The cost of an upgrade may set a ceiling on the discount, not its level, and a building upgrade to improve energy efficiency may not be worth doing if the market does not reward it in the price. And the approach captures only part of the story. It says little about intangible benefits, changes in risk premiums or depreciation rates beyond the upgrade itself. Even so, comparing estimated price effects with the costs of achieving them is likely to give valuers and investors a more grounded basis for judgement, and it is the question many owners actually ask -- "If we spend this, will we get it back in rent or capital value?"
+
+## 8 Market transformation and moving goalposts
+
+### 8.1 Some problems are transitional
+
+Many of the valuation problems described above are probably transitional. They are acute when only a minority of buildings have strong environmental performance and transactions involving them are rare. As better performance becomes mainstream, expectations about it are likely to become embedded in ordinary market evidence, or \'in the yield\'.
+
+The pace of change can be rapid. Holtermans and Kok (2019) report that nearly 40% of office space in the 30 largest US markets held some form of environmental certification by 2014, compared with less than 5% in 2005. In some cities the share was above 60%. Early studies typically compared a small number of certified buildings with many uncertified ones. In some markets that ratio has now reversed.
+
+The history of UK lease structures, described in section 3.2, suggests how this happens. Something similar is likely with environmental performance. In a market where BREEAM Excellent or Outstanding is standard for prime offices, a valuer does not need a separate adjustment for it. The question becomes how much less a building without it is worth, which is closer to a question about obsolescence and depreciation. Some questions will then have fairly simple, roughly right answers from the market.
+
+### 8.2 But the goalposts keep moving
+
+Market transformation will ease some problems, but new ones will keep emerging as the evidential goalposts move. Three trends seem likely to matter:
+
+-   a shift in regulation and market attention from modelled design performance to measured operational performance, such as actual energy use and carbon emissions;
+
+-   tighter minimum energy standards, and uncertainty about when and how far they will be tightened;
+
+-   new certifications, standards and variables, covering net zero carbon, embodied carbon, physical climate risk, wellbeing and connectivity.
+
+Each creates new pricing and valuation questions, with little evidence available when they first arise.
+
+### 8.3 The UK position in 2026
+
+Recent UK developments illustrate the point.
+
+**Minimum Energy Efficiency Standards.** Since 2018 it has been unlawful, subject to exemptions, to let most non-domestic property in England and Wales with an EPC rating below E. Consultations in 2019 and 2021 proposed raising the minimum to EPC C by 2027 and B by 2030. After several years of uncertainty, the government\'s interim response of 18 June 2026 confirmed a more targeted approach. From 2031, privately rented non-domestic buildings above 1,000 sq m are expected to need an EPC of B where cost-effective, subject to exemptions and to secondary legislation. The interim 2027 milestone was dropped, and smaller buildings remain at E with no set date for change. For several years, investors had to price assets against a target that was widely expected to change, but not yet known.
+
+**The UK Net Zero Carbon Buildings Standard.** Version 1 was published on 10 March 2026, following a pilot version, and independent verification opened in July 2026. It is voluntary, and verification is based on at least 12 months of in-use data rather than design predictions. If it is widely adopted, it may create a new \'shade of green\' that the market will price, initially with very little evidence.
+
+**Valuation standards.** RICS\'s 4th edition of its global standard on ESG and sustainability in commercial property valuation took effect on 30 April 2026, and the current Red Book and International Valuation Standards both include mandatory ESG content. These require valuers to consider and report on ESG factors more systematically. They do not, and probably cannot, tell valuers how much those factors are worth.
+
+It is also worth noting that the political commitment to net zero, and the consistency of policy, have been uneven. The delays and revisions to MEES are an example. Regulatory uncertainty is itself something investors have to price.
+
+## 9 Gaps in knowledge
+
+There are plenty of gaps in knowledge, although, as noted below, the incentives for academics to fill them are weakening.
+
+-   **Effects for specific buildings.** The research estimates average effects. We know little about how effects vary with the shade of green, building type, location within a submarket and the stage of market transition.
+
+-   **Investment returns.** There is very limited empirical research on whether environmental performance affects returns, and prior expectations are contested.
+
+-   **Operational performance.** Most studies use certification or modelled ratings. Evidence on the financial effects of measured energy use and carbon emissions is much thinner, and the operating cost evidence is puzzling.
+
+-   **Depreciation, voids and exit yields.** These are the inputs appraisers most need and the ones for which evidence is weakest.
+
+-   **UK and European commercial property.** Most commercial evidence is from US offices. There is relatively little on UK commercial property beyond London offices, or on sectors other than offices.
+
+-   **Costs and values together.** Few studies compare estimated price effects with the costs of achieving them.
+
+There are also diminishing returns to academic researchers in this area. Journals tend to reward novelty rather than replication or updating, so a further study estimating the effect of an established certification in a familiar market may be hard to publish, even though updated estimates are exactly what practitioners need.
+
+## 10 Key points
+
+-   Questions about the \'impact of\' environmental performance on financial performance are many separate questions. A reliable, general number is unlikely to exist, and wanting one does not make it findable.
+
+-   Valuers are key information intermediaries. Market valuations rely on comparable evidence, which is absent when something new appears, so caution is understandable. This is a recurring problem with innovation in real estate, not one peculiar to sustainability, and it tends to ease as adoption increases. Cash flow appraisals require forecasts of how environmental performance will affect other forecasts, which is likely to involve judgement rather than proof.
+
+-   Environmental performance is expected to affect value through occupier demand (rent, voids, operating costs) and investor demand (yields, liquidity, risk, depreciation).
+
+-   Most empirical studies find a positive relationship between environmental ratings and rents or prices, mainly for US offices and European housing. They provide uncertain average effects for particular samples and periods, which should not be applied directly to individual buildings.
+
+-   Effects are likely to vary between buildings and over time, with energy prices, the supply of green buildings and regulation. Research on returns, operating costs and productivity is much thinner.
+
+-   A green premium and a brown discount may be the same gap seen from different reference points.
+
+-   Comparing estimated price effects with the costs of improvement, as with \'cost to correct\' for contaminated land and as the RICS standard now encourages, may help valuers and investors form more grounded judgements.
+
+-   As strong environmental performance becomes mainstream, some valuation problems will ease and the effect will increasingly be \'in the yield\'. New ones will emerge as regulation, standards and market priorities move on, as recent changes to MEES and the launch of the UK Net Zero Carbon Buildings Standard illustrate.
+
+## Questions for discussion
+
+1.  Can you think of any reasons why real estate assets with strong environmental performance would *not* have higher values than assets with average environmental performance?
+
+2.  What is the expected relationship between investment returns and the environmental performance of real estate assets?
+
+3.  Why are valuers sometimes criticised as a barrier to improving the environmental performance of real estate assets? Is the criticism fair?
+
+4.  To what extent can academic research on price and performance effects help valuers and appraisers of specific buildings?
+
+5.  To what extent can the costs of improving the environmental performance of buildings help with estimating the effect of those improvements on asset values?
+
+6.  How would you rank the different motivations of asset owners for improving environmental performance: better investment performance, better brand or lower risk?
+
+7.  Should real estate asset managers, brokers and valuers be expected to estimate the relationship between environmental performance and variables such as future rental growth, exit yields, tenant rollover, void periods, service charges and target rates of return?
+
+8.  As the market transitions towards better environmental performance, will the informational context also be transformed? Are some of the valuation challenges likely to be transitional? Will \'the market\' start to provide better price signals?
+
+9.  What changes in regulation and market preferences related to environmental performance are likely to affect real estate values over the next ten years?
+
+10. Like differences in location, building quality, tenant covenant and lease terms, are differences in environmental performance just another feature for which valuers need to adjust comparables?
+
+## Further reading
+
+McAllister (2022) sets out many of the arguments in this chapter at greater length and in a more informal style, with links to other useful material. O\'Roarty (2022), written for the ULI at around the same time, takes a more activist tone. We struggle to accept many of its arguments, but it is clearly written by someone with a good knowledge of valuation, and the two make a useful pair. The RICS standard (2026) is essential reading for anyone going into valuation practice.
+
+## References
+
+Chegut, A., Eichholtz, P. and Kok, N. (2014) Supply, demand and the value of green buildings. *Urban Studies*, 51(1), 22--43. [Link](https://doi.org/10.1177/0042098013484526)
+
+Dalton, B. and Fuerst, F. (2018) The \'green value\' proposition in real estate: a meta-analysis. In Wilkinson, S., Dixon, T., Miller, N. and Sayce, S. (eds) *Routledge Handbook of Sustainable Real Estate*. Abingdon: Routledge. [Link](https://www.taylorfrancis.com/chapters/edit/10.1201/9781315622750-12/green-value-proposition-real-estate-ben-dalton-franz-fuerst)
+
+Department for Energy Security and Net Zero (2026) *Minimum Energy Efficiency Standards (MEES) in the non-domestic Private Rented Sector: interim response*, 18 June. London: DESNZ. [Link](https://www.gov.uk/government/consultations/non-domestic-private-rented-sector-minimum-energy-efficiency-standards-epc-b-implementation/outcome/minimum-energy-efficiency-standards-mees-in-the-non-domestic-private-rented-sector-interim-response)
+
+Eichholtz, P., Kok, N. and Quigley, J.M. (2010) Doing well by doing good? Green office buildings. *American Economic Review*, 100(5), 2492--2509.
+
+Fuerst, F. and McAllister, P. (2011) Green noise or green value? Measuring the effects of environmental certification on office values. *Real Estate Economics*, 39(1), 45--69.
+
+Fuerst, F., McAllister, P., Nanda, A. and Wyatt, P. (2015) Does energy efficiency matter to home-buyers? An investigation of EPC ratings and transaction prices in England. *Energy Economics*, 48, 145--156.
+
+Holtermans, R. and Kok, N. (2019) On the value of environmental certification in the commercial real estate market. *Real Estate Economics*, 47(3), 685--722. [Link](https://doi.org/10.1111/1540-6229.12223)
+
+IVSC (International Valuation Standards Council) (2021) *Perspectives Paper: ESG and Real Estate Valuation*. London: IVSC. [Link](https://ivsc.org/esg-and-real-estate-valuation/)
+
+Lorenz, D. and Lützkendorf, T. (2008) Sustainability in property valuation: theory and practice. *Journal of Property Investment & Finance*, 26(6), 482--521.
+
+McAllister, P. (2022) The relationship between the financial and environmental performance of real estate assets: \"Why can\'t you just give me the number?\" (An extremely long post). *GetRealPat*, 28 October. [Link](https://getrealpat.wordpress.com/2022/10/28/the-relationship-between-the-financial-and-environmental-performance-of-real-estate-assets-why-cant-you-just-give-me-the-number-an-extremely-long-post/)
+
+O\'Roarty, B. (2022) *Breaking the Value Deadlock: Enabling Action on Decarbonisation*. London: Urban Land Institute. [Link](https://knowledge.uli.org/en/Reports/Research%20Reports/2022/Breaking%20the%20Value%20Deadlock%20Enabling%20Action%20on%20Decarbonisation)
+
+RICS (Royal Institution of Chartered Surveyors) (2021) *Sustainability and ESG in Commercial Property Valuation and Strategic Advice*, 3rd edn. London: RICS.
+
+RICS (2021) *Sustainability Report 2021*. London: RICS.
+
+RICS (2026) *ESG and Sustainability in Commercial Property Valuation*, 4th edn, effective 30 April 2026. London: RICS. [Link](https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/valuation-standards/esg-and-sustainability-in-commercial-property-valuation)
+
+UK Net Zero Carbon Buildings Standard (2026) *UK Net Zero Carbon Buildings Standard, Version 1*. [Link](https://www.cibse.org/policy-advocacy/news/the-uk-net-zero-carbon-buildings-standard-version-1-is-here/)

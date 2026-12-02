@@ -1,0 +1,380 @@
+
+# Target Rates of Return and Yields in Real Estate Appraisal
+
+::: {.content-visible when-format="html"}
+![](../images/ch3/cover.png){.chapter-cover fig-alt="Cover page for Target Rates of Return and Yields in Real Estate Appraisal"}
+:::
+
+
+## 1. Introduction
+
+The previous chapter argued that the value of an income-producing property rests on two elements: the cash flows it is expected to produce, which are shaped mainly by the space (user or occupier) market, and the rate at which those cash flows are discounted, which is shaped mainly by the asset (investment) market. Both steps build on the time value of money introduced in the first chapter.
+
+This chapter concentrates on the second element. It asks how the returns that investors require are determined, how those returns are actually delivered by a property investment, and how required returns relate to the yields that are observed in the market and used by valuers. The central idea is a simple one: the return from a property is made up of its initial income return plus the growth in its income and value. Once that idea is in place, yields, target rates and growth expectations can be seen as three parts of a single relationship.
+
+A note on terms. The rate of return that an investor requires before committing to an investment goes by many names: the *target rate of return* (or target IRR), the *required return*, the *hurdle rate*, the *minimum acceptable rate of return* (MARR) and, when it is used to discount cash flows, the *discount rate*. In this chapter they are treated as meaning the same thing. Remember also, from the first chapter, that a minimum rate of return can always be converted into the minimum amount of money that an investor needs to receive from an investment.
+
+There is some deliberate overlap with the previous chapters. Capitalisation rates and income multipliers were introduced in the chapter on financial mathematics, and the distinction between Market Value and Investment Value, and between comparable-driven and forward-looking approaches, in the chapter on core concepts. Here those ideas are revisited from the perspective of required returns, so that the connections between them become clearer.
+
+By the end of this chapter you should have a better understanding of:
+
+-   how a target rate of return can be built up from a risk-free rate and a risk premium;
+-   the theoretical models (CAPM and WACC) and the practical build-up method used to set target rates;
+-   how returns are delivered through a combination of initial yield and growth;
+-   the relationship between required returns, yields and growth expectations, summarised as r = k + g;
+-   why yields act as income multipliers, and how UK lease structures affect the growth implied by a yield;
+-   the different roles of yield-based and DCF-based approaches in estimating Market Value and Investment Value.
+
+## 2. The basic pricing model
+
+### 2.1 Real estate competes for capital
+
+The starting point is that real estate competes with other assets -- government and corporate bonds, equities, and a growing range of alternatives such as infrastructure, private equity and private credit -- for investment capital. An investor who puts money into a property gives up the opportunity to invest it elsewhere, so the return required from the property must reflect what could be earned on those alternatives, adjusted for the differences in risk.
+
+### 2.2 The risk-free rate
+
+The first question is what an investor would require simply for giving up the use of their money, where no inflation or risk is involved. This is the *real risk-free rate* (RRFR), a reward for time alone. To allow for the effect of inflation, the anticipated inflation rate must be added. The result is the *nominal risk-free rate* (RFR):
+
+**RFR = RRFR + Inflation**
+
+Strictly, the real and inflation components compound rather than add: (1 + RFR) = (1 + RRFR) × (1 + inflation). With a real risk-free rate of 1% and expected inflation of 2.5%, the exact figure is 1.01 × 1.025 − 1 = 3.525%, compared with 3.5% using the simple addition. At normal rates of inflation the difference is small, and the additive form is widely used.
+
+In practice, risk-free rates are usually equated with the returns available on government bonds, which are treated as free of default risk. Section 3.1 considers which government bond is the most appropriate benchmark.
+
+### 2.3 The risk premium
+
+Most investments involve risks that a short-term government bond does not. Table 1 gives some examples of the additional risks involved in investing in different types of asset.
+
+**Table 1:** Examples of additional risks compared with short-term government bonds
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Asset**                        **Main additional risks**
+  -------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Long-term government bonds**   Interest rate risk: the capital value of the bond falls if interest rates rise and it has to be sold before redemption; inflation risk, because the income is fixed in nominal terms
+
+  **Corporate bonds**              As for government bonds, plus default (credit) risk: the issuer may fail to pay interest or repay the capital
+
+  **Equities**                     Shareholders are paid only after all other claims; dividends and share prices are volatile and depend on company performance
+
+  **Real estate**                  Uncertain rental income and capital value; tenant default; voids; depreciation and obsolescence; illiquidity, high transaction costs and large lot sizes; cyclical markets
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Investors require compensation for bearing these risks. The target rate of return should therefore equal the risk-free rate plus a premium for the additional risks:
+
+**Target rate of return = RFR + Risk premium**
+
+The risk premium should be larger for investments that are perceived to be riskier. More risk means that a higher potential reward is needed to attract investors. This is the *risk--return trade-off*, and it underpins all of the pricing models in this chapter.
+
+The principle is clear. Applying it is much harder, and it raises several questions without clear answers. How should the risk premium be calculated? How do risk premiums vary between individual assets and between asset classes? How do they vary over time? And do riskier assets actually deliver higher returns? Keep these questions in mind as you read the rest of the chapter.
+
+## 3. How are target rates set?
+
+### 3.1 Choosing the risk-free rate
+
+The return on government bonds -- known in the UK as *gilts* -- is the standard starting point. The main type of government bond, the *conventional* gilt, pays a fixed coupon (interest payment), usually every six months, and repays a fixed amount, its face value, on a fixed redemption date. Other types exist: *index-linked* gilts, whose coupons and redemption payment rise with inflation, and *zero-coupon* bonds (such as gilt strips), which pay no coupons and return all of the investor's money at redemption. Unless stated otherwise, references to government bonds in this chapter are to conventional bonds with fixed coupons and repayments.
+
+The nominal return on a conventional government bond is guaranteed if the bond is held to redemption: the investor receives the fixed coupons and is repaid the face value at the end. If the bond is sold before redemption, however -- particularly a long-term bond -- the price received can vary substantially, because bond prices move inversely with interest rates.
+
+Despite this, it is common to use the redemption yield on a government bond whose maturity matches the planned holding period of the property investment as a proxy for the risk-free rate. For a ten-year holding period, for example, an analyst would normally use the yield on a government bond with ten years to maturity. The idea is to compare like with like: the property is being judged against a risk-free investment of the same length.
+
+### 3.2 Theoretical models
+
+Two models from corporate finance offer a more theoretically grounded way of setting target rates. Both are widely taught, but both are also controversial, and neither is as rigorous in practice as it may appear on paper.
+
+**The Capital Asset Pricing Model (CAPM).** The CAPM sets the target rate as:
+
+**Target rate = RFR + β × RP~m~**
+
+where RP~m~ is the risk premium for the market as a whole, and β (beta) measures the sensitivity of the asset's returns to market returns. The argument is that investors who can diversify can eliminate the risks that are specific to individual assets, so only market-wide risk -- which cannot be diversified away -- should affect pricing.
+
+Measurement problems and other criticisms mean that the CAPM is not used for direct real estate investment decisions. Betas are hard to estimate for individual properties, whose returns are measured using infrequent and smoothed valuations rather than prices. And because properties are large and indivisible, many investors cannot diversify in the way the model assumes. The RICS puts it bluntly:
+
+> *"Theoretically, this model provides a rigorous method for the choice of risk premium. Unfortunately, it is almost impossible to apply to commercial real estate." (RICS, 2023, 47)*
+
+Even outside real estate, the CAPM is far from uncontroversial. Empirical tests have generally found that the relationship between beta and returns is weaker than the model predicts; betas are unstable over time and sensitive to how they are measured; and it is doubtful that a single measure of market risk can capture everything that investors care about. Its theoretical elegance should not be mistaken for practical precision.
+
+**The Weighted Average Cost of Capital (WACC).** The WACC sets the target rate as the average return demanded by the providers of a firm's capital, weighted by their shares:
+
+**Target rate = w~d~ × r~d~ + w~e~ × r~e~**
+
+where w~d~ and w~e~ are the weights, or shares, of debt and equity, and r~d~ and r~e~ are the returns demanded by lenders and equity holders. The argument is that the returns demanded by those who provide the capital should determine the returns that the business seeks on its investments. For example, an investor funded 60% by debt costing 5% and 40% by equity requiring 12% would have a WACC of 0.6 × 5% + 0.4 × 12% = 7.8%.
+
+The WACC also has well-known problems. Used as a hurdle rate, it applies a single discount rate to every project the firm undertakes, whatever its risk. That is only appropriate for projects with the same risk as the firm's existing business: a low-risk, fully let investment and a speculative development should not be judged against the same rate. The weights and costs of capital also change over time, and are hard to measure for private investors. Like the CAPM, the WACC is applied infrequently in real estate practice.
+
+It should be stressed that the CAPM and WACC are covered only very superficially here. Both are substantial topics in their own right, with their own assumptions, debates and measurement problems, and they really belong in a corporate finance primer rather than this one.
+
+### 3.3 The build-up method
+
+In practice, the most commonly used approach is the *build-up method*. It is intuitive but hard to justify from theory. Essentially, it trades theoretical purity off against the practicalities of pricing in reality, and it involves significant qualitative judgement. That does not make it poor practice: it can be an efficient response to intrinsically limited information. Given the problems with the alternatives, it is perhaps best seen as the least bad method available. The target rate is built up in layers:
+
+-   **the risk-free rate**, linked to the holding period (Section 3.1);
+-   **plus a property market risk premium**, reflecting the general characteristics of real estate compared with other assets -- mainly its illiquidity, but also depreciation and obsolescence of buildings;
+-   **plus adjustments for the asset**, reflecting its type and location, the building and the tenure, and the tenant and lease terms.
+
+Some other features of real estate are sometimes cited as reasons for the property premium, but need more care. Taxes and transaction costs are real, but they are largely known in advance and can be priced in explicitly -- for example, by deducting purchase costs from the price or including them in the cash flow -- rather than added to the target rate. Cyclicality is not just a real estate issue: equities and corporate bonds are cyclical too. What matters is whether real estate is *more* exposed to the cycle, or less able to escape it because it is hard to sell quickly.
+
+Table 2 gives an illustrative example. The figures are not recommendations: in practice, each layer is a matter of judgement, informed by market evidence and by the investor's own circumstances.
+
+**Table 2:** An illustrative build-up of a target rate of return
+
+  --------------------------------------------------------------------------------------------------------------------------------------
+  **Component**                      **Reasoning**                                                                            **Rate**
+  ---------------------------------- ---------------------------------------------------------------------------------------- ----------
+  **Risk-free rate**                 Yield on a ten-year government bond, matching a ten-year holding period                  4.0%
+
+  **Property market risk premium**   Mainly illiquidity, plus depreciation and obsolescence, compared with government bonds   3.0%
+
+  **Sector and location**            Office in a regional city: more volatile demand than prime central locations             +0.5%
+
+  **Building and tenure**            Modern, energy-efficient building held freehold                                          0.0%
+
+  **Tenant and lease**               Single tenant of moderate covenant strength with five years left on the lease            +0.5%
+
+  **Target rate of return**                                                                                                   **8.0%**
+  --------------------------------------------------------------------------------------------------------------------------------------
+
+Crosby, Jackson and Orr (2016) set out a fuller framework for thinking about the layers of risk, from the macro level of the capital markets down to the micro level of the individual building. Table 3 summarises it.
+
+**Table 3:** Spatial scales of influence on target rates of return
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Scale of influence**                      **Returns to reflect**   **Drivers**                                                          **Evidence**
+  ------------------------------------------- ------------------------ -------------------------------------------------------------------- -------------------------------------------------------------------------------------------
+  **Investment and capital markets**          Risk-free rate           Expected inflation; time preference                                  Redemption yields on short- and long-term government bonds; actual and expected inflation
+
+  **Real estate market**                      Risk expectations        Performance and volatility of real estate relative to other assets   Macroeconomic and industry estimates of income and capital returns
+
+  **Sector and location**                     Risk expectations        Market-specific factors; economic and catchment profile              Key drivers in asset markets at national, local and submarket levels
+
+  **Stock or asset: tenant**                  Risk expectations        Tenant                                                               Credit worthiness
+
+  **Stock or asset: lease**                   Risk expectations        Lease                                                                Multi- or single-let; review and user clauses; period to expiry or review
+
+  **Stock or asset: location and building**   Risk expectations        Micro-location; building                                             Accessibility; sustainability rating; obsolescence
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Source: adapted from Crosby, Jackson and Orr (2016), Table 1.
+
+Research on how investors actually set hurdle rates -- such as the study by Hutchison et al. (2017) for the Investment Property Forum -- is a useful complement to this textbook picture.
+
+## 4. How are returns delivered?
+
+### 4.1 Income and growth
+
+Consider a simple example. A property produces a fixed rental income in perpetuity, and its sale price at any future date will equal its price today. The annual rental income is 5% of the purchase price. Should an investor whose target rate of return is 8% per annum buy it?
+
+The answer is no. If the rent will never change and the property will sell for exactly what was paid for it, the investor earns 5% per annum and nothing more. Now suppose instead that the income and the future sale price will both increase at 3% per annum. The investor now receives an initial income return of 5% *plus* growth of 3% per annum in both income and capital value, and the total return rises to 8% -- exactly the target.
+
+### 4.2 r = k + g
+
+The example illustrates a general relationship:
+
+**Delivered return = Initial return + Growth rate or r = k + g**
+
+where *r* is the total rate of return, *k* is the initial yield (the first year's income as a proportion of the price) and *g* is the rate of growth in income and value. The relationship holds exactly provided that:
+
+-   the growth rate is constant;
+-   the benefits of growth are realised every period -- that is, the income rises in every period; and
+-   the price grows at the same rate as the income.
+
+Table 4 demonstrates this for £100 invested in a property with an initial yield of 5%, where income and capital value both grow at 3% per annum and the property is sold after five years. The IRR is exactly 8%. Extending the holding period to 20 years, or to any other length, gives the same answer. Note that there is no change in yield: the sale price of £115.93 is the following year's rent (£5.80, the year 6 income) capitalised at 5%, so the buyer in year 5 pays the same multiple of 20 times the rent as the original investor.
+
+**Table 4:** Cash flow for £100 invested at a 5% initial yield, with 3% annual growth in income and value
+
+  ----------------------------------------------------------------------------------------
+  **Year**   **Purchase price**   **Rental income**   **Sale price**   **Net cash flow**
+  ---------- -------------------- ------------------- ---------------- -------------------
+  **0**      −£100.00                                                  −£100.00
+
+  **1**                           £5.00                                £5.00
+
+  **2**                           £5.15                                £5.15
+
+  **3**                           £5.30                                £5.30
+
+  **4**                           £5.46                                £5.46
+
+  **5**                           £5.63               £115.93          £121.55
+
+  **IRR**                                                              **8.00%**
+  ----------------------------------------------------------------------------------------
+
+These conditions might be unrealistic, but the broad principle remains valid: initial return and growth combine to deliver the total return to investors. The relationship is the real estate version of the dividend growth (Gordon) model used to value equities, in which the expected return on a share equals its dividend yield plus the expected growth rate of dividends.
+
+### 4.3 What yields imply about growth
+
+The relationship can be read in reverse. If an asset is bought at an initial yield of 5% and the investor requires a minimum IRR of 8% per annum, the income and capital value must grow at an average of about 3% per annum over the holding period. Similarly, when investors buy real estate at initial yields of 3% to 4% with target rates of return of 5% to 6%, they are typically requiring, expecting or implying that income and value will grow at around 2% per annum on average. Because rents cannot change every year in the UK, this relationship is not precisely accurate (Section 6), but it provides a reasonable approximation of investors' expectations.
+
+### 4.4 A note on leverage
+
+The focus in this chapter is on *unlevered* target rates: the return required from the property itself, before any borrowing. Using debt changes the cash flows to the equity investor, and so changes both the return they can expect and the risk they bear. There is a formula from corporate finance for adjusting a target rate for leverage, but it relies on very specific assumptions -- for example, that the ratio of debt to equity stays constant, that the cost of debt is fixed and that there are no fees or taxes -- and it takes no account of how the loan is structured. These assumptions may not hold in practice. Leverage is introduced properly in a later chapter.
+
+## 5. Yields and pricing models
+
+### 5.1 The initial yield
+
+Rearranging r = k + g gives:
+
+**k = r − g**
+
+The yield *k* can also be calculated directly from the income and the price:
+
+**k = Annual net income ÷ Price**
+
+This produces the *initial yield*. It is called *initial* because it reflects the relationship between the price paid at the outset and the rental income at the time of purchase. Once rents and values change, the yield on the original price will change too. The initial yield is analogous to the dividend yield on equities and the running yield on bonds. The initial yield is a frequently quoted figure from real estate transactions, because it can be calculated from two observable numbers. But it does not reveal the return (*r*) and growth (*g*) expectations of the buyer involved. A deal at a 5% yield could reflect a buyer requiring 7% and expecting 2% growth, or one requiring 9% and expecting 4% growth.
+
+### 5.2 Yields as income multipliers
+
+Yields embody information about target rates of return and expectations of cash flow growth. For that reason, they are used to capitalise rental income in a number of basic pricing models, which is why they are also known as *capitalisation rates*. The most basic model is the one introduced in the first chapter:
+
+**Price = Current income × 1/k**
+
+The reciprocal of the capitalisation rate, 1/k, is known to valuers as the *Years' Purchase* (YP). It is analogous to the price--earnings ratio for equities. Yields are therefore effectively income multipliers: a 5% yield implies a multiplier of 20, a 4% yield a multiplier of 25. (See the table of cap rates and multipliers in the chapter on financial mathematics.)
+
+Putting the pieces together gives a simple pricing model that links the capital markets to the yield:
+
+**k = RFR + RP − g**
+
+A yield is the risk-free rate, plus a risk premium, minus expected growth. Table 5 applies this model to three asset classes using illustrative figures.
+
+**Table 5:** Illustrative pricing of three asset classes (% per annum)
+
+  -----------------------------------------------------------------------------------
+  **Asset**                      **RFR**   **+ RP**   **= TRR**   **− G**   **= K**
+  ------------------------------ --------- ---------- ----------- --------- ---------
+  **Government bond (at par)**   3.5       0.0        3.5         0.0       3.5
+
+  **Equity**                     3.5       5.0        8.5         4.5       4.0
+
+  **Property**                   3.5       3.5        7.0         2.0       5.0
+  -----------------------------------------------------------------------------------
+
+The table makes an important point about observability. The risk-free rate comes from the capital markets and is easy to observe. Property growth (G) depends on analysis of the space market and is hard to observe. The risk premium (RP) reflects analysis of both the space and asset markets and is even harder to observe. The yield itself, by contrast, is directly observable from transactions -- which is precisely why valuers rely on it.
+
+## 6. Lease structures and implied rental growth
+
+### 6.1 Why UK leases complicate the picture
+
+If required returns and current yields are known, the basic model can be rearranged to find the growth that is implied:
+
+**g = r − k**
+
+However, lease structures and other factors can distort this relationship for real estate. With typical UK commercial leases, the rent is fixed until the next scheduled rent review, often at three- or five-year intervals, or, for shorter leases, until the lease expires. Because the income cannot rise every year, investors need a *higher* rate of rental growth to reconcile the initial yield with the return they require. The growth arrives in steps, every few years, rather than smoothly, and money that arrives later is worth less.
+
+### 6.2 Calculating implied rental growth
+
+For a rack-rented property (one let at its Market Rent) with rent reviews every *t* years, the implied annual rate of rental growth can be found from:
+
+**(1 + g)^t^ = 1 + (r − k) ÷ SF**
+
+where SF is the annual sinking fund factor for *t* years at the target rate *r*, equal to r ÷ \[(1 + r)^t^ − 1\]. For example, with a target rate of 8%, an initial yield of 5% and five-yearly reviews, SF = 0.08 ÷ (1.08^5^ − 1) = 0.1705, so (1 + g)^5^ = 1 + 0.03 ÷ 0.1705 = 1.176, and g = 3.30% per annum. The simple model would suggest 3.0%. In Excel, the calculation is ***=(1+(0.08-0.05)/(0.08/(1.08\^5-1)))\^(1/5)-1***.
+
+Table 6 shows implied rates of rental growth for a range of target rates and initial yields, assuming a rack-rented property with a five-year rent review pattern.
+
+**Table 6:** Implied annual rental growth (%): rack-rented property, five-yearly rent reviews
+
+  -----------------------------------------------------------------------------------------------------------
+  **Target rate**   **Yield 3%**   **Yield 4%**   **Yield 5%**   **Yield 6%**   **Yield 7%**   **Yield 8%**
+  ----------------- -------------- -------------- -------------- -------------- -------------- --------------
+  **5%**            2.12%          1.08%                                                       
+
+  **6%**            3.17%          2.16%          1.10%                                        
+
+  **7%**            4.23%          3.23%          2.20%          1.12%                         
+
+  **8%**            5.28%          4.31%          3.30%          2.24%          1.15%          
+
+  **9%**            6.33%          5.37%          4.39%          3.36%          2.29%          1.17%
+
+  **10%**           7.38%          6.44%          5.47%          4.47%          3.42%          2.33%
+
+  **11%**           8.42%          7.50%          6.56%          5.57%          4.55%          3.49%
+
+  **12%**           9.47%          8.57%          7.64%          6.67%          5.67%          4.63%
+  -----------------------------------------------------------------------------------------------------------
+
+Reading along any row shows that, for a given target rate, a lower yield implies higher expected growth. Comparing the figures with the simple difference r − k shows the effect of five-yearly reviews. A useful rule of thumb is that the implied rate of rental growth is nearly always the target rate minus the yield, plus a little bit -- here, between about 0.1 and 0.7 percentage points -- with the gap widening as the target rate rises.
+
+### 6.3 Implied growth in valuation practice
+
+In practice, the implied rate of rental growth is rarely used directly to value properties. However, it is fundamental to the alternative methods of valuation -- sometimes described as *growth explicit* methods -- that have been developed to make the growth assumptions in a yield visible, rather than leaving them implicit. In most circumstances, these alternative methods produce results very similar to those of the established *growth implicit* methods, which simply capitalise current rents at yields derived from comparable transactions. Consequently, they have not really been adopted in mainstream valuation. It is worth remembering that growth explicit methods also rely on comparables: the yields from which implied growth is calculated, and the rents from which cash flows are projected, come from market transactions.
+
+Growth explicit methods tend to add most value where comparable evidence is scarce or hard to apply -- for example, for properties let on long leases at fixed rents, or with unusual rent review patterns, especially where the property is over-rented (let at a rent above its current Market Rent). In these cases there may be few transactions involving similar income streams, and making the growth assumptions explicit can help the valuer reason from the evidence that does exist. They are also useful for analysis, because they show what a particular yield implies about the market's expectations of growth.
+
+## 7. Yields, DCF, Market Value and Investment Value
+
+The previous chapter distinguished between Market Value and Investment Value, and between comparable-driven market valuation and forward-looking investment appraisal. This chapter shows how yields and target rates fit into that picture. Table 7 summarises the contrast.
+
+**Table 7:** Yield-based and DCF-based approaches compared
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                                  **Yield-based (income capitalisation)**                                                               **DCF-based**
+  ------------------------------- ----------------------------------------------------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Usually used to estimate**    Market Value                                                                                          Investment Value (and sometimes Market Value)
+
+  **Information needs**           Small: a few factual and estimated inputs                                                             Large: many factual and estimated inputs
+
+  **Key inputs**                  Market Rent (from the space market); yield (from the investment market)                               Market Rent; rental growth; depreciation; void periods and costs; management and other irrecoverable costs; capital expenditure; terminal (exit) yield; target IRR
+
+  **Source of the rate**          Analysis of comparable transactions                                                                   Built up from RFR + property risk premium + asset-specific premium
+
+  **Number of "right" answers**   One Market Value for each asset at a point in time -- though it may not be observable or repeatable   Many: Investment Value is unique to each investor
+
+  **Main weakness**               Depends on the quantity and quality of comparables; backward looking                                  Estimates are numerous and often highly uncertain
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### 7.1 Market Value and yields
+
+Market approaches that apply yields to rents are often used to estimate the Market Values of commercial properties that generate rental income. The information needed is often limited to a small number of factual and estimated inputs. Estimates of Market Rent and the yield are obtained from analysis of transactions in the space market (Market Rent) and the investment market (yield), so the quantity and quality of comparables is the key to the reliability of the valuation. Since there is a single Market Value for each asset at a point in time, there can only be one right answer -- although the right answer may not be observable or repeatable.
+
+Yields are, in effect, income multipliers observable from deals involving similar assets. A yield observed from transactions can be deconstructed into two main components, both of which are much harder to obtain: the required IRR and the required income growth (yield = required IRR − required growth).
+
+### 7.2 Investment Value and target IRRs
+
+DCF models are used to estimate Investment Value. Their information needs are relatively large, involving numerous factual and estimated inputs. Since Investment Value is unique to each investor, there are many Investment Values for each asset at any point in time. The target IRR is a key input, yet there is no theoretically robust, technical procedure for estimating it. In practice, it is usually built up from estimates of the nominal risk-free rate, plus a real estate risk premium, plus an asset-specific risk premium.
+
+DCF models can also be used to estimate Market Value. This tends to happen when trading is limited and *marking to model* may be more reliable than *marking to market*. But the information needs of DCF models are large, and the estimates are often prone to considerable uncertainty.
+
+## 8. Summary
+
+Investors require a return that compensates them for time, inflation and risk. In principle, the target rate of return is the risk-free rate plus a risk premium. Theoretical models such as the CAPM and WACC are rarely applied to direct real estate; in practice, target rates are built up from a risk-free rate matched to the holding period, a property market risk premium and adjustments for the individual asset, using a good deal of judgement.
+
+Returns are delivered through a combination of initial income and growth, so that r = k + g. Read in reverse, the relationship shows that a yield embodies both the return investors require and the growth they expect: k = RFR + RP − g. Yields therefore act as income multipliers, and their observability from transactions makes them the workhorse of Market Value estimation. UK lease structures mean that growth arrives in steps, so the growth implied by a given yield and target rate is somewhat higher than the simple difference r − k. Finally, yield-based approaches and DCF-based approaches are suited to different questions: the first to Market Value, the second to Investment Value.
+
+## 9. Practice questions
+
+**Question 1.** An investor buys a property at an initial yield of 4% and has a minimum acceptable rate of return of 10% per annum. At what rate, approximately, do they expect or require rental and capital values to grow, on average, over their holding period?
+
+**Question 2.** An investor pays £10m for a property generating a rental income of £500,000 per annum. Their minimum acceptable rate of return is 8% per annum. At what rate, approximately, do they require rental and capital values to grow, on average, over their holding period?
+
+**Question 3.** A property has a rental income of £250,000 per annum. An investor has a target rate of return of 9% per annum and expects rental and capital growth to average 3% per annum over their holding period. How much did the investor pay for the property?
+
+**Question 4.** Assuming a real risk-free rate of 1.5% and expected inflation of 2%, what is the nominal risk-free rate (a) using the additive approximation and (b) exactly?
+
+**Question 5.** Using Table 6, what rate of rental growth is implied for a rack-rented property with five-yearly reviews, bought at an initial yield of 5% by an investor with a target rate of 9%? How does this compare with the simple estimate g = r − k?
+
+### Answers
+
+**Question 1.** g = r − k = 10% − 4% = 6% per annum.
+
+**Question 2.** k = Rent ÷ Price = £500,000 ÷ £10,000,000 = 5%. g = r − k = 8% − 5% = 3% per annum.
+
+**Question 3.** k = r − g = 9% − 3% = 6%. Price = Rent ÷ k = £250,000 ÷ 0.06 = £4,166,667 (a multiplier of 16.67).
+
+**Question 4.** (a) 1.5% + 2% = 3.5%. (b) 1.015 × 1.02 − 1 = 3.53%.
+
+**Question 5.** The table gives 4.39% per annum, compared with the simple estimate of 9% − 5% = 4%. The higher figure is needed because the rent can only rise every five years.
+
+It is worth looking back at the section on valuing a perpetual income in the chapter on financial mathematics: the underlying ideas are closely linked.
+
+## Further reading
+
+Baum, A. (2015) *Real Estate Investment: A Strategic Approach*, 3rd edn. Abingdon: Routledge, Chapter 4, 87--104.
+
+Baum, A., Crosby, N. and Devaney, S. (2021) *Property Investment Appraisal*, 4th edn. Chichester: Wiley-Blackwell, Chapter 2.
+
+Crosby, N., Jackson, C. and Orr, A. (2016) 'Refining the real estate pricing model', *Journal of Property Research*, 33(4), 332--358.
+
+Hutchison, N. et al. (2017) *An Investigation of Hurdle Rates in the Real Estate Investment Process*. London: Investment Property Forum.
+
+RICS (2023) *Discounted Cash Flow Valuations*, RICS practice information. London: RICS.

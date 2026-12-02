@@ -1,0 +1,327 @@
+
+# The Comparison and Income Approaches in Real Estate Appraisal
+
+::: {.content-visible when-format="html"}
+![](../images/ch4/cover.png){.chapter-cover fig-alt="Cover page for The Comparison and Income Approaches in Real Estate Appraisal"}
+:::
+
+
+## 1. Introduction
+
+This chapter looks at how comparable evidence is used in practice to estimate Market Value and Market Rent, and how that evidence feeds into the traditional income (investment) method of valuation. It moves from the principles and context covered in earlier chapters towards the practical business of valuation.
+
+There is some overlap with what has gone before. The chapter on core concepts introduced the definitions of Market Value and Market Rent, the five traditional methods and three approaches, and the point that market evidence runs through almost every valuation. The chapter on target rates and yields explained what a yield implies about required returns and growth. Here the focus shifts to the evidence itself: where it comes from, how it is selected, adjusted and weighted, and what its limitations are.
+
+By the end of this chapter you should have a better understanding of:
+
+-   the law of one price and the principle of substitution underlying the comparison method, and the idea of a submarket;
+-   how the comparison method is applied directly to residential property, and indirectly to commercial property;
+-   how Market Rent is estimated from lettings evidence, including the role of measurement, lease events and incentives;
+-   how comparable evidence can be adjusted and weighted, and why explicit adjustments and weights are rarely seen in practice;
+-   how capitalisation rates are derived from sales evidence;
+-   why the status of the income -- rack-rented, reversionary, over-rented or vacant -- matters when comparing evidence;
+-   the intrinsic limitations of valuations based on comparable evidence.
+
+### 1.1 Some problems to think about
+
+Before reading on, it is worth spending a few minutes on four practical problems. There are no clear answers to these questions; the point is to think about what evidence you would need and how you would use it. We return to them at the end of the chapter.
+
+**Problem 1.** You are estimating the Market Rent of an office with an EPC rating of D. A similar office (size, age, specification, tenant quality) in a similar location has just been let at £400 per m². It has an EPC rating of B. How would you estimate the effect of the difference in EPC rating on the Market Rent?
+
+**Problem 2.** You are estimating the Market Rent of an office. Six months ago, a similar office (size, age, specification, tenant quality, EPC rating) in a similar location was let at £400 per m². How would you estimate the effect of the difference in timing on the Market Rent?
+
+**Problem 3.** You are estimating the Market Value of an office whose WAULT (weighted average unexpired lease term) is 10.2 years. A similar office (size, age, specification, tenant quality, EPC rating, Market Rent and reversionary potential) in a similar location has just sold at a yield of 5%. Its WAULT was 5.1 years. How would you estimate the effect of the difference in WAULT on the yield?
+
+**Problem 4.** You are estimating the Market Rent of an office. Six months ago, a similar office in a similar location was let at £400 per m² on a 15-year lease with five-yearly upward-only rent reviews. The tenant received three years rent-free, and the landlord contributed £500 per m² towards the tenant's fit-out. Before this letting, typical terms were a 10-year lease with a break at year 5, one year rent-free, at £300 per m². How would you estimate the effect of the lease incentives on Market Rent? Does the latest deal represent an increase or a decrease in Market Rent?
+
+## 2. The comparison method
+
+### 2.1 The law of one price and the principle of substitution
+
+Prices reveal what buyers are paying for the future benefits of owning a property; rents reveal what occupiers are paying for the benefits of using it. If we cannot observe the price or rent of the property we are valuing, we may be able to infer it from the prices or rents of similar assets. Two closely related ideas underpin this. The *law of one price* holds that, in a well-functioning market, identical assets should sell for the same price -- otherwise buyers would switch to the cheaper one, and sellers to the dearer market. The *principle of substitution* applies the same logic to similar, rather than identical, assets. A buyer will pay no more for a property than the cost of acquiring a comparable alternative. Because no two properties are identical, and real estate markets are far from frictionless, both hold only approximately -- which is why comparable evidence always needs interpretation.
+
+Three questions immediately arise about any piece of comparable evidence.
+
+-   How similar is the comparable property to the one being valued?
+-   How recently did it trade?
+-   How reliable and complete is the information about the deal?
+
+It is worth being clear about what comparable evidence actually tells us. It reveals the price agreed by *different* parties for a *different* property -- with different services, building quality, leases and tenants -- at a *different* time in a *different* location. Using it to value another property always involves bridging those differences.
+
+In many commercial markets the problem is one of both quality and quantity. Low trading volumes, heterogeneous assets and time lags mean that the evidence is often of poor quality -- and there is not much of it. Key information, such as the Market Rents, tenant quality, unexpired lease terms, incentives or rental guarantees behind a reported deal, is often unavailable, so it is hard to tell how each factor affected the price.
+
+### 2.2 Submarkets
+
+Feasible substitutes are other assets in the same *submarket*. Submarkets can be hard to define, but market participants usually think of them in terms of:
+
+-   the location, physical and legal attributes of the assets themselves; and
+-   the nature of demand and the preferences of the buyers or occupiers active in the market.
+
+Even within a submarket, properties are heterogeneous, so adjustments must still be made to evidence drawn from other buildings. Comparable evidence is used to estimate the value of the subject property directly, and the key challenge is to estimate the effect on price of the differences between the comparables and the subject, and to adjust for them.
+
+### 2.3 Residential property
+
+The comparison method is the standard approach for valuing individual residential units, where there are usually many transactions involving broadly similar properties. Residential pricing will be familiar to many readers, from buying, selling or renting a home. Table 1 lists some of the factors that matter for the price of a single house or flat.
+
+**Table 1:** Factors affecting the price of a residential unit
+
+  ----------------------------------------------------------------------------------------------------------------------
+  **Factor**                **Examples**
+  ------------------------- --------------------------------------------------------------------------------------------
+  **Region and locality**   Economic structure; employment; schools; transport links
+
+  **Micro-location**        View; proximity to amenities (parks, shops) and disamenities (main roads, industrial uses)
+
+  **Physical attributes**   Size; condition; layout; age; energy efficiency; parking; garden
+
+  **Legal attributes**      Freehold or leasehold; unexpired lease term; ground rent and service charges
+  ----------------------------------------------------------------------------------------------------------------------
+
+The same principles -- and the same problems -- apply to commercial property. What changes is that some of the variables are less familiar e.g., lease terms, tenant covenant strength, service charges, repairing obligations and so on.
+
+### 2.4 Commercial property
+
+The comparison method is harder to apply directly in commercial real estate markets. They tend to be more thinly traded than residential markets, and the assets are typically more heterogeneous. For investment properties, differences arise not only in physical, legal and location attributes but also in the tenants, the income and the lease structures.
+
+That said, direct comparison is commonly used to estimate the Market Value of commercial property where markets have the right conditions such as active trading, short leases and a good deal of homogeneity. The office markets of Hong Kong and Singapore are good examples. Many office buildings there are divided into individually owned (strata-titled) floors or units that trade fairly frequently, so prices per square foot of comparable units provide plentiful, directly relevant evidence. Owner-occupier markets for small offices, industrial and trade units are another example in many countries, including the UK. In the UK investment market, the shortening of commercial leases has had a related effect. When much of a property's value lies beyond the current lease, the passing rent and the yield it supports tell investors less, and there has been some shift in emphasis from the net initial yield towards the capital value per square foot as a benchmark.
+
+Elsewhere, comparison is central to establishing the inputs for the investment method, particularly:
+
+-   **Market Rent**, through analysis of recent letting transactions; and
+-   **the capitalisation rate (yield)**, through analysis of recent sales transactions.
+
+Lettings can also reveal useful information about lease incentives and typical lease terms.
+
+## 3. Estimating Market Rent
+
+### 3.1 Definitions and terminology
+
+As set out in the chapter on core concepts, Market Rent is defined as:
+
+> *"The estimated amount for which an interest in real property should be leased on the valuation date between a willing lessor and a willing lessee on appropriate lease terms in an arm's length transaction, after proper marketing and where the parties had each acted knowledgeably, prudently and without compulsion."*
+
+Unfortunately, the market uses several different terms for broadly the same idea, as Table 2 shows. They are often used interchangeably, although some have slightly different connotations. The use of several terms for the same thing seems to be pervasive in real estate -- you will get used to it.
+
+**Table 2:** Terms used for Market Rent
+
+  -----------------------------------------------------------------------
+  **Term**                                 **Abbreviation**
+  ---------------------------------------- ------------------------------
+  **Market Rent**                          MR
+
+  **Full Rental Value**                    FRV
+
+  **Open Market Rental Value**             OMRV
+
+  **Estimated Rental Value**               ERV
+
+  **Rack Rental Value**                    RRV
+
+  **Current Rental Value**                 CRV
+  -----------------------------------------------------------------------
+
+### 3.2 Size and measurement
+
+The nature of the building, the lease and the transaction all matter. Unless the subject property itself has just been let, evidence is drawn from lettings of similar properties or units. The physical and location attributes that affect rent vary between property types, but size is almost always a key factor. Rents are therefore compared after adjusting for the size of the premises -- usually as a rent per square metre (or per square foot) -- which makes measurement a key issue. Two comparables measured on different bases are not comparable at all until the difference is resolved.
+
+In the UK, the main measurement bases have traditionally been those of the RICS *Code of Measuring Practice*, summarised in Table 3. Since 2016, offices have been measured using the International Property Measurement Standards (IPMS), and RICS members should use IPMS for offices and residential buildings, stating the reason if they do not. The Code of Measuring Practice still applies to other building classes. The basis of measurement used should always be documented.
+
+**Table 3:** Core measurement bases in the RICS Code of Measuring Practice
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Basis**                       **Broadly measures**                                                                                                     **Typically used for**
+  ------------------------------- ------------------------------------------------------------------------------------------------------------------------ ---------------------------------------------------------------------------------------
+  **Gross External Area (GEA)**   The whole building, measured to the outside face of the external walls                                                   Town planning; building cost estimates for residential
+
+  **Gross Internal Area (GIA)**   The whole building, measured to the inside face of the external walls                                                    Industrial and warehouse buildings; retail warehouses and food stores; building costs
+
+  **Net Internal Area (NIA)**     The usable area within the building, excluding stairs, lifts, toilets, plant rooms and similar common or service areas   Offices; shops
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+### 3.3 Selecting comparable lettings
+
+Comparable evidence of rent per m² may be selected on the basis of:
+
+-   **location** relative to the subject property;
+-   **physical attributes**: condition, age, size, layout, energy efficiency and so on;
+-   **lease attributes**: length, break options, rent review pattern, lease incentives, and repairing and service charge arrangements -- who is responsible for repairs and insurance (for example, a full repairing and insuring lease, or an internal repairing lease) and the level of the service charge, both of which affect what a tenant is prepared to pay in rent;
+-   **timing**: when the deal was agreed, and the market conditions at the time.
+
+Evidence is "noisy": individual deals can be influenced by factors specific to the tenant or the situation, such as a tenant's particular need for space in a specific building, or a landlord's need to let quickly. In practice, a pool of comparable evidence is usually defined, and the rents observed from individual deals may then be adjusted and weighted. The RICS sets out the principles for using comparable evidence in a professional standard, *Comparable evidence in real estate valuation* (RICS, 2023). A second edition was out for consultation at the time of writing.
+
+### 3.4 Lease events and the hierarchy of evidence
+
+There is a hierarchy of rental evidence. Its nature and relevance depend on the type of transaction or lease event:
+
+-   **new lettings** -- the premises were exposed to the market, so these are typically the best-quality evidence;
+-   **lease renewals** -- a new lease is negotiated with the existing tenant; the rent is itself estimated from comparable evidence;
+-   **rent reviews** -- the rent payable is renegotiated within the structure of the existing lease; again, the rent is estimated from comparable evidence;
+-   **asking (quoted) rents** -- the rents landlords are seeking for available space, which show where the market may be heading but not what has actually been agreed.
+
+The context of the negotiation differs in each case. In the UK, disputes over lease renewals and rent reviews can be settled by a third party -- the court, an arbitrator or an independent expert -- rather than by the parties themselves. Renewals and reviews are therefore partly *derived* from earlier evidence rather than being independent market signals. Note also that the rent agreed may not equal the asking rent for the building. Asking rents for comparable properties are an inferior type of evidence compared with rents achieved in open market transactions.
+
+Timing matters here too, because deals take time to complete. Deals that have been agreed but are not yet legally complete tend to provide the most timely evidence of current market conditions -- but they have not been finalised, the terms may change, and the details may be confidential. Completed deals are more reliable but older. The valuer often has to trade off timeliness against certainty.
+
+### 3.5 Lease incentives
+
+Lettings often include incentives, such as rent-free periods or a landlord's contribution to the tenant's fit-out. A landlord may prefer to give a generous incentive and keep a high *headline* rent, partly because the headline rent may set the benchmark for future rent reviews and support the capital value of the property. To compare deals on a like-for-like basis, the value of the incentives needs to be reflected in a lower *net effective* rent. How this should be done -- often referred to as the analysis or decapitalisation of incentives -- has been the subject of longstanding debate. It is technically challenging, because the answer depends on the period over which the incentives are spread, on discounting, and on assumptions about the value of the lease terms, and different reasonable assumptions can lead to very different conclusions. Headline rents alone can therefore be misleading.
+
+### 3.6 Adjusting comparable evidence
+
+Adjustments are made to reflect identified differences between each comparable and the subject property. There are two broad approaches:
+
+-   **quantitative adjustments**, in which the rent (or yield) of each comparable is adjusted by a specific amount or percentage for each difference; and
+-   **qualitative adjustments**, in which each comparable is judged better, similar or worse than the subject on each attribute, and the evidence is bracketed accordingly.
+
+Wyatt (2013) sets out a standard form of adjustment grid, in which the reported rent of each comparable is adjusted for location, physical description, date of the transaction, the conditions of the deal and the lease terms, to give an adjusted rent. Table 4 gives a simple illustration with invented figures.
+
+**Table 4:** An illustrative adjustment grid for rental evidence
+
+  ---------------------------------------------------------------------------------------------------------------------
+                                    **Comparable A**                    **Comparable B**        **Comparable C**
+  --------------------------------- ----------------------------------- ----------------------- -----------------------
+  **Reported rent (£ per m²)**      380                                 420                     350
+
+  **Location**                      0%                                  −5% (better location)   +5% (poorer location)
+
+  **Size**                          +2% (larger unit)                   0%                      0%
+
+  **Condition and specification**   0%                                  −3% (newer building)    +5% (older building)
+
+  **Lease terms and incentives**    −5% (generous incentives)           0%                      0%
+
+  **Date of transaction**           +3% (9 months ago, rising market)   0%                      +6% (18 months ago)
+
+  **Net adjustment**                0%                                  −8%                     +16%
+
+  **Adjusted rent (£ per m²)**      **380**                             **386**                 **406**
+  ---------------------------------------------------------------------------------------------------------------------
+
+Adjustment standardises the evidence for known differences and so increases the comparability of rent or yield signals. Qualitative adjustment also makes the valuer's thought process more transparent. The main drawback is that the evidence for any particular adjustment may be very limited, so the adjustments themselves may be inaccurate. In practice, tables like Table 4 do not appear to be widely used in commercial valuation. Why not? Possible reasons include the lack of evidence to support individual adjustments, the risk of spurious precision, and the exposure that explicit adjustments might create if a valuation is later challenged.
+
+**Estimating adjustments.** Where adjustments are made explicitly, there are three main ways of estimating them:
+
+-   **matched pairs** -- comparing transactions involving properties that differ mainly in one attribute (for example, two otherwise similar offices with different EPC ratings);
+-   **hedonic regression** -- statistical analysis of a large number of transactions, estimating the average effect of each attribute on price or rent;
+-   **cost-based approaches** -- using the cost of putting right a difference (for example, the cost of upgrading a building) as a guide to its effect on value.
+
+Each has limitations. Matched pairs are rare in thin commercial markets. Even large statistical studies give only *average* effects, and the effect of a particular attribute often depends on other variables. An attic conversion, for example, might add £100,000 to the value of one house and £50,000 to another, depending on the quality and age of the conversion. A view of the river may add to value, but the quality of the view matters too. And cost is not the same as value: an upgrade may add more, or less, to value than it costs.
+
+**The form and order of adjustments.** Further technical questions arise. Should adjustments be made in absolute amounts (£ per m²) or as percentages? In what order should they be applied? Suppose a comparable sold for £300,000 and needs two upward adjustments: 10% for a better location and £20,000 for an extra bedroom. Applying the percentage first gives £300,000 × 1.10 + £20,000 = £350,000. Applying the fixed amount first gives (£300,000 + £20,000) × 1.10 = £352,000. There is also the problem of *interaction effects*: attributes such as age and condition are often linked, so adjusting separately for each risks counting the same difference twice.
+
+### 3.7 Weighting comparable evidence
+
+The basis for adjustments is normally the valuer's experience and market knowledge. Lots of adjustments would imply that the evidence is only weakly comparable. A valuer might therefore use rankings or weights to express their confidence in the relevance of each deal, and calculate a weighted average rent or yield. In Table 4, for example, weights of 40%, 40% and 20% on the adjusted rents would give a weighted average of £388 per m², compared with a simple average of £391.
+
+Table 5 shows the effect of weighting on the reported yields from three office investment sales used as evidence for a subject property. The first two are similar to the subject; the third, The Anchorage, is older and in a weaker location, and its much higher yield reflects that.
+
+**Table 5:** Weighting yield evidence: an illustration
+
+  ----------------------------------------------------------------------------------------------
+                       **R+ Building**   **The Brick Works**   **The Anchorage**   **Average**
+  -------------------- ----------------- --------------------- ------------------- -------------
+  **Reported yield**   4.22%             4.24%                 6.94%               5.13%
+
+  **Weighting A**      40%               40%                   20%                 4.77%
+
+  **Weighting B**      60%               30%                   10%                 4.50%
+  ----------------------------------------------------------------------------------------------
+
+Weighting helps the valuer to prioritise the best evidence and makes the thought process more transparent. But it has the same drawback as adjustment: the evidence for an appropriate weight may be limited, so the weights may be somewhat arbitrary. Weighting also does not address the more fundamental question of whether The Anchorage should be included at all, or whether its yield should first be adjusted for its poorer location and greater age. There are no robust procedures for determining appropriate weights, and explicit weightings do not seem to be commonly used in practice.
+
+Two warnings follow. First, it is tempting -- especially for students who want a clear procedure -- to invent quantitative adjustments and weights with no evidential basis, simply to reach an answer. Precise-looking numbers that rest on nothing add false confidence rather than accuracy. Second, avoiding explicit adjustments and weights does not make them disappear. A valuer who reaches a figure by judgement, looking at a handful of comparables, has implicitly adjusted and weighted the evidence -- they simply may not realise, or be able to say, what adjustments and weights they have applied.
+
+### 3.8 Questions for discussion
+
+**Question 1.** At what point should a transaction be discarded as evidence because it took place too long ago?
+
+**Question 2.** At what distance should a letting transaction be discarded because it is too far away? Is the answer different for an investment transaction?
+
+**Question 3.** How much priority should be given to evidence from completed new lettings, new lettings still to complete, lease renewals, rent reviews, and quoted or asking rents?
+
+**Question 4.** To what extent is it possible to find evidence for the effects on rent of differences in storey, view, building quality, location, service charge, lease terms and so on?
+
+**Question 5.** To what extent is it possible to find evidence for the appropriate weights to give to those differences?
+
+## 4. Capitalisation rates
+
+The capitalisation rate, or yield, is the rate used for discounting in a valuation model. The main evidence for a capitalisation rate is recent sales of similar buildings. Key factors in making comparisons include location, construction type, age, quality, vacancy, tenants and lease structures -- including the length of the remaining leases, often summarised as the WAULT.
+
+An *equivalent yield*, introduced in the next chapter, is often a better measure for comparison than an initial yield, because it takes account of the reversion to Market Rent. But it is often the initial yield that is reported. As with rents, perfect comparables are never available, so adjustments are likely to be needed. If the subject property appears to be a riskier investment than the comparable -- for example, because of a weaker tenant or a shorter lease -- its capitalisation rate should be higher.
+
+One further point is worth remembering from the previous chapter. A yield observed from a transaction bundles together the buyer's required return and their expectations of growth. Two deals at the same yield may reflect quite different combinations of the two, which is one reason why yield evidence needs careful interpretation.
+
+## 5. The status of the income
+
+Most properties and leases being valued are not *rack-rented*, that is, let at a rent equal to the current Market Rent. Table 6 summarises the main alternatives.
+
+**Table 6:** The status of the income
+
+  ---------------------------------------------------------------------------------------------------------------------------------------
+  **Status**         **Relationship**              **Comment**
+  ------------------ ----------------------------- --------------------------------------------------------------------------------------
+  **Rack-rented**    Current rent = Market Rent    The simplest case: the rent can be capitalised in perpetuity
+
+  **Reversionary**   Market Rent \> current rent   Common: the rent is expected to rise at the next review or lease event
+
+  **Over-rented**    Market Rent \< current rent   Associated with market downturns; the excess rent is at risk at the next lease event
+
+  **Vacant**         Current rent = zero           Very reversionary: income depends on a future letting
+  ---------------------------------------------------------------------------------------------------------------------------------------
+
+The rent from a reversionary or over-rented property cannot simply be capitalised in perpetuity, because it is expected to change. This matters for the comparison method too. A yield is only a meaningful comparable if the property it comes from has a similar income profile to the subject: a similar relationship between current rent and Market Rent, and a similar timing of reviews and lease events. A yield from a rack-rented property cannot be applied directly to a heavily reversionary one, or vice versa. How reversionary and over-rented properties are valued is covered in the next chapter.
+
+## 6. The limitations of comparable evidence
+
+Using comparables for valuation has intrinsic limitations:
+
+-   **every property is different** -- a comparable transaction involved a property in a different location, usually with differences in the building itself (condition, configuration, specification, size and so on), the tenants and the leases (covenants, unexpired term);
+-   **comparables are historical** -- they took place in the past, usually in different market conditions;
+-   **each deal is unique** -- it was the outcome of a one-off exchange between a particular buyer and a particular seller, and may not be repeatable;
+-   **adjustments are hard to evidence** -- estimating appropriate adjustments to rents or yields for differences between properties and changes in market conditions introduces significant subjectivity;
+-   **weights are hard to evidence** -- so too does deciding how much weight to give to each piece of evidence.
+
+In practice, transparent adjustments and weightings are rarely observed. Information from comparables is often used intuitively, through judgement, with the valuer's adjustments and weights left implicit rather than explicit.
+
+It is easy to be cynical about the phrase "the valuer's skill and judgement", which can look like a cover for estimates with weak evidence behind them. But judgement is partly unavoidable. The RICS guidance on comparable evidence is candid that good comparable evidence is often hard to find, and it emphasises professional judgement, experience of the local market and the weighing of evidence of differing quality, much of which cannot be precisely quantified. In effect, it points to the *tacit knowledge* of experienced valuers -- the kind of knowledge which, in Polanyi's (1966) phrase, means that we "know more than we can tell". Whether such intuitive expertise is reliable is itself debated.
+
+The practical conclusion is not to give up on evidence. Even without long experience, a valuer should collect the imperfect evidence that is available, draw logical inferences from it, be open about the uncertainty that remains, and remember that small differences in inputs can matter a great deal. As the chapter on financial mathematics showed, a shift in yield from 5.00% to 5.25% reduces value by almost 5%. It is not surprising that experts often disagree.
+
+Finally, the use of comparable evidence is changing. Greater availability of transaction data, statistical techniques such as hedonic modelling, and automated valuation models (AVMs) make it possible to analyse much larger pools of evidence than a valuer could review by hand. These tools are well established for standard residential property, but much harder to apply to heterogeneous, thinly traded commercial property -- where the evidence problems described in this chapter are most acute.
+
+Artificial intelligence (AI) could transform both the gathering and the interpretation of evidence. On the gathering side, AI tools can extract deal information from leases, sales particulars, press reports, planning and land registry records and other unstructured sources far faster than a person, potentially enlarging the pool of usable evidence. On the interpretation side, they can help to identify the most similar comparables, estimate the effect of particular attributes from large datasets, and make explicit some of the adjustments and weights that valuers currently apply intuitively. But the limitations of comparable evidence do not disappear: AI can only work with the data available, which in commercial markets is often incomplete, confidential or unrepresentative; its outputs can be hard to explain; and professional responsibility for the valuation remains with the valuer. RICS's proposed revision of its comparable evidence guidance includes new material on AI and AVMs.
+
+## 7. Summary
+
+The comparison method rests on the law of one price and the principle of substitution. It can be applied directly, or used to obtain the inputs for other methods -- and all methods of valuation incorporate the comparison method to some degree. Residential sales and rental markets, and commercial rental markets, typically generate enough transactions for information from comparable properties to be applied directly. Commercial property sales are fewer, and the properties more varied, so the income method is commonly used instead. The traditional income method relies on Market Rent and capitalisation rate inputs derived from transactions involving comparable assets. Selecting, adjusting and weighting that evidence involves a great deal of judgement, and in practice much of that judgement remains implicit.
+
+## 8. Thinking points and exercises
+
+### 8.1 Returning to the four problems
+
+There are no definitive answers to the problems in Section 1.1, but some thinking points may help.
+
+-   **EPC rating (Problem 1).** Look for matched pairs -- lettings that differ mainly in EPC rating -- and for any wider market analysis of "green premiums" or "brown discounts". Consider the regulatory context: in England and Wales it is currently unlawful to let most commercial property rated below E, and the government has announced that larger buildings (over 1,000 m²) will need to reach EPC B from 2031, where cost-effective. A D-rated office may face upgrade costs and a shrinking pool of tenants.
+-   **Timing (Problem 2).** Look for evidence of rental growth over the six months -- market indices, agents' reports, asking rents, or repeat lettings -- and consider whether the market has been rising, falling or flat.
+-   **WAULT (Problem 3).** A longer WAULT usually means more secure income and a lower yield, all else being equal -- but it also delays the opportunity to capture rental growth. Look for sales of otherwise similar properties with different lease lengths, and consider the tenants' covenant strength and the reversionary position.
+-   **Incentives (Problem 4).** See Section 3.5. The answer depends on the period over which the incentives are spread, on discounting and on the value of the longer lease -- and different reasonable assumptions can point to an increase or a decrease in Market Rent.
+
+### 8.2 Exercise
+
+Find the section on the valuation of the property portfolio in the latest annual report of British Land. Does the audit committee claim that the valuations are accurate? Then find the sections on the valuation of the Group's properties and the valuation process in Landsec's latest annual report. Is Landsec involved in the valuation process? Does Landsec claim that the valuations are accurate?
+
+## Further reading
+
+Baum, A., Mackmin, D. and Nunnington, N. (2018) *The Income Approach to Property Valuation*, 7th edn. Abingdon: Routledge, Chapter 6.
+
+French, N. (2020) *Pricing to Market: An Investigation into the Use of Comparable Evidence in Property Valuation*. Brussels: TEGoVA.
+
+McAllister, P. (2020) 'Incomparable valuation', blog post, 7 April. Available at: getrealpat.wordpress.com.
+
+Polanyi, M. (1966) *The Tacit Dimension*. Garden City, NY: Doubleday.
+
+RICS (2018) *RICS Property Measurement*, 2nd edn. London: RICS.
+
+RICS (2023) *Comparable Evidence in Real Estate Valuation*, RICS professional standard, 1st edn (reissued April 2023). London: RICS.
+
+Wyatt, P. (2013) *Property Valuation*, 2nd edn. Chichester: Wiley-Blackwell, Chapter 5 and 115--124.
