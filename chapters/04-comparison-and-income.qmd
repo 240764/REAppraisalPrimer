@@ -197,7 +197,7 @@ Wyatt (2013) sets out a standard form of adjustment grid, in which the reported 
   **Adjusted rent (£ per m²)**      **380**                             **386**                 **406**
   ---------------------------------------------------------------------------------------------------------------------
 
-Adjustment standardises the evidence for known differences and so increases the comparability of rent or yield signals. Qualitative adjustment also makes the valuer's thought process more transparent. The main drawback is that the evidence for any particular adjustment may be very limited, so the adjustments themselves may be inaccurate. In practice, tables like Table 4 do not appear to be widely used in commercial valuation. Why not? Possible reasons include the lack of evidence to support individual adjustments, the risk of spurious precision, and the exposure that explicit adjustments might create if a valuation is later challenged.
+Adjustment standardises the evidence for known differences and so increases the comparability of rent or yield signals. Quantitative adjustment also makes the valuer's thought process more transparent. The main drawback is that the evidence for any particular adjustment may be very limited, so the adjustments themselves may be inaccurate. In practice, tables like Table 4 do not appear to be widely used in commercial valuation. Why not? Possible reasons include the lack of evidence to support individual adjustments, the risk of spurious precision, and the exposure that explicit adjustments might create if a valuation is later challenged.
 
 **Estimating adjustments.** Where adjustments are made explicitly, there are three main ways of estimating them:
 
