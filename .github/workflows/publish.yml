@@ -23,8 +23,22 @@ jobs:
       - uses: actions/checkout@v4
 
       - uses: quarto-dev/quarto-actions/setup@v2
+
+      # The PDF tools (TinyTeX) take several minutes to install, so keep them
+      # between runs. Bump "v1" to force a fresh install.
+      - name: Restore PDF tools
+        id: tinytex-cache
+        uses: actions/cache@v4
         with:
-          tinytex: true
+          path: ~/.TinyTeX
+          key: tinytex-v1-${{ runner.os }}
+
+      - name: Install PDF tools
+        if: steps.tinytex-cache.outputs.cache-hit != 'true'
+        run: quarto install tinytex --no-prompt
+
+      - name: Put PDF tools on PATH
+        run: echo "$HOME/.TinyTeX/bin/x86_64-linux" >> "$GITHUB_PATH"
 
       - name: Render book
         run: quarto render
