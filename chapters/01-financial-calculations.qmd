@@ -604,7 +604,12 @@ Now suppose the plot can actually be bought for £200,000, paid at the start (qu
 
 At a land price of £200,000 the project passes the NPV test comfortably. The NPV of £34,054 is simply the difference between the £234,054 the developer could afford to pay and the £200,000 actually paid, and the IRR of 8.19% per quarter is well above the 5% target. The profit of £100,000 and profit on cost of 25% look healthy too, but note again that these cash measures say nothing about the fact that the project takes a year: the same £100,000 earned over three years would give the same profit and equity multiple but a much lower IRR.
 
-This is the residual principle in miniature: the value of a development site can be found as the present value of what the completed development is worth, less the present value of what it costs to build, at the developer's target return. It is the basis of the development appraisal methods covered later in the primer.
+This is the residual principle in miniature: the value of a development site can be found as the present value of what the completed development is worth, less the present value of what it costs to build, at the developer's target return. It is the basis of the development appraisal methods covered later in a primer on development appraisal.
+
+::: {.callout-tip}
+## If you want to go further?
+There's probably a lot more than you ever want to know about appraising development sites in a companion [primer on real estate development](https://240764.github.io/REDevelopmentPrimer/chapters/06-development-appraisal.html). Chapter 6 is where you can find the relevant content.
+:::
 
 ### 7.6 There is a lot more to NPV and IRR
 
