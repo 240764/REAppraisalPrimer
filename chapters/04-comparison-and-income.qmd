@@ -173,7 +173,7 @@ Adjustments are made to reflect identified differences between each comparable a
 -   **quantitative adjustments**, in which the rent (or yield) of each comparable is adjusted by a specific amount or percentage for each difference; and
 -   **qualitative adjustments**, in which each comparable is judged better, similar or worse than the subject on each attribute, and the evidence is bracketed accordingly.
 
-Wyatt (2013) sets out a standard form of adjustment grid, in which the reported rent of each comparable is adjusted for location, physical description, date of the transaction, the conditions of the deal and the lease terms, to give an adjusted rent. Table 4 gives a simple illustration with invented figures.
+Wyatt (2022) sets out a standard form of adjustment grid, in which the reported rent of each comparable is adjusted for location, physical description, date of the transaction, the conditions of the deal and the lease terms, to give an adjusted rent. Table 4 gives a simple illustration with invented figures.
 
 **Table 4:** An illustrative adjustment grid for rental evidence
 
