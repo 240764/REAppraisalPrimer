@@ -1,3 +1,8 @@
+---
+# Shown in Google results and link previews
+description: "How debt affects real estate returns and risk: the leverage effect, levered cash flows, loan types, the capital stack, loan terms and lenders."
+image: ../images/ch7/cover.png
+---
 
 # Introducing Debt into Real Estate Appraisal
 

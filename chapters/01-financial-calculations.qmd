@@ -1,3 +1,8 @@
+---
+# Shown in Google results and link previews
+description: "The financial maths behind real estate appraisal: compounding, discounting, present value, Years' Purchase, NPV and IRR, with worked examples and practice questions."
+image: ../images/ch1/cover.png
+---
 
 # Some Basic Financial Mathematics for Real Estate Appraisal
 

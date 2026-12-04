@@ -1,3 +1,8 @@
+---
+# Shown in Google results and link previews
+description: "Valuing UK commercial property with the net initial yield and equivalent yield methods, including purchaser's costs, worked examples and practice questions."
+image: ../images/ch5/cover.png
+---
 
 # Estimating Market Value Using Net Initial and Equivalent Yields
 

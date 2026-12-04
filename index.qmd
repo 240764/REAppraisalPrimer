@@ -1,3 +1,8 @@
+---
+# Shown in Google results and link previews
+description: "An open introduction to valuing and appraising income-producing real estate: yields, discounted cash flow, Market Value, Investment Value, debt and ESG."
+image: images/ch0/cover.png
+---
 
 # Introduction {.unnumbered}
 

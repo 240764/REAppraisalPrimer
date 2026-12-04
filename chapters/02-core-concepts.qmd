@@ -1,3 +1,8 @@
+---
+# Shown in Google results and link previews
+description: "Why real estate valuations are needed, what determines value, Market Value versus Investment Value, valuation methods, RICS standards and valuation accuracy."
+image: ../images/ch2/cover.png
+---
 
 # Core Concepts and Context in Real Estate Appraisal
 

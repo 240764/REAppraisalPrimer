@@ -1,3 +1,8 @@
+---
+# Shown in Google results and link previews
+description: "Using comparable evidence to estimate Market Rent and Market Value: the comparison method, capitalisation rates, analysing evidence and its limitations."
+image: ../images/ch4/cover.png
+---
 
 # The Comparison and Income Approaches in Real Estate Appraisal
 

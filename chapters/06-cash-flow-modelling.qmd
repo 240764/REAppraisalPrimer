@@ -1,3 +1,8 @@
+---
+# Shown in Google results and link previews
+description: "Building a discounted cash flow model to estimate Investment Value: key inputs, a worked office example, and why \"garbage in, garbage out\" matters."
+image: ../images/ch6/cover.png
+---
 
 # Cash Flow Modelling in Real Estate Appraisal
 

@@ -1,3 +1,8 @@
+---
+# Shown in Google results and link previews
+description: "How investors set target rates of return, how property returns are delivered, and how required returns relate to market yields and implied rental growth."
+image: ../images/ch3/cover.png
+---
 
 # Target Rates of Return and Yields in Real Estate Appraisal
 

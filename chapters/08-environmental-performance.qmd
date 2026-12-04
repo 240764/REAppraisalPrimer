@@ -1,3 +1,8 @@
+---
+# Shown in Google results and link previews
+description: "How environmental performance and ESG affect real estate value: what research does and doesn't show, valuers' role, and gaps in the evidence."
+image: ../images/ch8/cover.png
+---
 
 # Environmental Performance, Valuation and Investment Appraisal
 
