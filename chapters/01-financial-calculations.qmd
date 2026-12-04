@@ -707,8 +707,6 @@ Baum, A., Crosby, N. and Devaney, S. (2021) *Property Investment Appraisal*, 4th
 
 Baum, A., Mackmin, D. and Nunnington, N. (2018) *The Income Approach to Property Valuation*, 7th edn. Abingdon: Routledge.
 
-Davidson, A.W. (2013) *Parry's Valuation and Investment Tables*, 13th edn. London: Estates Gazette.
 
-Isaac, D. and O'Leary, J. (2013) *Property Investment*, 2nd edn. Basingstoke: Palgrave Macmillan.
 
 [^1]: Actually, in some very unusual circumstances, the truism isn't true. Whenever the appropriate discount rate is zero or negative, or when changes in risk or purchasing power outweigh the normal opportunity cost of capital, an investor may prefer £1 in the future over £1 today. For instance, if interest rates are negative and investors must make coupon payments to the government rather than holding them. Such situations are very rare and tend to be associated with periods of deflation.
