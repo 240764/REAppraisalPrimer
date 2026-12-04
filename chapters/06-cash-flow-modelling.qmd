@@ -367,7 +367,7 @@ In practice, investors therefore test how sensitive their results are to the key
 -   It requires estimates of how much cash will be received and paid out, and when, over the holding period -- including the sale proceeds at the end.
 -   The hypothetical example in this chapter is deliberately simplified. Transaction costs, property-level costs, voids and quarterly payments all matter in practice.
 -   In short holding periods, the exit yield is usually the most important -- and least predictable -- assumption.
--   Rental growth, exit yield, depreciation and void assumptions all rely on forecasts, many of which are made for markets rather than buildings.
+-   Rental growth, exit yield, depreciation and void assumptions all rely on forecasts, many of which are made for markets (or hypothetical buildings in hypothetical locations) rather than actual buildings.
 -   All models are wrong, but some are useful. Because the inputs are uncertain, so are the outputs: garbage in, garbage out.
 
 ## 11. Practice questions
