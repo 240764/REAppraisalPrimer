@@ -111,7 +111,7 @@ Valuers often cannot give reliable answers, frequently through no fault of their
 
 The expected narrative is plausible and fairly well understood. Better environmental performance is expected to increase demand from both occupiers and investors, and that demand should show up as higher net income, lower yields, or both. The diagram sets out the main transmission mechanisms.
 
-![Expected transmission mechanisms · space market and asset market](../images/ch8/image2.png){width="6.0in" height="4.098214129483814in"}
+![](../images/ch8/image2.png){width="6.0in" height="4.098214129483814in" fig-alt="Expected transmission mechanisms · space market and asset market"}
 
 Expected transmission mechanisms · space market and asset market
 
