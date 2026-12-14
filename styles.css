@@ -28,7 +28,7 @@ table {
 }
 .wide-table th,
 .wide-table td {
-  padding: 0.3rem 0.3rem;
+  padding: 0.3rem 0.22rem;
 }
 .wide-table td:not(:first-child),
 .wide-table th:not(:first-child) {

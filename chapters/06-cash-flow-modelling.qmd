@@ -405,31 +405,51 @@ Table 9 sets out the quarterly cash flow. Because the cash flows are quarterly, 
 
 **Table 9:** Quarterly discounted cash flow at a 20% target rate of return
 
-  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  **Quarter**                                                 **0**    **1**            **2**            **3**            **4**            **5**            **6**            **7**            **8**            **9**             **Total**
-  ----------------------------------------------------------- -------- ---------------- ---------------- ---------------- ---------------- ---------------- ---------------- ---------------- ---------------- ----------------- -----------------
-  **Pre-construction (£)**                                    --       750,000          750,000          --               --               --               --               --               --               --                **1,500,000**
+| **Quarter** | **0** | **1** | **2** | **3** | **4** | **5** | **6** | **7** | **8** | **9** | **Total** |
+|:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| **Pre-construction (£)** | -- | 750,000 | 750,000 | -- | -- | -- | -- | -- | -- | -- | **1,500,000** |
+| **Construction (£)** | -- | -- | -- | 3,333,333 | 3,333,333 | 3,333,333 | 3,333,333 | 3,333,333 | 3,333,333 | -- | **20,000,000** |
+| **Professional fees (£)** | -- | 268,750 | 268,750 | 268,750 | 268,750 | 268,750 | 268,750 | 268,750 | 268,750 | -- | **2,150,000** |
+| **Planning obligations (£)** | -- | -- | -- | 1,500,000 | -- | -- | -- | -- | -- | -- | **1,500,000** |
+| **Total costs (£)** | -- | 1,018,750 | 1,018,750 | 5,102,083 | 3,602,083 | 3,602,083 | 3,602,083 | 3,602,083 | 3,602,083 | -- | **25,150,000** |
+| **Revenue (£)** | -- | -- | -- | -- | -- | -- | -- | -- | -- | 120,000,000 | **120,000,000** |
+| **Net cash flow (£)** | **--** | **−1,018,750** | **−1,018,750** | **−5,102,083** | **−3,602,083** | **−3,602,083** | **−3,602,083** | **−3,602,083** | **−3,602,083** | **120,000,000** | **94,850,000** |
+| **Discount factor at 20% per annum (4.664% per quarter)** | 1.0000 | 0.9554 | 0.9129 | 0.8722 | 0.8333 | 0.7962 | 0.7607 | 0.7268 | 0.6944 | 0.6635 | |
+| **Discounted cash flow (£)** | **--** | **−973,357** | **−929,987** | **−4,450,016** | **−3,001,736** | **−2,867,987** | **−2,740,198** | **−2,618,102** | **−2,501,447** | **79,620,233** | **59,537,402** |
+| **NPV at 20% = surplus available for land (£)** |  |  |  |  |  |  |  |  |  |  | **59,537,402** |
 
-  **Construction (£)**                                        --       --               --               3,333,333        3,333,333        3,333,333        3,333,333        3,333,333        3,333,333        --                **20,000,000**
-
-  **Professional fees (£)**                                   --       268,750          268,750          268,750          268,750          268,750          268,750          268,750          268,750          --                **2,150,000**
-
-  **Planning obligations (£)**                                --       --               --               1,500,000        --               --               --               --               --               --                **1,500,000**
-
-  **Total costs (£)**                                         --       1,018,750        1,018,750        5,102,083        3,602,083        3,602,083        3,602,083        3,602,083        3,602,083        --                **25,150,000**
-
-  **Revenue (£)**                                             --       --               --               --               --               --               --               --               --               120,000,000       **120,000,000**
-
-  **Net cash flow (£)**                                       **--**   **−1,018,750**   **−1,018,750**   **−5,102,083**   **−3,602,083**   **−3,602,083**   **−3,602,083**   **−3,602,083**   **−3,602,083**   **120,000,000**   **94,850,000**
-
-  **Discount factor at 20% per annum (4.664% per quarter)**   1.0000   0.9554           0.9129           0.8722           0.8333           0.7962           0.7607           0.7268           0.6944           0.6635            
-
-  **Discounted cash flow (£)**                                **--**   **−973,357**     **−929,987**     **−4,450,016**   **−3,001,736**   **−2,867,987**   **−2,740,198**   **−2,618,102**   **−2,501,447**   **79,620,233**    **59,537,402**
-  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-The discounted cash flows add up to a present value of £59,537,402. This is the most that could be spent on acquiring the site today if the developer is to achieve exactly 20% per annum. Part of that sum goes on the purchaser's costs, so the price that can be paid for the land itself is £59,537,402 ÷ 1.068, or about **£55.7 million**. This is the residual land value. It is the development equivalent of the gross present value of a standing investment: the IRR on a land price of £55.7 million is 20% per annum, and the NPV at 20% is zero.
+The discounted cash flows add up to a net present value (NPV) of £59,537,402, shown at the foot of Table 9. Because the land has not yet been paid for, this NPV is the **surplus available for land**: the most that could be spent on acquiring the site today if the developer is to achieve exactly 20% per annum. Part of that sum goes on the purchaser's costs, so the price that can be paid for the land itself is £59,537,402 ÷ 1.068, or about **£55.7 million**. This is the residual land value, the development equivalent of the gross present value of a standing investment.
 
 As with the investment example, the result is highly sensitive to the inputs. A small change in the rent, the yield used to value the completed building, the construction costs, the programme or the target rate can move the land value by millions of pounds, because the land value is what is left over after everything else has been paid for.
+
+### 10.3 Buying the land at the residual value
+
+Table 10 repeats the cash flow, this time with the land bought at the residual value in quarter 0: £55,746,631 for the land and £3,790,771 (6.8%) in purchaser's costs, a total of £59,537,402. Everything else is unchanged.
+
+**Table 10:** Quarterly cash flow with the land bought at the residual value
+
+| **Quarter** | **0** | **1** | **2** | **3** | **4** | **5** | **6** | **7** | **8** | **9** | **Total** |
+|:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| **Land (£)** | 55,746,631 | -- | -- | -- | -- | -- | -- | -- | -- | -- | **55,746,631** |
+| **Purchaser's costs on land (£)** | 3,790,771 | -- | -- | -- | -- | -- | -- | -- | -- | -- | **3,790,771** |
+| **Pre-construction (£)** | -- | 750,000 | 750,000 | -- | -- | -- | -- | -- | -- | -- | **1,500,000** |
+| **Construction (£)** | -- | -- | -- | 3,333,333 | 3,333,333 | 3,333,333 | 3,333,333 | 3,333,333 | 3,333,333 | -- | **20,000,000** |
+| **Professional fees (£)** | -- | 268,750 | 268,750 | 268,750 | 268,750 | 268,750 | 268,750 | 268,750 | 268,750 | -- | **2,150,000** |
+| **Planning obligations (£)** | -- | -- | -- | 1,500,000 | -- | -- | -- | -- | -- | -- | **1,500,000** |
+| **Total costs (£)** | 59,537,402 | 1,018,750 | 1,018,750 | 5,102,083 | 3,602,083 | 3,602,083 | 3,602,083 | 3,602,083 | 3,602,083 | -- | **84,687,402** |
+| **Revenue (£)** | -- | -- | -- | -- | -- | -- | -- | -- | -- | 120,000,000 | **120,000,000** |
+| **Net cash flow (£)** | **−59,537,402** | **−1,018,750** | **−1,018,750** | **−5,102,083** | **−3,602,083** | **−3,602,083** | **−3,602,083** | **−3,602,083** | **−3,602,083** | **120,000,000** | **35,312,598** |
+| **Discount factor at 20% per annum (4.664% per quarter)** | 1.0000 | 0.9554 | 0.9129 | 0.8722 | 0.8333 | 0.7962 | 0.7607 | 0.7268 | 0.6944 | 0.6635 | |
+| **Discounted cash flow (£)** | **−59,537,402** | **−973,357** | **−929,987** | **−4,450,016** | **−3,001,736** | **−2,867,987** | **−2,740,198** | **−2,618,102** | **−2,501,447** | **79,620,233** | **--** |
+| **NPV at 20% per annum (£)** |  |  |  |  |  |  |  |  |  |  | **0** |
+
+With the land cost included, the NPV at 20% falls to zero. That is what should happen: the land price was set at exactly the level that leaves the developer earning its target rate of return. The scheme's returns are then:
+
+-   **Cash profit:** £35,312,598. This is the total net cash flow, £120,000,000 of revenue less £84,687,402 of total costs including the land.
+-   **IRR:** 20.0% per annum (4.664% per quarter), equal to the target rate.
+-   **Equity multiple:** 1.42. The £120,000,000 received divided by the £84,687,402 spent, assuming all costs are paid from the developer's own funds.
+
+Note how the cash profit and the equity multiple say nothing about *how long* the money is tied up. The same £35.3 million profit earned over five years rather than just over two would give the same equity multiple but a much lower IRR. This is one reason why the target rate of return, not a fixed profit margin, is the better guide to whether a development is worth undertaking.
 
 ## 11. Summary
 
