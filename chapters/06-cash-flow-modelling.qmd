@@ -360,7 +360,80 @@ A cash flow model is a disciplined way of organising a set of forecasts. It make
 
 In practice, investors therefore test how sensitive their results are to the key assumptions, as in Table 5, and may model alternative scenarios. These techniques, and the more detailed treatment of costs, leases and voids, are picked up later in the programme.
 
-## 10. Summary
+## 10. Applying the approach to a development site
+
+The same discounted cash flow approach can be used to appraise a development site. The difference is in the shape of the cash flow. For a standing investment, the investor pays a price at the start and then receives rent and, eventually, sale proceeds. For a development, the developer spends money on preparing the site and constructing the building over several quarters, and only receives the value of the completed, let building at the end. Discounting those cash flows at the developer's target rate of return gives the most that could be paid for the land today while still achieving that return. This is the *residual land value*.
+
+The example below is taken from Chapter 6 of the companion primer on real estate development. It is deliberately simplified so that the arithmetic stays visible.
+
+::: {.callout-tip}
+## Want to know more?
+This section only sketches development appraisal. For a much more detailed explanation of the inputs (the development programme, costs, fees, planning obligations, the choice of target rate of return and how land value is derived), see [Chapter 6 of Real Estate Development: A Primer](https://240764.github.io/REDevelopmentPrimer/chapters/06-development-appraisal.html).
+:::
+
+### 10.1 The site and the inputs
+
+A site in London's West End has planning permission for 10,000 sq m (gross internal area, GIA) of offices. The assumptions are set out in Table 8.
+
+**Table 8:** Assumptions for the simplified development example
+
+| **Input** | **Assumption** |
+|---|---|
+| **Programme** | Pre-construction (mobilisation) 6 months; construction (demolition, site preparation, base build, external works) 18 months; letting 3 months; total 27 months |
+| **Rent** | £750 per sq m (NIA) per annum |
+| **Valuation** | 20 × rent (equivalent to a 5% yield) |
+| **NIA--GIA ratio** | 80% |
+| **Pre-construction costs** | £150 per sq m GIA |
+| **Construction costs** | £2,000 per sq m GIA |
+| **Professional fees** | 10% of pre-construction and construction costs |
+| **Planning obligations** | £150 per sq m GIA |
+| **Target rate of return (IRR)** | 20% per annum |
+| **Purchaser's costs on land** | 6.8% |
+
+The value of the completed development, its gross development value (GDV), is 10,000 sq m × 80% × £750 × 20 = £120 million.
+
+Two items that often appear in development appraisals are deliberately missing: a separate allowance for **finance costs** and a separate **developer's profit**. Here they are replaced by a single target rate of return of 20% per annum. In the same way that an investor's target rate in Section 7.5 must cover both the time value of money and a premium for risk, the developer's target rate must reward the capital tied up in the scheme and the risks of building and letting it. Development is riskier than holding a let building, which is why the target rate here is much higher than the 7.5% used for the standing investment earlier in this chapter.
+
+The example is simplified in other ways too:
+
+-   some costs are left out altogether, including SDLT on the investment sale, contingency, abnormal costs and sales fees;
+-   costs are spread evenly across each phase of the programme;
+-   the completed, let building is assumed to be sold for its full value at the end of quarter 9, with no rent received before then;
+-   the target rate is applied to the whole scheme, with no distinction between equity and debt.
+
+### 10.2 The cash flow
+
+Table 9 sets out the quarterly cash flow. Because the cash flows are quarterly, the 20% annual target rate is converted to a quarterly rate: 1.20^0.25^ − 1 = 4.664% per quarter.
+
+**Table 9:** Quarterly discounted cash flow at a 20% target rate of return
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Quarter**                                                 **0**    **1**            **2**            **3**            **4**            **5**            **6**            **7**            **8**            **9**             **Total**
+  ----------------------------------------------------------- -------- ---------------- ---------------- ---------------- ---------------- ---------------- ---------------- ---------------- ---------------- ----------------- -----------------
+  **Pre-construction (£)**                                    --       750,000          750,000          --               --               --               --               --               --               --                **1,500,000**
+
+  **Construction (£)**                                        --       --               --               3,333,333        3,333,333        3,333,333        3,333,333        3,333,333        3,333,333        --                **20,000,000**
+
+  **Professional fees (£)**                                   --       268,750          268,750          268,750          268,750          268,750          268,750          268,750          268,750          --                **2,150,000**
+
+  **Planning obligations (£)**                                --       --               --               1,500,000        --               --               --               --               --               --                **1,500,000**
+
+  **Total costs (£)**                                         --       1,018,750        1,018,750        5,102,083        3,602,083        3,602,083        3,602,083        3,602,083        3,602,083        --                **25,150,000**
+
+  **Revenue (£)**                                             --       --               --               --               --               --               --               --               --               120,000,000       **120,000,000**
+
+  **Net cash flow (£)**                                       **--**   **−1,018,750**   **−1,018,750**   **−5,102,083**   **−3,602,083**   **−3,602,083**   **−3,602,083**   **−3,602,083**   **−3,602,083**   **120,000,000**   **94,850,000**
+
+  **Discount factor at 20% per annum (4.664% per quarter)**   1.0000   0.9554           0.9129           0.8722           0.8333           0.7962           0.7607           0.7268           0.6944           0.6635            
+
+  **Discounted cash flow (£)**                                **--**   **−973,357**     **−929,987**     **−4,450,016**   **−3,001,736**   **−2,867,987**   **−2,740,198**   **−2,618,102**   **−2,501,447**   **79,620,233**    **59,537,402**
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The discounted cash flows add up to a present value of £59,537,402. This is the most that could be spent on acquiring the site today if the developer is to achieve exactly 20% per annum. Part of that sum goes on the purchaser's costs, so the price that can be paid for the land itself is £59,537,402 ÷ 1.068, or about **£55.7 million**. This is the residual land value. It is the development equivalent of the gross present value of a standing investment: the IRR on a land price of £55.7 million is 20% per annum, and the NPV at 20% is zero.
+
+As with the investment example, the result is highly sensitive to the inputs. A small change in the rent, the yield used to value the completed building, the construction costs, the programme or the target rate can move the land value by millions of pounds, because the land value is what is left over after everything else has been paid for.
+
+## 11. Summary
 
 -   Discounted cash flow modelling is widely used to estimate the Investment Value, or worth, of real estate assets.
 -   It applies the standard project appraisal techniques of NPV and IRR. The GPV at the investor's target rate is the most they can pay and still achieve that rate.
@@ -370,7 +443,7 @@ In practice, investors therefore test how sensitive their results are to the key
 -   Rental growth, exit yield, depreciation and void assumptions all rely on forecasts, many of which are made for markets (or hypothetical buildings in hypothetical locations) rather than actual buildings.
 -   All models are wrong, but some are useful. Because the inputs are uncertain, so are the outputs: garbage in, garbage out.
 
-## 11. Practice questions
+## 12. Practice questions
 
 **Question 1.** Using the hypothetical example, what is the projected sale price in year 7 if the exit yield is 5.5% rather than 5%? What is the GPV at 7.5%?
 
