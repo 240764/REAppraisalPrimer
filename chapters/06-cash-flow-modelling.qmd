@@ -398,8 +398,6 @@ The example is simplified in other ways too:
 
 -   some costs are left out altogether, including SDLT on the investment sale, contingency, abnormal costs and sales fees;
 -   costs are spread evenly across each phase of the programme;
--   the completed, let building is assumed to be sold for its full value at the end of quarter 9, with no rent received before then;
--   the target rate is applied to the whole scheme, with no distinction between equity and debt.
 
 ### 10.2 The cash flow
 
