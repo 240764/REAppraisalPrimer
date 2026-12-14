@@ -26,7 +26,8 @@ By the end of this chapter you should have a better understanding of:
 -   the basic steps in building a cash flow model and estimating GPV, NPV and IRR;
 -   how rent, rent reviews, rental growth, depreciation and the exit yield feed into the cash flow;
 -   which details are commonly added to a basic model, and why they matter;
--   where the key inputs -- rental growth, exit yields, depreciation, void costs and the target rate -- come from, and how reliable they are.
+-   where the key inputs -- rental growth, exit yields, depreciation, void costs and the target rate -- come from, and how reliable they are;
+-   how the same approach can be used to appraise a development site, and how the residual land value, cash profit, IRR and equity multiple are derived.
 
 ## 2. What is a financial model?
 
@@ -459,6 +460,7 @@ Note how the cash profit and the equity multiple say nothing about *how long* th
 -   The hypothetical example in this chapter is deliberately simplified. Transaction costs, property-level costs, voids and quarterly payments all matter in practice.
 -   In short holding periods, the exit yield is usually the most important -- and least predictable -- assumption.
 -   Rental growth, exit yield, depreciation and void assumptions all rely on forecasts, many of which are made for markets (or hypothetical buildings in hypothetical locations) rather than actual buildings.
+-   The same approach can be used to appraise a development site. Discounting the development costs and the value of the completed building at the developer's target rate gives the NPV, which is the surplus available for land. If the land is bought at that residual value, the NPV is zero and the IRR equals the target rate.
 -   All models are wrong, but some are useful. Because the inputs are uncertain, so are the outputs: garbage in, garbage out.
 
 ## 12. Practice questions
