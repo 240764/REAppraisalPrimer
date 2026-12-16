@@ -37,7 +37,7 @@ The primer has eight chapters. The first seven are designed to be worked through
 
 5.  **Estimating Market Value using net initial and equivalent yields**: the simple net initial yield method; purchaser\'s costs; analysing comparable sales; and the equivalent yield method for reversionary property, using the term and reversion and layer approaches.
 
-6.  **Cash flow modelling**: building an explicit cash flow to estimate Investment Value; how rent reviews, rental growth, depreciation and the exit yield feed into it; and where the key inputs come from and how reliable they are.
+6.  **Cash flow modelling**: building an explicit cash flow to estimate Investment Value; how rent reviews, rental growth, depreciation and the exit yield feed into it; and where the key inputs come from and how reliable they are. This chapter also introduces the application of cash flow modelling to the appraisal of development opportunities.
 
 7.  **Introducing debt**: how borrowing amplifies returns and risks; building a simple levered cash flow; the main types of loan and repayment structure; and the capital stack, loan terms and lenders.
 
@@ -47,11 +47,11 @@ Two threads run through the chapters. The first is that value combines expected 
 
 ## What the primer does not cover
 
-Development, including development appraisal and the residual method, is covered in a separate primer. It appears here only where it bears directly on investment valuation.
+Development, including development appraisal and the simple residual method, is introduced but covered in much more depth in a separate primer. 
 
 A great deal else is omitted. Much of it applies or adapts the methods covered here, but in ways that need specialist treatment:
 
--   **Valuation for specific purposes**, such as rating and Uniform Business Rates, compulsory purchase and compensation, leasehold enfranchisement and lease extension, taxation, secured lending, financial reporting and insurance reinstatement.
+-   **Valuation for specific purposes**, such as rating and Uniform Business Rates, compulsory purchase and compensation, leasehold enfranchisement and lease extension, taxation, financial reporting and insurance reinstatement.
 
 -   **Specific situations**, such as over-rented and vacant properties, leasehold interests and profit rents, turnover rents, indexed and fixed-uplift rents, marriage value, tenant improvements and other disregards at rent review, break options etc. The detailed treatment of lease incentives, and variations of the term and reversion and layer methods, are also left for modules in which valuation is explored in more breadth and depth.
 
@@ -63,17 +63,17 @@ A great deal else is omitted. Much of it applies or adapts the methods covered h
 
 -   **Real estate finance beyond the basics**, including loan fees, hedging, tax and more complex capital structures.
 
--   **Wider questions**, such as the smoothing of valuation-based indices and automated valuation models, which are touched on only in passing. Chapter 8 treats environmental performance as a case study rather than a full treatment, and does not cover the modelling of physical climate risk or ESG reporting.
+-   **Wider questions**, such as the smoothing of valuation-based indices and automated valuation models, which are touched on only in passing. 
 
 ## Links to other topics and assumed knowledge
 
-Valuation does not stand alone. It draws on law for the nature of property rights and the terms of leases, and on economics for how rents and values are formed in occupier and investment markets. It draws on finance for the time value of money, discount rates and the pricing of risk, and on building surveying for condition, depreciation and obsolescence. In turn, it feeds into investment and portfolio management, asset management, lending and development. Many of these links are made explicitly in the chapters that follow whilst others are, perhaps, neglected.
+Valuation, like most real estate specialist areas, should not be 'siloed'. It draws on law for the nature of property rights and the terms of leases, and on economics for how rents and values are formed in occupier and investment markets. It draws on finance for the time value of money, discount rates and the pricing of risk, and on building surveying for condition, depreciation and obsolescence. In turn, it feeds into investment and portfolio management, asset management, lending and development. Many of these links are made explicitly in the chapters that follow whilst others are, perhaps, neglected.
 
-The primer also assumes some prior knowledge, often tacitly. Terms such as rent, capital value, lease, tenant, yield, return, rent review, void and service charge are used throughout, usually without explanation. Deciding what a reader can be expected to know already is a matter of pitch, and the pitch may not suit everyone. Some readers will find familiar ground explained at length and others will meet ideas that are taken for granted but are new to them. Where that happens, it is worth pausing to fill the gap before going further.
+The primer also assumes some prior knowledge, often tacitly. Terms such as rent, capital value, lease, tenant, yield, return, rent review, void and service charge are used throughout, usually without explanation. Deciding what a reader can be expected to know already is a matter of pitch, and the pitch here may not suit everyone. Some readers will find familiar ground explained at length and others will meet ideas that are taken for granted but are new to them. Where that happens, it is worth pausing to fill the gap before going further.
 
 ## A note on detail and professional practice
 
-Valuation can look mechanical in summary. In practice it depends heavily on judgement: in choosing comparables, interpreting lease terms, selecting yields and discount rates, and deciding which assumptions are reasonable. Students going into practice are often surprised by how much detailed knowledge experienced valuers draw on. That reflects more how specialised modern practice is rather than being a shortcoming of a foundational course. The aim here is to provide the core concepts and the context in which that detail can later be understood.
+Valuation can look mechanical in summary. In practice it can depend heavily on judgement: in choosing comparables, interpreting lease terms, selecting yields and discount rates, and deciding which assumptions are reasonable. Students going into practice are often surprised by how much detailed knowledge experienced valuers draw on. That reflects more how specialised modern practice is rather than being a shortcoming of a foundational course. The aim here is to provide the core concepts and the context in which that detail can later be understood.
 
 ## Use of generative AI
 
