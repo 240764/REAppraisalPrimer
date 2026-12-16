@@ -13,19 +13,19 @@ image: ../images/ch1/cover.png
 
 ## 1. Introduction
 
-Like most investment projects, real estate investment involves paying out money and getting money back over time, often over many years. A buyer pays a price today and expects to receive rent and, eventually, a sale price. A developer pays for land and construction and expects to be paid when the completed building is sold or let. In both cases it usually only makes sense to invest if more money comes back than was put in. How much more needs to come back is a question that runs through the whole of this primer.
+Like most investment projects, real estate investment involves paying out money and getting money back over time, often over many years. For leased commercial real estate assets, a buyer pays a price initially and expects to receive rent and, eventually, a sale price. A developer pays for land and construction and expects to be paid when the completed building is sold or let. In both cases it usually only makes sense to invest if more money comes back than was put in. How much more needs to come back is a question that runs through the whole of this primer.
 
-Answering it needs a small set of financial tools. We can usually estimate today's costs and values with some confidence, but we also need to estimate how they are likely to change, and we need a consistent way of comparing money spent and received at different dates. None of it is difficult, and most of it rests on one idea: that £1 today is worth more than £1 in the future.
+Answering it needs a small set of financial tools. We can usually estimate today's costs and values with some confidence (as well as some uncertainty), but we also need to estimate how they are likely to change, and we need a consistent way of comparing money spent and received at different dates. None of the calculations are particularly technically difficult, and most of it rests on one idea: that £1 today is worth more than £1 in the future.
 
-It is worth being clear from the outset that this chapter is deliberately basic. Its focus is on the minimum calculation techniques needed to follow the appraisal and valuation methods in the rest of the primer, rather than on financial mathematics for its own sake. It covers the essential building blocks and little more. Each topic could be taken in much greater detail and depth -- there is a large literature on valuation mathematics, yields and investment analysis -- and later parts of the primer will need to bolt on a few further bits and pieces as they are needed, such as transaction costs, more complex income patterns and the treatment of growth. For now, though, there is enough here to be getting on with, and enough to make sense of the appraisal methods that follow.
+It is worth being clear from the outset that this chapter is deliberately basic. Its focus is on the minimum calculation techniques needed to follow the appraisal and valuation methods in the rest of the primer. It covers the essential building blocks and little more. Each topic could be taken in much greater detail and depth -- there is a large literature on valuation mathematics, yields and investment analysis -- and later parts of the primer will need to bolt on a few further bits and pieces as they are needed, such as transaction costs, more complex income patterns and the treatment of growth. For now, there is enough here to be getting on with, and enough to make sense of the appraisal methods that follow.
 
 By the end of this chapter you should have a better understanding of:
 
 -   what is meant by a rate of return, a profit and an interest rate, and how they relate to one another;
 -   how to calculate the future value of a present sum using compounding;
 -   why money received in the future is worth less than money received today, and how to calculate its present value using discounting;
--   how to value a regular income received for a fixed number of years using the present value of £1 per annum, and why it becomes 1 ÷ *i* when the income continues forever;
--   how to value a perpetual income by capitalising it at a yield (or cap rate), and why the cap rate is best thought of as an income multiplier;
+-   how to value a regular income received for a fixed number of years using the present value of £1 per annum formula, and why it becomes 1 ÷ *i* when the income continues forever;
+-   how to value a perpetual income by capitalising it at a yield (or cap rate), and why the cap rate (or yield) is sometimes best thought of as an income multiplier;
 -   how to calculate net present value (NPV) and gross present value (GPV), and how to use the NPV rule;
 -   what the internal rate of return (IRR) measures, and why the IRR, profit and equity multiple can tell different stories about the same investment.
 
