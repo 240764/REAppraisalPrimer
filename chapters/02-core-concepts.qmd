@@ -69,7 +69,7 @@ These features explain why the real estate market relies so heavily on valuation
 
 ### 2.2 The purposes of valuation
 
-Valuations are prepared for a wide range of purposes. Table 2 lists the main ones, together with the parties who typically rely on them and the basis of value that is usually adopted (bases of value are explained in Section 4). The key point is that a valuation is always prepared for a purpose, and the purpose largely determines what is being estimated and how.
+Valuations are prepared for a wide range of purposes. Table 2 lists the main ones, together with the parties who typically rely on them and the basis of value that is usually adopted (bases of value are explained in Section 4). The key point is that a valuation is always prepared for a purpose, and the purpose can determine what is being estimated and how.
 
 **Table 2:** Main purposes of valuation
 
@@ -97,9 +97,9 @@ Valuations are prepared for a wide range of purposes. Table 2 lists the main one
   **Statutory purposes, such as compulsory purchase**    Acquiring authorities, owners, tribunals                  Statutory compensation rules
   ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-The list is not exhaustive. Valuations are also needed for company takeovers and mergers, for litigation and dispute resolution, for leasehold enfranchisement and lease extensions, for the management of public sector property, and in personal matters such as probate and divorce. It is a useful exercise to think of others.
+The list is not exhaustive. Valuations are also needed for company takeovers and mergers, for litigation and dispute resolution, for leasehold enfranchisement and lease extensions, for the management of public sector property, and in personal matters such as probate and divorce. 
 
-## 3. What determines value? Cash flows and discount rates
+## 3. What determines value for income producing real estate assets? Cash flows and discount rates
 
 ### 3.1 Two steps
 
@@ -134,7 +134,7 @@ The cash flows from a property investment comprise rental income, regular expens
 -   across locations -- between districts, cities and regions;
 -   across buildings -- with their specification, age and condition.
 
-The income actually received by an investor is also shaped by the terms of the leases in place. Rents are typically fixed between reviews, may only be revised at set intervals, and may be subject to upward-only review clauses, breaks and incentives such as rent-free periods. As a result, the *contract rent* that a tenant is actually paying often differs from the current *Market Rent* (or rental value) of the space. A property let at a rent below Market Rent is said to be *reversionary*; one let at a rent above Market Rent is *over-rented*. Much of the craft of valuation lies in reflecting these differences.
+The income actually received by an investor is also shaped by the terms of the leases in place. Rents are typically fixed between reviews, may only be revised at set intervals, and may be subject to upward-only review clauses, break clauses and incentives such as rent-free periods. As a result, the *contract rent* that a tenant is actually paying often differs from the current *Market Rent* (or rental value) of the space. A property let at a rent below Market Rent is said to be *reversionary*; one let at a rent above Market Rent is *over-rented*. 
 
 ### 3.3 Pricing cash flows and the asset market
 
